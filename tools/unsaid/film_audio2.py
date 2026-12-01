@@ -22,13 +22,15 @@ def build(path):
     siz = (AU.hp(rng.normal(0, 1, n), 2500, 1) * (0.5 + 0.5 * np.sin(np.arange(n) / SR * 3.0)) ** 2 * .035).astype(np.float32)
     bub = (AU.hp(AU.lp(rng.normal(0, 1, n), 900, 2), 300, 1) * (0.5 + 0.5 * np.sin(np.arange(n) / SR * 6.0)) ** 6 * .08).astype(np.float32)
     birds = np.zeros(n, np.float32)
-    seg(0, T0["M"][1], rain + room)
+    seg(0, T0["K1"][0] + .3, rain + room)
     seg(T0["K1"][0] - .5, T0["K7"][1] + .3, kit + siz + bub)
-    seg(T0["L"][0] - .2, T0["J3"][1] + .3, room * .8 + kit * .3)
+    seg(T0["J1"][0] - .2, T0["J3"][1] + .3, room * .8 + kit * .3)
     seg(T0["J4"][0] - .3, T0["J4"][1] + .2, kit + siz * .6)
     off = (AU.lp(rng.normal(0, 1, n), 150, 2) * .07 + AU.bp(rng.normal(0, 1, n), 90, 140) * .03).astype(np.float32)
     seg(T0["I1"][0] - .3, T0["I5"][1] + .3, off)
-    seg(T0["O1"][0] - .3, T0["END"][1], kit + siz * .8 + bub * .6)
+    street = (AU.lp(rng.normal(0, 1, n), 380, 1) * .06 + AU.bp(rng.normal(0, 1, n), 100, 220) * .04).astype(np.float32)
+    seg(T0["P1"][0] - .3, T0["P3"][1] + .3, street)
+    seg(T0["H"][0] - .3, T0["END"][1], kit + siz * .8 + bub * .6)
     # heartbeat hook
     t = .3
     while t < 4.2: m.add(t, AU.heartbeat(), .5, .55); t += .9
@@ -50,7 +52,7 @@ def build(path):
     t = at("J2", 0)
     while t < at("J2", 1.5): m.add(t, AU.key_click(rng, 1.0), .5, 1); t += .08
     for i in range(3):
-        tt = at("J2", 1.8 + i * .7)
+        tt = at("J2", 1.4 + i * .6)
         m.add(tt, AU.key_click(rng, 1.6), .5, 1)
         m.add(tt + .35, AU._seq([(988, 0), (1319, .09)], .2, .09, (1, .2)), .5, .9)
     m.add(at("J3", 2.7), AU.tone(1400, .4, .25, .07, (1, .5, .2)), .5, 1)
@@ -62,19 +64,22 @@ def build(path):
     m.add(at("I1", 1.7), AU.swish(.4, rng) * .4, .5, 1)
     # offer
     for k in range(3):
-        m.add(at("O1", .05 + k * .35), AU.haptic(2), .5, .9)
-    m.add(at("O1", .1), AU.phone_tone("chime"), .5, 1.0)
-    m.add(at("O2", .3), AU._seq([(784, 0), (988, .12), (1319, .24), (1568, .36)], .25, .14, (1, .3)), .5, 1)
+        m.add(at("P1", 1.0 + k * .25), AU.haptic(2), .5, .9)
+    m.add(at("P1", 1.0), AU.phone_tone("chime"), .5, 1.0)
+    m.add(at("P2", .3), AU._seq([(784, 0), (988, .12), (1319, .24), (1568, .36)], .25, .14, (1, .3)), .5, 1)
+    for k in range(5): m.add(at("P1", .05 + k * .2), thump(rng, .7), .5, .8)
+    for k in range(5): m.add(at("H", .1 + k * .25), thump(rng, .7), .5, .8)
     # score
     def inten(t):
-        if t < T0["M"][1]: return .34
+        if t < T0["K1"][0]: return .34
         if t < T0["K5"][1]: return .12
-        if t < T0["L"][0]: return .3
+        if t < T0["J1"][0]: return .3
         if t < T0["I1"][0]: return .5
         if t < T0["I5"][1]: return .34
-        if t < T0["O2"][0]: return .45
-        if t < T0["O3"][0]: return .75
-        return .9 if t < T0["Z"][0] else 1.0
+        if t < T0["P2"][0]: return .45
+        if t < T0["P3"][0]: return .72
+        if t < T0["O4"][0]: return .85
+        return .95 if t < T0["Z"][0] else 1.0
     sc = AU.score(dur, inten, [], bpm=66)
     sc.L = AU.reverb(sc.L, .34); sc.R = AU.reverb(sc.R, .34)
     duck = np.ones(m.n, np.float32)

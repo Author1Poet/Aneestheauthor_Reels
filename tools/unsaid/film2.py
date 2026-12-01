@@ -9,12 +9,12 @@ import actor as A
 W, H, FPS = 1080, 1920, 30
 GRADE.update(morning=((1.04, 1.0, .92), 1.0, .30), bright=((1.02, 1.02, 1.0), 1.0, .22), warm=((1.07, 1.02, .91), 1.02, .34))
 
-SHOTS = [("A", 4.5), ("B", 6.0), ("C", 3.5), ("M", 1.4),
-         ("K1", 4.0), ("K2", 3.0), ("K3", 4.8), ("K4", 2.8), ("K5", 5.8), ("K6", 1.8), ("K7", 2.0),
-         ("L", 1.2), ("J1", 2.6), ("J2", 4.0), ("J3", 3.8), ("J4", 3.4),
-         ("I1", 2.0), ("I2", 4.4), ("I3", 6.0), ("I4", 2.0), ("I5", 1.2), ("N", 1.0),
-         ("O1", 1.2), ("O2", 3.4), ("O3", 3.0), ("O4", 3.2), ("O5", 2.6),
-         ("Z", 5.0), ("END", 2.6)]
+SHOTS = [("A", 4.2), ("B", 5.2), ("C", 3.0),
+         ("K1", 3.6), ("K2", 3.0), ("K3", 4.6), ("K4", 2.8), ("K5", 5.6), ("K6", 1.8), ("K7", 2.0),
+         ("J1", 2.6), ("J2", 3.4), ("J3", 3.4), ("J4", 3.4),
+         ("I1", 2.0), ("I2", 4.4), ("I3", 5.6), ("I4", 2.0), ("I5", 1.2),
+         ("P1", 1.8), ("P2", 4.0), ("P3", 3.6), ("H", 2.4), ("O4", 3.2), ("O5", 2.6),
+         ("Z", 4.6), ("END", 2.4)]
 T0 = {}
 _t = 0.0
 for n, d in SHOTS:
@@ -23,19 +23,19 @@ TOTAL = _t
 def at(s, o): return T0[s][0] + o
 
 LINES = [
-    ("AMMI", at("K1", .6), at("K1", 3.6), "Hamza, would you like an aaloo paratha?"),
+    ("AMMI", at("K1", .5), at("K1", 3.4), "Hamza, would you like an aaloo paratha?"),
     ("HAMZA", at("K2", .5), at("K2", 2.5), "I lost my job yesterday."),
-    ("AMMI", at("K3", .4), at("K3", 4.5), "I thought something was wrong. You came home carrying all your things."),
+    ("AMMI", at("K3", .3), at("K3", 4.4), "I thought something was wrong. You came home carrying all your things."),
     ("HAMZA", at("K4", .3), at("K4", 2.5), "I didn't know how to tell you."),
     ("AMMI", at("K5", .3), at("K5", 2.8), "You don't have to have the answer today."),
-    ("AMMI", at("K5", 3.0), at("K5", 5.7), "Eat first. We'll think about tomorrow together."),
+    ("AMMI", at("K5", 2.95), at("K5", 5.5), "Eat first. We'll think about tomorrow together."),
     ("HAMZA", at("J3", .2), at("J3", 2.1), "I'm a quick learner. I won't give up."),
-    ("AMMI", at("J3", 2.3), at("J3", 3.6), "Chai. Don't sleep late."),
+    ("AMMI", at("J3", 2.1), at("J3", 3.3), "Chai. Don't sleep late."),
     ("AMMI", at("J4", .4), at("J4", 2.3), "You'll do well. Now go."),
     ("INTERVIEWER", at("I2", .3), at("I2", 3.0), "Good morning, Hamza. Please, have a seat."),
     ("HAMZA", at("I2", 3.2), at("I2", 4.2), "Thank you."),
-    ("INTERVIEWER", at("I3", .2), at("I3", 1.9), "Tell me about yourself."),
-    ("HAMZA", at("I3", 2.2), at("I3", 5.6), "I lost my job recently. It showed me what I want."),
+    ("INTERVIEWER", at("I3", .2), at("I3", 1.8), "Tell me about yourself."),
+    ("HAMZA", at("I3", 2.0), at("I3", 5.3), "I lost my job recently. It showed me what I want."),
     ("INTERVIEWER", at("I4", .2), at("I4", 1.8), "That's honest. I like that."),
     ("HAMZA", at("O4", .3), at("O4", 2.2), "Ammi! I got the job!"),
     ("AMMI", at("O5", .5), at("O5", 2.4), "See? One day at a time."),
@@ -75,20 +75,6 @@ def tk():
     hh.talk(L[6][1], L[6][2], emo="soft", look="cam")
     hh.set(at("J3", 2.2), "smile", look="right", blend=.4)
     # ---------- offer (home outfit)
-    hh.set(at("O1", 0), "soft", look="down")
-    hh.set(at("O1", 1.0), "soft", look="phone", pose="hold", blend=.4)
-    hh.set(at("O2", 0), "worry", look="phone")
-    hh.set(at("O3", 0), "worry", look="phone")
-    hh.set(at("O3", .9), "shock", look="phone", blend=.4)
-    hh.set(at("O3", 1.3), "shock", look="phone", pose="mouth", blend=.4)
-    hh.set(at("O3", 2.0), "smile", look="phone", pose="hold", blend=.5)
-    hh.set(at("O3", 2.6), "laugh", look="right", pose="chest", blend=.4)
-    hh.set(at("O4", 0), "laugh", look="right")
-    hh.talk(L[14][1], L[14][2], emo="laugh", look="right")
-    hh.set(at("O4", 2.4), "laugh", look="right")
-    hh.set(at("Z", 0), "smile", look="right", blend=.6)
-    hh.set(at("Z", 2.6), "laugh", look="right", blend=.5)
-    hh.set(at("Z", 3.6), "smile", look="right", blend=.8)
     # ---------- Hamza smart
     hs.set(at("J4", 0), "nervous", look="left")
     hs.set(at("J4", 2.3), "soft", look="left", blend=.5)
@@ -101,6 +87,23 @@ def tk():
     hs.set(at("I3", 5.7), "soft", look="left", blend=.6)
     hs.set(at("I4", 0), "soft", look="left")
     hs.set(at("I5", 0), "smile", look="left", blend=.7)
+    # --- after the interview: the offer
+    hs.set(at("P1", 0), "soft", look="far", pose="hold")
+    hs.set(at("P1", 1.1), "soft", look="phone", blend=.4)
+    hs.set(at("P2", 0), "worry", look="phone")
+    hs.set(at("P3", 0), "worry", look="phone")
+    hs.set(at("P3", .5), "shock", look="phone", blend=.3)
+    hs.set(at("P3", 1.2), "shock", look="phone", pose="mouth", blend=.4)
+    hs.set(at("P3", 1.9), "relief", look="phone", pose="hold", blend=.5)
+    hs.set(at("P3", 2.4), "smile", look="up", blend=.5)
+    hs.set(at("P3", 3.0), "laugh", look="up", blend=.4)
+    hs.set(at("H", 0), "smile", look="right", pose="chest", blend=.5)
+    hs.set(at("O4", 0), "laugh", look="right")
+    hs.talk(L[14][1], L[14][2], emo="laugh", look="right")
+    hs.set(at("O4", 2.4), "laugh", look="right")
+    hs.set(at("Z", 0), "smile", look="right", blend=.6)
+    hs.set(at("Z", 2.4), "laugh", look="right", blend=.5)
+    hs.set(at("Z", 3.4), "smile", look="right", blend=.8)
     # ---------- Ammi
     am.set(at("K1", 0), "soft", look="down")
     am.talk(L[0][1], L[0][2], emo="soft", look="left")
@@ -119,7 +122,8 @@ def tk():
     am.set(at("J4", 0), "soft", look="left")
     am.talk(L[8][1], L[8][2], emo="smile", look="left")
     am.set(at("J4", 2.4), "smile", look="left")
-    am.set(at("O1", 0), "soft", look="down")
+    am.set(at("H", 0), "soft", look="down")
+    am.set(at("H", 1.4), "soft", look="left", blend=.5)
     am.set(at("O4", 0), "soft", look="left")
     am.set(at("O4", 1.4), "shock", look="left", blend=.3)
     am.set(at("O4", 2.1), "smile", look="left", blend=.4)
@@ -143,6 +147,32 @@ tk()
 ACT = dict(hn=A.Actor("hamza_night", TR["hn"].k, seed=3), hh=A.Actor("hamza_home", TR["hh"].k, seed=4),
            hs=A.Actor("hamza_smart", TR["hs"].k, seed=5), am=A.Actor("ammi", TR["am"].k, seed=6), dn=A.Actor("daniyal", TR["dn"].k, seed=7))
 
+class Street:
+    mood = dict(tint=(1, 1, 1), key=(255, 240, 220), key_dir=-1, key_k=.2)
+    vig = .3
+    def __init__(s):
+        import scenes as SC2
+        d = SC2.lin("sky", [(0, "#79b6ee", 1), (1, "#dcefff", 1)]) + SC2.lin("glass", [(0, "#6f95b8", 1), (1, "#3f5f82", 1)])
+        b = ['<rect width="1080" height="960" fill="url(#sky)"/>']
+        rnd = random.Random(8)
+        x = 520
+        while x < 1080:
+            w = rnd.uniform(60, 120); h = rnd.uniform(220, 420)
+            b.append(f'<rect x="{x:.0f}" y="{640 - h:.0f}" width="{w:.0f}" height="{h:.0f}" fill="#a9bdd0"/>')
+            x += w + 10
+        b.append('<rect x="-20" y="60" width="520" height="590" fill="url(#glass)"/>')
+        for r in range(10):
+            for c in range(6):
+                b.append(f'<rect x="{10 + c * 82}" y="{90 + r * 54}" width="72" height="44" fill="#9fc4e8" opacity="{.55 + .3 * ((r + c) % 2)}"/>')
+        b.append('<rect x="60" y="500" width="380" height="64" rx="8" fill="#10233a"/><text x="250" y="545" font-family="Inter" font-size="40" font-weight="800" fill="#fff" text-anchor="middle">MERIDIAN TECH</text>')
+        b.append('<rect x="0" y="640" width="1080" height="320" fill="#b8b4ac"/><rect x="0" y="640" width="1080" height="14" fill="#d6d2c8"/>')
+        b.append('<rect x="820" y="470" width="14" height="190" fill="#4a3a2a"/><circle cx="827" cy="430" r="110" fill="#5a9a52"/><circle cx="760" cy="470" r="70" fill="#4c8a46"/><circle cx="900" cy="470" r="76" fill="#4c8a46"/>')
+        s.static = SC2.svg("".join(b), d)
+        s.glow = SC2.svg('<ellipse cx="700" cy="120" rx="420" ry="220" fill="#fff6d8" opacity=".5" filter="url(#b60)"/>')
+    def render(s, t):
+        im = s.static.copy(); im.alpha_composite(s.glow); return im
+SCN["street"] = Street()
+
 # ------------------------------------------------------------------ cinematic helpers
 def key_light(c, side, col, k=.22):
     a = np.asarray(c, np.float32).copy()
@@ -152,7 +182,15 @@ def key_light(c, side, col, k=.22):
     a[..., :3] *= (1 - .10 * (1 - g))
     return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8), "RGBA")
 
+WHO = dict(hn="HAMZA", hh="HAMZA", hs="HAMZA", am="AMMI", dn="INTERVIEWER")
+def speaking(key, t):
+    return any(w == WHO[key] and a - .05 <= t <= b for (w, a, b, _) in LINES)
+
 def put(frame, key, t, cx, cy, k, side=-1, col=(255, 196, 130), glow=None, shadow=True, kl=.22):
+    if speaking(key, t):   # small emphatic nods while speaking
+        cy += 4 * math.sin(t * 6.1) * k + 2; cx += 2.5 * math.sin(t * 3.7)
+    else:                  # breathing sway while listening
+        cy += 2 * math.sin(t * 1.5); cx += 1.5 * math.sin(t * .8 + 1)
     c = ACT[key].render(t, hi=True)
     if k != 1.0:
         c = c.resize((int(c.width * k), int(c.height * k)), Image.LANCZOS)
@@ -290,21 +328,21 @@ def phone_screen(t, lt, mode):
             sh = Image.new("RGBA", thumb.size, (0, 0, 0, 0)); sh.putalpha(thumb.getchannel("A").point(lambda v: int(v * .35)))
             im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)), (int(tx - 90), int(ty - 6)))
             im.alpha_composite(thumb, (int(tx - 110), int(ty - 40)))
-    else:  # offer
+    else:  # offer: email, large and readable
         d.ellipse([px + 46, py + 112, px + 134, py + 200], fill=(37, 99, 235, 255))
         d.text((px + 90, py + 156), "M", font=F("Inter-ExtraBold.otf", 50), fill="white", anchor="mm")
-        d.text((px + 160, py + 120), "Meridian Tech HR", font=F("Inter-Bold.otf", 52), fill=(240, 240, 245, 255))
-        d.text((px + 160, py + 192), "Today, 10:42 AM", font=F("Inter-Medium.otf", 32), fill=(130, 136, 160, 255))
+        d.text((px + 160, py + 112), "Meridian Tech HR", font=F("Inter-Bold.otf", 52), fill=(240, 240, 245, 255))
+        d.text((px + 160, py + 184), "Job offer  -  just now", font=F("Inter-Medium.otf", 32), fill=(130, 190, 255, 255))
         d.line([px, py + 262, px + pw, py + 262], fill=(255, 255, 255, 28), width=2)
-        a1 = sm((lt - .3) / .4)
-        yb = py + 330 + int((1 - a1) * 40)
-        d.rounded_rectangle([px + 40, yb, px + pw - 40, yb + 560], 52, fill=(34, 40, 62, int(255 * a1)))
-        d.text((px + 86, yb + 52), "Congratulations, Hamza!", font=F("Inter-ExtraBold.otf", 56), fill=(255, 255, 255, int(255 * a1)))
-        d.text((px + 86, yb + 150), "We are pleased to offer you\nthe position of\nJunior Analyst.", font=F("Inter-Medium.otf", 54), fill=(228, 232, 245, int(255 * a1)), spacing=14)
-        if lt > 1.5:
-            a2 = sm((lt - 1.5) / .4)
-            d.rounded_rectangle([px + 86, yb + 448, px + 520, yb + 524], 38, fill=(46, 160, 90, int(255 * a2)))
-            d.text((px + 303, yb + 486), "Welcome aboard", font=F("Inter-Bold.otf", 36), fill=(255, 255, 255, int(255 * a2)), anchor="mm")
+        a1 = sm((lt - .25) / .4)
+        yb = py + 320 + int((1 - a1) * 40)
+        d.rounded_rectangle([px + 36, yb, px + pw - 36, yb + 700], 52, fill=(236, 242, 255, int(255 * a1)))
+        d.text((px + 84, yb + 60), "Congratulations,\nHamza!", font=F("Inter-ExtraBold.otf", 88), fill=(20, 34, 74, int(255 * a1)), spacing=6)
+        d.text((px + 84, yb + 290), "We are pleased to offer\nyou the position.", font=F("Inter-Bold.otf", 66), fill=(40, 52, 90, int(255 * a1)), spacing=14)
+        if lt > 1.6:
+            a2 = sm((lt - 1.6) / .4)
+            d.rounded_rectangle([px + 84, yb + 560, px + 560, yb + 650], 45, fill=(46, 160, 90, int(255 * a2)))
+            d.text((px + 322, yb + 606), "You got the job", font=F("Inter-Bold.otf", 42), fill=(255, 255, 255, int(255 * a2)), anchor="mm")
     return im
 
 def laptop_screen(t, lt, mode):
@@ -317,17 +355,30 @@ def laptop_screen(t, lt, mode):
         for c in range(14):
             d.rounded_rectangle([lx - 20 + c * 74 + r * 8, ly + lh + 44 + r * 24, lx + 48 + c * 74 + r * 8, ly + lh + 62 + r * 24], 5, fill=(70, 74, 86, 255))
     if mode == "cv":
-        d.rectangle([lx, ly, lx + lw, ly + 74], fill=(37, 99, 235, 255))
-        d.text((lx + 30, ly + 18), "Curriculum Vitae  -  Hamza Ahmed", font=F("Inter-Bold.otf", 38), fill="white")
-        n = int(sm((lt - .2) / 1.8) * 9)
-        heads = ["Experience", "Junior Analyst, Meridian Tech", "Skills", "Excel, SQL, Reporting", "Education", "BBA, 2022", "Languages", "English, Urdu", "Contact"]
-        for i in range(n):
-            bold = i % 2 == 0
-            d.text((lx + 50, ly + 110 + i * 56), heads[i], font=F("Inter-Bold.otf" if bold else "Inter-Medium.otf", 36), fill=(30, 40, 66, 255) if bold else (90, 100, 124, 255))
-        if lt > 2.0:
-            a = sm((lt - 2.0) / .3)
-            d.rounded_rectangle([lx + lw - 330, ly + lh - 100, lx + lw - 30, ly + lh - 30], 34, fill=(46, 160, 90, int(255 * a)))
-            d.text((lx + lw - 180, ly + lh - 65), "Saved", font=F("Inter-Bold.otf", 36), fill=(255, 255, 255, int(255 * a)), anchor="mm")
+        d.rectangle([lx, ly, lx + lw, ly + 84], fill=(37, 99, 235, 255))
+        d.text((lx + 36, ly + 18), "Hamza Ahmed", font=F("Inter-ExtraBold.otf", 46), fill="white")
+        d.text((lx + lw - 36, ly + 28), "Curriculum Vitae", font=F("Inter-Medium.otf", 32), fill=(215, 228, 255, 255), anchor="ra")
+        secs = [("Experience", ["Junior Analyst, Meridian Tech", "Weekly reports, data cleanup"]),
+                ("Skills", ["Excel, SQL, Power BI", "Clear communication"]),
+                ("Education", ["BBA, Business Analytics, 2022", "Dean's list, two semesters"]),
+                ("Languages", ["English, Urdu, Punjabi"])]
+        y = ly + 112; k = 0
+        for hd, lns in secs:
+            show = lt > .1 + k * .45
+            if show:
+                d.text((lx + 44, y), hd.upper(), font=F("Inter-ExtraBold.otf", 32), fill=(37, 99, 235, 255))
+                d.line([lx + 44, y + 44, lx + lw - 44, y + 44], fill=(210, 216, 230, 255), width=2)
+            y += 58
+            for ln in lns:
+                if lt > .25 + k * .45 + .12:
+                    n = min(len(ln), int((lt - (.25 + k * .45)) / .03))
+                    d.text((lx + 60, y), ln[:n], font=F("Inter-Medium.otf", 34), fill=(52, 62, 88, 255))
+                y += 50
+            y += 14; k += 1
+        if lt > 2.1:
+            a = sm((lt - 2.1) / .3)
+            d.rounded_rectangle([lx + lw - 300, ly + lh - 90, lx + lw - 30, ly + lh - 26], 32, fill=(46, 160, 90, int(255 * a)))
+            d.text((lx + lw - 165, ly + lh - 58), "Saved", font=F("Inter-Bold.otf", 34), fill=(255, 255, 255, int(255 * a)), anchor="mm")
     else:  # job search & applications
         d.rectangle([lx, ly, lx + lw, ly + 74], fill=(24, 28, 40, 255))
         d.rounded_rectangle([lx + 24, ly + 14, lx + 700, ly + 60], 23, fill=(54, 60, 80, 255))
@@ -343,7 +394,7 @@ def laptop_screen(t, lt, mode):
             d.rounded_rectangle([lx + 30, yy, lx + lw - 30, yy + 148], 22, fill=(255, 255, 255, 255), outline=(214, 220, 232, 255), width=3)
             d.text((lx + 62, yy + 26), a_, font=F("Inter-Bold.otf", 40), fill=(24, 30, 50, 255))
             d.text((lx + 62, yy + 86), b_, font=F("Inter-Medium.otf", 30), fill=(100, 110, 134, 255))
-            ap = 1.8 + i * .7
+            ap = 1.4 + i * .6
             sent = lt > ap + .35
             col = (46, 160, 90, 255) if sent else (37, 99, 235, 255)
             press = .94 if ap <= lt <= ap + .12 else 1.0
@@ -455,7 +506,7 @@ def frame(t):
         img = desk_bg(t, 16)
         img = Image.fromarray(np.clip(to_arr(img) * .6, 0, 255).astype(np.uint8)).convert("RGBA")
         img.alpha_composite(laptop_screen(t, lt, "cv"))
-        caption(img, "Updating the CV", a + .1, b - .2, t, 190)
+        caption(img, "Updating the CV", a + 1.3, b - .1, t, 190)
     elif sh == "J2":
         gname = "warm"
         img = desk_bg(t, 16)
@@ -506,29 +557,36 @@ def frame(t):
         gname = "bright"
         img = office_bg(t, 640, 5)
         put(img, "hs", t, 540, 990, 1.14 + .03 * u, side=-1)
-    elif sh == "O1":
-        img = kitchen_bg(t, 820)
-        put(img, "am", t, 800 + math.sin(t * 2) * 3, 950, .72, side=-1)
-        put(img, "hh", t, 280, 1020, .74, side=1)
-        rays(img, 820)
-        table_fg(img, t)
-        # phone buzzing on the table
-        bz = math.sin(t * 60) * 5 if lt < 1.0 else 0
-        img.alpha_composite(svgfull(f'<g transform="translate({bz} 0) rotate(-6 600 1700)"><rect x="520" y="1620" width="150" height="260" rx="22" fill="#15161c"/><rect x="530" y="1630" width="130" height="240" rx="16" fill="#2a3a66"/></g>'))
-    elif sh == "O2":
-        img = kitchen_bg(t, 60, 16)
-        img = Image.fromarray(np.clip(to_arr(img) * .55, 0, 255).astype(np.uint8)).convert("RGBA")
-        img.alpha_composite(phone_screen(t, lt, "offer"))
-    elif sh == "O3":
+    elif sh == "P1":   # leaving the office: the phone buzzes
         gname = "bright"
-        img = kitchen_bg(t, 60, 5)
-        put(img, "hh", t, 540, 985, 1.14 + .05 * u, side=-1)
-        rays(img, 60, a=.22)
+        img = bg_layer(SCN["street"], t, 330, 2.0, 2.6)
+        x, bob = walk(t, a, a + 1.0, 1250, 600)
+        put(img, "hs", t, x, 1030 - bob, .70, side=-1)
+        img.alpha_composite(svgfull('<rect x="0" y="1400" width="1080" height="520" fill="#a9a59c"/><rect x="0" y="1400" width="1080" height="14" fill="#d6d2c8"/>'))
+        post_push = 1.0 + .03 * u
+    elif sh == "P2":   # the offer email, large and readable
+        gname = "bright"
+        img = bg_layer(SCN["street"], t, 330, 2.0, 16)
+        img = Image.fromarray(np.clip(to_arr(img) * .45, 0, 255).astype(np.uint8)).convert("RGBA")
+        img.alpha_composite(phone_screen(t, lt, "offer"))
+    elif sh == "P3":   # reaction: surprise, disbelief, smile
+        gname = "bright"
+        img = bg_layer(SCN["street"], t, 280, 2.0, 6)
+        put(img, "hs", t, 540, 985, 1.14 + .05 * u, side=-1)
+    elif sh == "H":    # that evening: Hamza walks in
+        gname = "warm"
+        img = kitchen_bg(t, 820)
+        put(img, "am", t, 800 + math.sin(t * 2) * 3, 950, .80, side=-1)
+        x, bob = walk(t, a + .1, a + 1.5, 1250, 280)
+        put(img, "hs", t, x, 1020 - bob, .82, side=1)
+        rays(img, 820, a=.2)
+        table_fg(img, t)
+        caption(img, "That evening", a + .1, a + 1.6, t, 190)
     elif sh == "O4":
         gname = "bright"
         img = kitchen_bg(t, 820)
         put(img, "am", t, 800, 950, .84, side=-1)
-        put(img, "hh", t, 280, 1020, .86, side=1)
+        put(img, "hs", t, 280, 1020, .86, side=1)
         rays(img, 820, a=.2)
         table_fg(img, t)
     elif sh == "O5":
@@ -539,7 +597,7 @@ def frame(t):
         gname = "warm"
         img = kitchen_bg(t, 820)
         put(img, "am", t, 800, 950, .86, side=-1)
-        put(img, "hh", t, 280, 1020, .88, side=1)
+        put(img, "hs", t, 280, 1020, .88, side=1)
         rays(img, 820, a=.24)
         table_fg(img, t, spread=True)
         post_push = 1.0 + .07 * u
@@ -550,9 +608,8 @@ def frame(t):
     img = finish(img, gname, t)
     if sh == "A": FL.hook_text(img, lt)
     if sh == "C": caption(img, "Yesterday, Hamza lost his job.", a + .3, b - .2, t, 250, 54)
-    if sh == "M": title_card(img, "The next morning", lt, dur)
-    if sh == "L": title_card(img, "A few days later", lt, dur)
-    if sh == "N": title_card(img, "Two days later", lt, dur)
+    if sh == "K1": caption(img, "The next morning", a + .1, a + 1.5, t, 190)
+    if sh == "J1": caption(img, "A few days later", a + .1, a + 1.2, t, 190)
     subtitle(img, t)
     if sh == "C" and lt > 2.8: fade = sm((3.5 - lt) / .7)
     if sh == "A" and lt < .5: fade = sm(lt / .5)
