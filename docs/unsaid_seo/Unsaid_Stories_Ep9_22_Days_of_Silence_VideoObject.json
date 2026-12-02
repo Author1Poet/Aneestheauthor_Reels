@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "Why Did He Stop Replying for 22 Days? | Unsaid Stories Ep 9",
+  "description": "Noor sends one message and gets no reply for 22 days. When Daniyal finally appears at the café, he explains that his father had heart surgery that week and he froze. The story ends with honesty, forgiveness and a family thank-you.",
+  "thumbnailUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/covers/unsaid/Unsaid_Ep9_Cover.png",
+  "uploadDate": "2026-12-02",
+  "duration": "PT0M50S",
+  "contentUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/reels/unsaid/Unsaid_Stories_Ep9_22_Days_of_Silence.mp4",
+  "inLanguage": "en",
+  "genre": "Animated short story",
+  "keywords": "why did he stop replying, ghosting reason, silence in relationships, 22 days no reply, short animated story, family illness, forgiveness story, urdu english short story, unsaid stories, aneestheauthor",
+  "creator": {
+    "@type": "Person",
+    "name": "Anees Anjum",
+    "alternateName": "aneestheauthor",
+    "sameAs": [
+      "https://www.instagram.com/aneestheauthor/"
+    ]
+  },
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "Unsaid Stories"
+  },
+  "transcript": "Daniyal? Why didn't you reply for twenty-two days? I owe you the truth. My father had heart surgery that week. I froze. You could have sent one message. I know. I was afraid you'd see me weak. Is your father okay now? He's home. He read your messages every day. Then I'm coming with you tomorrow. He'd love that.",
+  "about": [
+    "silence",
+    "ghosting",
+    "fear of looking weak",
+    "family illness",
+    "forgiveness"
+  ]
+}

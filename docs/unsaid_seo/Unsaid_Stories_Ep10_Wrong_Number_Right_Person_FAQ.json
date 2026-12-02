@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What happens when you text the wrong number?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In this story, Sara's birthday message reached Rayyan, who was alone on his own birthday. A kind reply started a friendship."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can a wrong number text lead to friendship?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It can, when both people reply with kindness instead of ignoring or blocking. Sara apologised, Rayyan thanked her, and that was the start."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you reply to a wrong number message politely?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Say it is the wrong number, thank them for the kind words, and wish them well. One friendly line can change someone's day."
+      }
+    }
+  ]
+}

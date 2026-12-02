@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "She Texted the Wrong Number on Her Mother's Birthday | Unsaid Stories Ep 10",
+  "description": "Sara sends a birthday message to her mother's old number and it reaches a stranger, Rayyan, whose own birthday nobody remembered. A kind reply turns into a friendship, and a year later they celebrate together.",
+  "thumbnailUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/covers/unsaid/Unsaid_Ep10_Cover.png",
+  "uploadDate": "2026-12-02",
+  "duration": "PT0M37S",
+  "contentUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/reels/unsaid/Unsaid_Stories_Ep10_Wrong_Number_Right_Person.mp4",
+  "inLanguage": "en",
+  "genre": "Animated short story",
+  "keywords": "wrong number text story, birthday wrong number, kindness of strangers, new friendship story, short animated story, lonely birthday, heartwarming short story, unsaid stories, aneestheauthor",
+  "creator": {
+    "@type": "Person",
+    "name": "Anees Anjum",
+    "alternateName": "aneestheauthor",
+    "sameAs": [
+      "https://www.instagram.com/aneestheauthor/"
+    ]
+  },
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "Unsaid Stories"
+  },
+  "transcript": "Nobody remembered my birthday. Then a stranger did. Oh no, wrong number! I'm so sorry! Best wrong number of my life. Happy birthday, Rayyan. Right number this time. Best birthday ever.",
+  "about": [
+    "wrong number text",
+    "loneliness",
+    "birthdays",
+    "kindness of strangers",
+    "new friendships"
+  ]
+}

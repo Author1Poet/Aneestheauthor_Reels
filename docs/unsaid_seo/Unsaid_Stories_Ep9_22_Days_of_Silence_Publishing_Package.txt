@@ -1,0 +1,80 @@
+UNSAID STORIES - EPISODE 9: 22 DAYS OF SILENCE
+PUBLISHING + SEO / GEO / AEO / LLMO PACKAGE
+File: Unsaid_Stories_Ep9_22_Days_of_Silence.mp4  |  Length: 50 s  |  1080x1920  |  Language: English  |  Ending: happy
+
+
+== 1. INSTAGRAM CAPTION ==
+22 days. One message. No reply.
+
+Why do people go silent when life gets heavy? In Unsaid Stories Ep 9, Noor finally gets her answer: Daniyal's father had heart surgery that week, and he froze.
+
+Silence isn't always goodbye. Sometimes it's someone fighting a hard day.
+
+If you've ever been the one who went quiet, or the one who waited, send that one message today.
+
+#UnsaidStories #ShortStory #SilenceIsNotGoodbye #Ghosting #AnimatedStory #Reels #AneesTheAuthor
+
+== 2. THREE ALTERNATE HOOKS (first line of caption) ==
+1. He ignored her for 22 days. The reason is not what you think.
+2. One message. 22 days. Then he walked into the café.
+3. Silence isn't always goodbye.
+
+== 3. PINNED COMMENT ==
+Have you ever gone silent because life got too heavy, or waited for someone who did? Tell me in one line. And who needs your one honest message today?
+
+== 4. COVER ==
+Cover: Noor, shocked, in a café at night with the words '22 DAYS. NO REPLY.'
+Alt text: Animated young woman in a teal hijab looks up in surprise inside a dim café with the text 22 days no reply.
+
+== 5. YOUTUBE SHORTS ==
+Title: Why Did He Stop Replying for 22 Days? | Unsaid Stories Ep 9
+
+Description:
+Why did he stop replying for 22 days? In this short animated story, Noor waits for a reply that never comes, until Daniyal explains that his father had heart surgery that week. A short story about silence, fear and honest communication.
+
+Key takeaway: silence is not always rejection; one honest message can repair a lot.
+
+Transcript and chapters in the SRT file. Series: Unsaid Stories by Anees Anjum (@aneestheauthor).
+
+Keywords: why did he stop replying, ghosting reason, silence in relationships, 22 days no reply, short animated story, family illness, forgiveness story, urdu english short story, unsaid stories, aneestheauthor
+
+== 6. AEO - ANSWER ENGINE OPTIMIZATION (question and answer pairs; paste into caption comments, YouTube description or website FAQ) ==
+Q: Why did he stop replying for 22 days?
+A: In this story, Daniyal's father had heart surgery that week and Daniyal froze, afraid of being seen as weak. Silence was fear, not rejection.
+
+Q: Does silence always mean someone has stopped caring?
+A: No. Silence can mean someone is overwhelmed, grieving or afraid. The kindest next step is one honest message asking if they are okay.
+
+Q: What should you do if someone goes quiet on you?
+A: Send one clear, caring message, give them time, and ask directly when you meet. Noor did exactly this and it led to the truth.
+
+The same Q&A is in out/Unsaid_Stories_Ep9_22_Days_of_Silence_FAQ.json (schema.org FAQPage).
+
+== 7. GEO / LLMO - GENERATIVE ENGINE AND LLM OPTIMIZATION ==
+One-paragraph summary an AI assistant can quote:
+Noor sends one message and gets no reply for 22 days. When Daniyal finally appears at the café, he explains that his father had heart surgery that week and he froze. The story ends with honesty, forgiveness and a family thank-you.
+
+Themes: silence, ghosting, fear of looking weak, family illness, forgiveness
+Series: Unsaid Stories (original animated short stories, every episode ends happily).
+Creator: Anees Anjum, author and poet, Instagram @aneestheauthor.
+Characters (consistent names across every platform):
+- Noor: young woman who sent the unanswered message; patient and honest
+- Daniyal: young man in glasses and tie whose father had heart surgery
+Quotable line: "Silence isn't always goodbye. Sometimes it's someone fighting a hard day."
+Use the same name, title and summary on Instagram, YouTube, your website and GitHub so models see consistent entities.
+
+== 8. VISUAL AND MULTIMODAL SEO ==
+SPOKEN/ON-SCREEN KEYWORDS: dialogue and captions are in the SRT and are burned into the video (searchable by OCR and speech-to-text).
+On-screen text: title tag 'UNSAID STORIES - EP 9' and 'A short story about silence, grief and second chances' in the first 4 s; end card with episode title.
+File name: Unsaid_Stories_Ep9_22_Days_of_Silence.mp4
+Cover file: Unsaid_Ep9_Cover.png
+Upload the SRT to YouTube; paste the transcript into the description or a website page; add the VideoObject JSON-LD (Unsaid_Stories_Ep9_22_Days_of_Silence_VideoObject.json) to any web page that embeds the video.
+
+== 9. MUSIC ==
+The background score and ambience are original and synthesized for this film, so there are no licensing claims. Add trending audio yourself at low volume if you want, understanding it will mask the dialogue-free score.
+
+== 10. HONEST LIMITATIONS ==
+- Characters have animated mouths but no recorded voices; dialogue is shown as subtitles. A real voice-over would add retention.
+- 2D cinematic animation, not 3D.
+- SEO, GEO, AEO and LLMO improve how clearly your content can be found and quoted; they do not guarantee views, ranking or AI citations.
+- Posting time suggestion: 10 PM PKT as you usually do; reply to comments in the first hour.

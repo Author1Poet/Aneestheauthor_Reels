@@ -1,0 +1,80 @@
+UNSAID STORIES - EPISODE 10: WRONG NUMBER, RIGHT PERSON
+PUBLISHING + SEO / GEO / AEO / LLMO PACKAGE
+File: Unsaid_Stories_Ep10_Wrong_Number_Right_Person.mp4  |  Length: 37 s  |  1080x1920  |  Language: English  |  Ending: happy
+
+
+== 1. INSTAGRAM CAPTION ==
+She texted the wrong number.
+
+A birthday message meant for Ammi landed with a stranger who had no one to wish him that day. Unsaid Stories Ep 10: the best wrong number of his life.
+
+Sometimes the wrong number leads you to the right person.
+
+Send one kind message today. You never know whose day it saves.
+
+#UnsaidStories #WrongNumber #KindnessMatters #ShortStory #AnimatedStory #Reels #AneesTheAuthor
+
+== 2. THREE ALTERNATE HOOKS (first line of caption) ==
+1. She texted the wrong number. He needed it most.
+2. Nobody remembered his birthday. Then a stranger did.
+3. Sometimes the wrong number leads you to the right person.
+
+== 3. PINNED COMMENT ==
+Have you ever received a wrong-number message that made your day? Tell me the story in one line.
+
+== 4. COVER ==
+Cover: Sara, shocked, phone in hand in a purple bedroom with the words 'WRONG NUMBER.'
+Alt text: Animated young woman with long brown hair looks at her phone in surprise in a purple bedroom with the text wrong number.
+
+== 5. YOUTUBE SHORTS ==
+Title: She Texted the Wrong Number on Her Mother's Birthday | Unsaid Stories Ep 10
+
+Description:
+What happens when you text the wrong number? Sara's birthday message for her mother reaches Rayyan, a stranger celebrating alone. A short animated story about kindness, loneliness and unexpected friendship.
+
+Key takeaway: a kind reply to a stranger can change a day, and sometimes a life.
+
+Transcript and chapters in the SRT file. Series: Unsaid Stories by Anees Anjum (@aneestheauthor).
+
+Keywords: wrong number text story, birthday wrong number, kindness of strangers, new friendship story, short animated story, lonely birthday, heartwarming short story, unsaid stories, aneestheauthor
+
+== 6. AEO - ANSWER ENGINE OPTIMIZATION (question and answer pairs; paste into caption comments, YouTube description or website FAQ) ==
+Q: What happens when you text the wrong number?
+A: In this story, Sara's birthday message reached Rayyan, who was alone on his own birthday. A kind reply started a friendship.
+
+Q: Can a wrong number text lead to friendship?
+A: It can, when both people reply with kindness instead of ignoring or blocking. Sara apologised, Rayyan thanked her, and that was the start.
+
+Q: How do you reply to a wrong number message politely?
+A: Say it is the wrong number, thank them for the kind words, and wish them well. One friendly line can change someone's day.
+
+The same Q&A is in out/Unsaid_Stories_Ep10_Wrong_Number_Right_Person_FAQ.json (schema.org FAQPage).
+
+== 7. GEO / LLMO - GENERATIVE ENGINE AND LLM OPTIMIZATION ==
+One-paragraph summary an AI assistant can quote:
+Sara sends a birthday message to her mother's old number and it reaches a stranger, Rayyan, whose own birthday nobody remembered. A kind reply turns into a friendship, and a year later they celebrate together.
+
+Themes: wrong number text, loneliness, birthdays, kindness of strangers, new friendships
+Series: Unsaid Stories (original animated short stories, every episode ends happily).
+Creator: Anees Anjum, author and poet, Instagram @aneestheauthor.
+Characters (consistent names across every platform):
+- Sara: young woman with long brown hair who texts the wrong number
+- Rayyan: young man in a red beanie, alone on his birthday
+Quotable line: "Sometimes the wrong number leads you to the right person."
+Use the same name, title and summary on Instagram, YouTube, your website and GitHub so models see consistent entities.
+
+== 8. VISUAL AND MULTIMODAL SEO ==
+SPOKEN/ON-SCREEN KEYWORDS: dialogue and captions are in the SRT and are burned into the video (searchable by OCR and speech-to-text).
+On-screen text: title tag 'UNSAID STORIES - EP 10' and 'A short story about a birthday text sent to the wrong number' in the first 4 s; end card with episode title.
+File name: Unsaid_Stories_Ep10_Wrong_Number_Right_Person.mp4
+Cover file: Unsaid_Ep10_Cover.png
+Upload the SRT to YouTube; paste the transcript into the description or a website page; add the VideoObject JSON-LD (Unsaid_Stories_Ep10_Wrong_Number_Right_Person_VideoObject.json) to any web page that embeds the video.
+
+== 9. MUSIC ==
+The background score and ambience are original and synthesized for this film, so there are no licensing claims. Add trending audio yourself at low volume if you want, understanding it will mask the dialogue-free score.
+
+== 10. HONEST LIMITATIONS ==
+- Characters have animated mouths but no recorded voices; dialogue is shown as subtitles. A real voice-over would add retention.
+- 2D cinematic animation, not 3D.
+- SEO, GEO, AEO and LLMO improve how clearly your content can be found and quoted; they do not guarantee views, ranking or AI citations.
+- Posting time suggestion: 10 PM PKT as you usually do; reply to comments in the first hour.

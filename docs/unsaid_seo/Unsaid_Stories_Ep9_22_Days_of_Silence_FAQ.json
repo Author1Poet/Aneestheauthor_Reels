@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why did he stop replying for 22 days?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In this story, Daniyal's father had heart surgery that week and Daniyal froze, afraid of being seen as weak. Silence was fear, not rejection."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does silence always mean someone has stopped caring?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Silence can mean someone is overwhelmed, grieving or afraid. The kindest next step is one honest message asking if they are okay."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should you do if someone goes quiet on you?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Send one clear, caring message, give them time, and ask directly when you meet. Noor did exactly this and it led to the truth."
+      }
+    }
+  ]
+}

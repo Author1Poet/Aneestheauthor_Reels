@@ -1,0 +1,43 @@
+BLUE=(160,205,255); PINK=(255,170,200)
+EP = dict(
+ num=10, slug="Unsaid_Stories_Ep10_Wrong_Number_Right_Person", short="Wrong Number, Right Person",
+ tagline="A short story about a birthday text sent to the wrong number",
+ cast=dict(sa=("sara","SARA",3,("soft","chest","phone"),PINK), ry=("rayyan","RAYYAN",4,("sad","chest","phone"),BLUE)),
+ hook=[[("She",0),("texted",0),("the",0)],[("wrong",1),("number.",1)]],
+ quote=["Sometimes the wrong number","leads you to","the right person."],
+ shots=[
+  dict(n="A", d=4.0, bg=("bed_night",420,4.5), grade="night", fg=["bed"], push=.05,
+       actors=[dict(k="sa",cx=540,cy=960,k_=1.04,zoom=.05,emo="soft",look="phone",typing=True,side=-1,col=(255,190,150),chg=[(2.6,"smile","phone",.5)])]),
+  dict(n="B", d=5.2, bg=("bed_night",420,14,.30), grade="night",
+       screen=("chat",dict(name="Ammi",status="old number",day="Today  ·  Ammi's birthday",av=(150,70,90),
+         msgs=[dict(side="out",text="Happy birthday, Ammi! Love you.",t=.3,tag="Delivered"),
+               dict(side="in",text="Sorry, I think this is the wrong number.",t=2.2),
+               dict(side="in",text="But thank you. It's my birthday today.",t=3.6)]))),
+  dict(n="C", d=4.2, bg=("living",420,6), grade="night", fg=[], push=.04,
+       actors=[dict(k="ry",cx=540,cy=985,k_=1.14,emo="sad",look="phone",chg=[(1.0,"soft","phone",.5),(3.4,"smile","phone",.5)],col=(255,200,140))]),
+  dict(n="D", d=3.8, bg=("bed_night",300,6), grade="night",
+       actors=[dict(k="sa",cx=540,cy=985,k_=1.14,emo="shock",look="phone",chg=[(1.9,"laugh","phone",.5)])]),
+  dict(n="E", d=5.2, bg=("bed_night",420,14,.30), grade="warm",
+       screen=("chat",dict(name="Unknown number",status="online",av=(60,100,170),
+         msgs=[dict(side="in",text="It's okay. I'm Rayyan.",t=.3),
+               dict(side="out",text="I'm Sara. Happy birthday, Rayyan!",t=1.7),
+               dict(side="in",text="Best message I got all day.",t=3.4)]))),
+  dict(n="F", d=3.6, bg=("living",420,6), grade="warm",
+       actors=[dict(k="ry",cx=540,cy=985,k_=1.14,emo="smile",look="phone",chg=[(1.6,"laugh","phone",.5)])]),
+  dict(n="G", d=4.4, bg=("living",320,3), grade="warm", fg=["table"], items=("cup","cup2","plate"), cap=("One year later",.1,1.8,190),
+       actors=[dict(k="sa",cx=820,cy=960,k_=.82,emo="smile",look="left",col=(255,196,130)),
+               dict(k="ry",cx=300,cy=980,k_=.82,emo="smile",look="right",side=1)]),
+  dict(n="H", d=4.6, bg=("living",320,3), grade="warm", fg=["table"], items=("cup","cup2","plate"), quote=True, push=.06,
+       actors=[dict(k="sa",cx=820,cy=960,k_=.84,emo="laugh",look="left"),
+               dict(k="ry",cx=300,cy=980,k_=.84,emo="laugh",look="right",side=1)]),
+  dict(n="END", d=2.4, bg=("living",320,3), grade="warm", end=True),
+ ],
+ lines=[
+  ("C",.4,3.8,"ry","Nobody remembered my birthday. Then a stranger did.","sad"),
+  ("D",.3,2.8,"sa","Oh no, wrong number! I'm so sorry!","shock"),
+  ("F",.3,2.6,"ry","Best wrong number of my life.","smile"),
+  ("G",.6,4.1,"sa","Happy birthday, Rayyan. Right number this time.","smile"),
+  ("H",.3,2.0,"ry","Best birthday ever.","laugh"),
+ ])
+EP["sfx"]=[("A",1.0,"type",1.6),("B",.3,"send"),("B",2.2,"buzz"),("B",2.25,"chime"),("B",3.6,"chime"),("C",.2,"chime"),("E",1.7,"send"),("E",3.4,"chime"),("G",.2,"ding")]
+EP["intensity"]=[("A",.3),("C",.3),("D",.45),("E",.5),("F",.6),("G",.8),("H",.95)]

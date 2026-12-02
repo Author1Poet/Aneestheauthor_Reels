@@ -150,7 +150,7 @@ ACT = dict(hn=A.Actor("hamza_night", TR["hn"].k, seed=3), hh=A.Actor("hamza_home
 class Street:
     mood = dict(tint=(1, 1, 1), key=(255, 240, 220), key_dir=-1, key_k=.2)
     vig = .3
-    def __init__(s):
+    def __init__(s, label="MERIDIAN TECH"):
         import scenes as SC2
         d = SC2.lin("sky", [(0, "#79b6ee", 1), (1, "#dcefff", 1)]) + SC2.lin("glass", [(0, "#6f95b8", 1), (1, "#3f5f82", 1)])
         b = ['<rect width="1080" height="960" fill="url(#sky)"/>']
@@ -164,7 +164,7 @@ class Street:
         for r in range(10):
             for c in range(6):
                 b.append(f'<rect x="{10 + c * 82}" y="{90 + r * 54}" width="72" height="44" fill="#9fc4e8" opacity="{.55 + .3 * ((r + c) % 2)}"/>')
-        b.append('<rect x="60" y="500" width="380" height="64" rx="8" fill="#10233a"/><text x="250" y="545" font-family="Inter" font-size="40" font-weight="800" fill="#fff" text-anchor="middle">MERIDIAN TECH</text>')
+        b.append(f'<rect x="60" y="500" width="380" height="64" rx="8" fill="#10233a"/><text x="250" y="545" font-family="Inter" font-size="40" font-weight="800" fill="#fff" text-anchor="middle">{label}</text>')
         b.append('<rect x="0" y="640" width="1080" height="320" fill="#b8b4ac"/><rect x="0" y="640" width="1080" height="14" fill="#d6d2c8"/>')
         b.append('<rect x="820" y="470" width="14" height="190" fill="#4a3a2a"/><circle cx="827" cy="430" r="110" fill="#5a9a52"/><circle cx="760" cy="470" r="70" fill="#4c8a46"/><circle cx="900" cy="470" r="76" fill="#4c8a46"/>')
         s.static = SC2.svg("".join(b), d)

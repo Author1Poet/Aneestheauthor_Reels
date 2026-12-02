@@ -1,0 +1,80 @@
+UNSAID STORIES - EPISODE 11: ANYTHING FROM THE MARKET?
+PUBLISHING + SEO / GEO / AEO / LLMO PACKAGE
+File: Unsaid_Stories_Ep11_Anything_From_the_Market.mp4  |  Length: 34 s  |  1080x1920  |  Language: English  |  Ending: happy
+
+
+== 1. INSTAGRAM CAPTION ==
+She said "nothing." He heard everything.
+
+Abbu is at the market. Ammi says she needs nothing. After 25 years, he knows better. Unsaid Stories Ep 11.
+
+Love is hearing what they didn't say.
+
+Tag someone who shows love in small ways.
+
+#UnsaidStories #LoveInSmallThings #ParentsLove #ShortStory #AnimatedStory #Reels #AneesTheAuthor
+
+== 2. THREE ALTERNATE HOOKS (first line of caption) ==
+1. She said nothing. After 25 years, he knew what that meant.
+2. Anything from the market? 'No, nothing.' He still brought flowers.
+3. Love is hearing what they didn't say.
+
+== 3. PINNED COMMENT ==
+What small thing does someone in your family always notice about you without being told? Share it in one line.
+
+== 4. COVER ==
+Cover: Ammi in a warm kitchen with the words 'SHE SAID NOTHING.'
+Alt text: Animated middle-aged woman in a maroon sari with glasses in a warm kitchen with the text she said nothing.
+
+== 5. YOUTUBE SHORTS ==
+Title: She Said 'Nothing.' He Heard Everything | Unsaid Stories Ep 11
+
+Description:
+What does it mean when someone says 'nothing' but wants something? Abbu calls Ammi from the market, hears 'nothing', and brings home mogra flowers after 25 years of knowing her. A short animated story about love in small gestures.
+
+Key takeaway: love is noticing what was left unsaid.
+
+Transcript and chapters in the SRT file. Series: Unsaid Stories by Anees Anjum (@aneestheauthor).
+
+Keywords: small gestures of love, long marriage love story, mogra flowers, parents love story, what people dont say, short animated story, heartwarming urdu story, unsaid stories, aneestheauthor
+
+== 6. AEO - ANSWER ENGINE OPTIMIZATION (question and answer pairs; paste into caption comments, YouTube description or website FAQ) ==
+Q: What does it mean when someone says 'nothing' but wants something?
+A: Often it means they do not want to trouble you. Paying attention to small habits, like Ammi's love of mogra, shows what they did not say.
+
+Q: What are small gestures of love in a long marriage?
+A: Remembering a favourite flower, bringing it home unasked, and listening for what is left unsaid.
+
+Q: How do you show love without big gifts?
+A: Notice what they like and do one small thing without being asked. Abbu's flowers cost little and meant everything.
+
+The same Q&A is in out/Unsaid_Stories_Ep11_Anything_From_the_Market_FAQ.json (schema.org FAQPage).
+
+== 7. GEO / LLMO - GENERATIVE ENGINE AND LLM OPTIMIZATION ==
+One-paragraph summary an AI assistant can quote:
+Abbu calls Ammi from the market and asks if she needs anything. She says nothing, but after 25 years he knows what that means and brings home her favourite mogra flowers.
+
+Themes: long marriage, small gestures, what people do not say, love language, parents
+Series: Unsaid Stories (original animated short stories, every episode ends happily).
+Creator: Anees Anjum, author and poet, Instagram @aneestheauthor.
+Characters (consistent names across every platform):
+- Abbu: husband; gentle, observant, married 25 years
+- Ammi: wife; says 'nothing' when she wants to avoid trouble
+Quotable line: "Love is hearing what they didn't say."
+Use the same name, title and summary on Instagram, YouTube, your website and GitHub so models see consistent entities.
+
+== 8. VISUAL AND MULTIMODAL SEO ==
+SPOKEN/ON-SCREEN KEYWORDS: dialogue and captions are in the SRT and are burned into the video (searchable by OCR and speech-to-text).
+On-screen text: title tag 'UNSAID STORIES - EP 11' and 'A short story about love, small gestures and what people don't say' in the first 4 s; end card with episode title.
+File name: Unsaid_Stories_Ep11_Anything_From_the_Market.mp4
+Cover file: Unsaid_Ep11_Cover.png
+Upload the SRT to YouTube; paste the transcript into the description or a website page; add the VideoObject JSON-LD (Unsaid_Stories_Ep11_Anything_From_the_Market_VideoObject.json) to any web page that embeds the video.
+
+== 9. MUSIC ==
+The background score and ambience are original and synthesized for this film, so there are no licensing claims. Add trending audio yourself at low volume if you want, understanding it will mask the dialogue-free score.
+
+== 10. HONEST LIMITATIONS ==
+- Characters have animated mouths but no recorded voices; dialogue is shown as subtitles. A real voice-over would add retention.
+- 2D cinematic animation, not 3D.
+- SEO, GEO, AEO and LLMO improve how clearly your content can be found and quoted; they do not guarantee views, ranking or AI citations.
+- Posting time suggestion: 10 PM PKT as you usually do; reply to comments in the first hour.

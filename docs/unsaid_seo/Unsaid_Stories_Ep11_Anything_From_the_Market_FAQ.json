@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does it mean when someone says 'nothing' but wants something?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Often it means they do not want to trouble you. Paying attention to small habits, like Ammi's love of mogra, shows what they did not say."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are small gestures of love in a long marriage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Remembering a favourite flower, bringing it home unasked, and listening for what is left unsaid."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you show love without big gifts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Notice what they like and do one small thing without being asked. Abbu's flowers cost little and meant everything."
+      }
+    }
+  ]
+}
