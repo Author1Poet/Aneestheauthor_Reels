@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Who should say sorry first in a friendship?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The one who values the friendship more. Rayyan went first and saved a month of silence."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you apologise to a friend?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Send a short honest message such as I'm sorry, I was wrong, then meet in person."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is it hard to say sorry?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pride. Rayyan and Daniyal admit they were just stubborn."
+      }
+    }
+  ]
+}

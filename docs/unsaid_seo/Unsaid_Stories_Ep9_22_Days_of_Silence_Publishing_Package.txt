@@ -71,10 +71,7 @@ Cover file: Unsaid_Ep9_Cover.png
 Upload the SRT to YouTube; paste the transcript into the description or a website page; add the VideoObject JSON-LD (Unsaid_Stories_Ep9_22_Days_of_Silence_VideoObject.json) to any web page that embeds the video.
 
 == 9. MUSIC AND AUDIO ==
-Rain has been removed from the sound. Two versions are supplied:
-- ..._NoRain_WithScore.mp4: quiet original score + room ambience + effects.
-- ..._NoRain_NoMusic_AddYourOwnAudio.mp4: only room ambience and effects, ready for a trending track.
-How to add trending audio: upload the NoMusic version, tap Add audio in Instagram and pick a trending track from the Trending arrow list (soft piano, cinematic or emotional tracks suit this story). Set the track volume low (about 15-25%) so the ambience stays audible. Use only tracks from Instagram's own library on Instagram; I cannot download or license trending commercial songs, and they are not in this file.
+The file named ..._WithCover_ReadyForTrendingAudio.mp4 has the cover as its first 0.7 s and no music or ambience, only very quiet effects. Upload it, tap Add audio in Instagram and choose a trending track from Instagram's own list (soft piano or cinematic suits these stories), at about 40-60% volume. Each episode gets its own track. I cannot download or license trending songs, so none is included.
 
 == 10. HONEST LIMITATIONS ==
 - Characters have animated mouths but no recorded voices; dialogue is shown as subtitles. A real voice-over would add retention.

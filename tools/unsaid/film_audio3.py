@@ -8,7 +8,7 @@ def thump(rng, v=1.0):
     n = int(SR * .12); x = np.arange(n) / SR
     return (np.sin(2 * np.pi * 70 * x) * np.exp(-x / .03) * .6 * v + AU.lp(rng.normal(0, 1, n), 400, 1) * np.exp(-x / .02) * .2).astype(np.float32)
 
-def build(path, score=True):
+def build(path, score=True, beds_on=True):
     EP = F3.EP; T0 = F3.T0; TOTAL = F3.TOTAL
     dur = TOTAL + .5; m = Mix(dur); rng = np.random.default_rng(31); n = int(SR * dur)
     def bed(kind):
@@ -31,7 +31,7 @@ def build(path, score=True):
         if runs and runs[-1][0] == k and abs(runs[-1][2] - a) < 1e-6: runs[-1][2] = b
         else: runs.append([k, a, b])
     for k, a, b in runs:
-        beds.setdefault(k, bed(k)); seg(max(0, a - .3), b + .3, beds[k])
+        if beds_on: beds.setdefault(k, bed(k)); seg(max(0, a - .3), b + .3, beds[k])
     # sfx from spec
     for (sh, off, kind, *arg) in EP.get("sfx", []):
         t = T0[sh][0] + off
@@ -67,4 +67,4 @@ def build(path, score=True):
     with wave.open(path, "wb") as w:
         w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((out * 32767).astype(np.int16).tobytes())
 if __name__ == "__main__":
-    F3.load(sys.argv[1]); build(sys.argv[2], sys.argv[3]!='0' if len(sys.argv)>3 else True)
+    F3.load(sys.argv[1]); build(sys.argv[2], sys.argv[3]!='0' if len(sys.argv)>3 else True, sys.argv[4]!='0' if len(sys.argv)>4 else True)

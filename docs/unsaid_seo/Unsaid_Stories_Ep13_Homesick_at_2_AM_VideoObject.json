@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "Does Homesickness Ever Go Away? | Unsaid Stories Ep 13",
+  "description": "Zoya, far from home, messages her mother at 2 AM that she is homesick. Ammi tells her homesickness is just love with nowhere to go, and four years later Zoya comes home.",
+  "thumbnailUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/covers/unsaid/Unsaid_Ep13_Cover.png",
+  "uploadDate": "2026-12-02",
+  "duration": "PT0M35S",
+  "contentUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/reels/unsaid/Unsaid_Stories_Ep13_Homesick_at_2_AM.mp4",
+  "inLanguage": "en",
+  "genre": "Animated short story",
+  "keywords": "does homesickness go away, homesick living abroad, how to cope with homesickness, mother and daughter story, studying away from home, short animated story, unsaid stories, aneestheauthor",
+  "creator": {
+    "@type": "Person",
+    "name": "Anees Anjum",
+    "alternateName": "aneestheauthor",
+    "sameAs": [
+      "https://www.instagram.com/aneestheauthor/"
+    ]
+  },
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "Unsaid Stories"
+  },
+  "transcript": "Beta, homesickness is just love with nowhere to go. Does it ever go away? It gets lighter. Call me every night. Ammi, I'm home! Now eat first. Then talk.",
+  "about": [
+    "homesickness",
+    "living away from home",
+    "mothers and daughters",
+    "love",
+    "coming home"
+  ]
+}

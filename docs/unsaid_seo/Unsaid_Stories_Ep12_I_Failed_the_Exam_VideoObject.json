@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "What Should You Say to Someone Who Failed an Exam? | Unsaid Stories Ep 12",
+  "description": "Hamza fails his exam and is afraid to tell his father. Abbu replies that failing one exam is not failing at life, and six months later Hamza passes.",
+  "thumbnailUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/covers/unsaid/Unsaid_Ep12_Cover.png",
+  "uploadDate": "2026-12-02",
+  "duration": "PT0M36S",
+  "contentUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/reels/unsaid/Unsaid_Stories_Ep12_I_Failed_the_Exam.mp4",
+  "inLanguage": "en",
+  "genre": "Animated short story",
+  "keywords": "failed exam what to say, how to tell parents you failed, exam failure motivation, father and son story, second chance story, short animated story, unsaid stories, aneestheauthor",
+  "creator": {
+    "@type": "Person",
+    "name": "Anees Anjum",
+    "alternateName": "aneestheauthor",
+    "sameAs": [
+      "https://www.instagram.com/aneestheauthor/"
+    ]
+  },
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "Unsaid Stories"
+  },
+  "transcript": "Failing one exam is not failing at life. You're not angry, Abbu? Angry? I'm proud you told me the truth. Thank you for believing in me. That's what fathers are for.",
+  "about": [
+    "exam failure",
+    "fathers and sons",
+    "honesty",
+    "second chances",
+    "parental support"
+  ]
+}

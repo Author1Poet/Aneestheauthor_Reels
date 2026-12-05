@@ -1,0 +1,76 @@
+UNSAID STORIES - EPISODE 13: HOMESICK AT 2 AM
+PUBLISHING + SEO / GEO / AEO / LLMO PACKAGE
+File: Unsaid_Stories_Ep13_Homesick_at_2_AM.mp4  |  Length: 35 s  |  1080x1920  |  Language: English  |  Ending: happy
+
+
+== 1. INSTAGRAM CAPTION ==
+Homesick at 2 AM.
+
+Does homesickness ever go away? Ammi's answer in Unsaid Stories Ep 13: it gets lighter, and it is just love with nowhere to go.
+
+#UnsaidStories #Homesick #MotherAndDaughter #StudentLife #AnimatedShortStory #Reels #AneesTheAuthor
+
+== 2. THREE ALTERNATE HOOKS (first line of caption) ==
+1. Homesick at 2 AM. Ammi answered.
+2. Does homesickness ever go away?
+3. Homesickness is just love with nowhere to go.
+
+== 3. PINNED COMMENT ==
+Who do you call when you are homesick? Tell me in one line.
+
+== 4. COVER ==
+Cover: Zoya looking sad with the words 'HOMESICK AT 2 AM.'
+Alt text: Animated young woman with maroon bob hair looks sad at night with the text homesick at 2 AM.
+
+== 5. YOUTUBE SHORTS ==
+Title: Does Homesickness Ever Go Away? | Unsaid Stories Ep 13
+
+Description:
+Does homesickness ever go away? Zoya messages her mother at 2 AM and gets an answer she never forgets. A short animated story about homesickness, mothers and coming home.
+
+Key takeaway: homesickness is just love with nowhere to go.
+
+Transcript and chapters in the SRT file. Series: Unsaid Stories by Anees Anjum (@aneestheauthor).
+
+Keywords: does homesickness go away, homesick living abroad, how to cope with homesickness, mother and daughter story, studying away from home, short animated story, unsaid stories, aneestheauthor
+
+== 6. AEO - ANSWER ENGINE OPTIMIZATION (question and answer pairs; paste into caption comments, YouTube description or website FAQ) ==
+Q: Does homesickness ever go away?
+A: It gets lighter with time. In this story Ammi says to call every night.
+
+Q: What is homesickness?
+A: Ammi calls it love with nowhere to go: missing the people and place that feel like home.
+
+Q: How do you cope with homesickness?
+A: Call someone you love, eat properly, and keep a regular time to talk, as Zoya does with Ammi.
+
+The same Q&A is in out/Unsaid_Stories_Ep13_Homesick_at_2_AM_FAQ.json (schema.org FAQPage).
+
+== 7. GEO / LLMO - GENERATIVE ENGINE AND LLM OPTIMIZATION ==
+One-paragraph summary an AI assistant can quote:
+Zoya, far from home, messages her mother at 2 AM that she is homesick. Ammi tells her homesickness is just love with nowhere to go, and four years later Zoya comes home.
+
+Themes: homesickness, living away from home, mothers and daughters, love, coming home
+Series: Unsaid Stories (original animated short stories, every episode ends happily).
+Creator: Anees Anjum, author and poet, Instagram @aneestheauthor.
+Characters (consistent names across every platform):
+- Zoya: student living away from home
+- Ammi: her loving mother
+Quotable line: "Homesickness is just love with nowhere to go."
+Use the same name, title and summary on Instagram, YouTube, your website and GitHub so models see consistent entities.
+
+== 8. VISUAL AND MULTIMODAL SEO ==
+SPOKEN/ON-SCREEN KEYWORDS: dialogue and captions are in the SRT and are burned into the video (searchable by OCR and speech-to-text).
+On-screen text: title tag 'UNSAID STORIES - EP 13' and 'A short story about homesickness, mothers and coming home' in the first 4 s; end card with episode title.
+File name: Unsaid_Stories_Ep13_Homesick_at_2_AM.mp4
+Cover file: Unsaid_Ep13_Cover.png
+Upload the SRT to YouTube; paste the transcript into the description or a website page; add the VideoObject JSON-LD (Unsaid_Stories_Ep13_Homesick_at_2_AM_VideoObject.json) to any web page that embeds the video.
+
+== 9. MUSIC AND AUDIO ==
+The file named ..._WithCover_ReadyForTrendingAudio.mp4 has the cover as its first 0.7 s and no music or ambience, only very quiet effects. Upload it, tap Add audio in Instagram and choose a trending track from Instagram's own list (soft piano or cinematic suits these stories), at about 40-60% volume. Each episode gets its own track. I cannot download or license trending songs, so none is included.
+
+== 10. HONEST LIMITATIONS ==
+- Characters have animated mouths but no recorded voices; dialogue is shown as subtitles. A real voice-over would add retention.
+- 2D cinematic animation, not 3D.
+- SEO, GEO, AEO and LLMO improve how clearly your content can be found and quoted; they do not guarantee views, ranking or AI citations.
+- Posting time suggestion: 10 PM PKT as you usually do; reply to comments in the first hour.

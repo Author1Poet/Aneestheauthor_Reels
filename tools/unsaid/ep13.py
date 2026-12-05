@@ -1,0 +1,40 @@
+BLUE=(160,205,255); GOLD=(255,214,120); PINK=(255,170,200)
+EP = dict(
+ num=13, slug="Unsaid_Stories_Ep13_Homesick_at_2_AM", short="Homesick at 2 AM",
+ tagline="A short story about homesickness, mothers and coming home",
+ cast=dict(zy=("zoya","ZOYA",3,("sad","chest","phone"),PINK), am=("ammi","AMMI",4,("soft","chest","phone"),GOLD)),
+ hook=[[("Homesick",1),("at",0),("2",0),("AM.",1)],[("Ammi",0),("answered.",1)]],
+ quote=["Homesickness is just love","with nowhere to go."],
+ shots=[
+  dict(n="A", d=4.0, bg=("desk",540,4.5), grade="night", push=.05,
+       actors=[dict(k="zy",cx=540,cy=975,k_=1.06,zoom=.05,emo="sad",look="phone",col=(160,190,255))]),
+  dict(n="B", d=5.2, bg=("desk",540,14,.30), grade="night",
+       screen=("chat",dict(name="Ammi",status="online",av=(150,70,90),day="2:00 AM",
+         msgs=[dict(side="out",text="Ammi, I miss home so much.",t=.3,tag="Seen"),
+               dict(side="in",text="Have you eaten, beta?",t=2.0),
+               dict(side="in",text="Call me. I'm awake.",t=3.4)]))),
+  dict(n="C", d=4.2, bg=("kitchen",700,5), grade="night",
+       actors=[dict(k="am",cx=560,cy=985,k_=1.14,emo="soft",look="phone",chg=[(3.2,"smile","phone",.5)])]),
+  dict(n="D", d=3.2, bg=("desk",540,6), grade="night",
+       actors=[dict(k="zy",cx=540,cy=985,k_=1.14,emo="hurt",look="phone",chg=[(1.8,"sad","phone",.5)])]),
+  dict(n="E", d=4.0, bg=("kitchen",700,5), grade="warm",
+       actors=[dict(k="am",cx=560,cy=985,k_=1.14,emo="smile",look="phone",chg=[(2.8,"soft","phone",.5)])]),
+  dict(n="F", d=4.0, bg=("kitchen",820,2.2), grade="warm", fg=["ktable"], rays=820, cap=("Four years later",.1,1.8,190),
+       actors=[dict(k="am",cx=800,cy=950,k_=.80,emo="soft",look="left",chg=[(1.9,"shock","left",.5)]),
+               dict(k="zy",cx=280,cy=1020,k_=.82,walk=(1250,280,.8,2.3),emo="smile",look="right",side=1)]),
+  dict(n="G", d=3.8, bg=("kitchen",700,5), grade="warm",
+       actors=[dict(k="am",cx=560,cy=985,k_=1.14,emo="relief",look="left",chg=[(1.0,"smile","left",.5),(2.6,"laugh","left",.5)])]),
+  dict(n="H", d=4.6, bg=("kitchen",820,2.2), grade="warm", fg=["ktable"], rays=820, quote=True, push=.06,
+       actors=[dict(k="am",cx=800,cy=950,k_=.84,emo="laugh",look="left"),
+               dict(k="zy",cx=280,cy=1020,k_=.86,emo="laugh",look="right",side=1)]),
+  dict(n="END", d=2.4, bg=("kitchen",820,2.2), grade="warm", end=True),
+ ],
+ lines=[
+  ("C",.3,3.6,"am","Beta, homesickness is just love with nowhere to go.","soft"),
+  ("D",.3,2.4,"zy","Does it ever go away?","hurt"),
+  ("E",.3,3.6,"am","It gets lighter. Call me every night.","smile"),
+  ("F",2.3,3.8,"zy","Ammi, I'm home!","smile"),
+  ("G",.3,2.6,"am","Now eat first. Then talk.","relief"),
+ ])
+EP["sfx"]=[("A",1.0,"type",1.4),("B",.3,"send"),("B",2.0,"chime"),("B",3.4,"chime"),("F",.8,"steps",6),("F",2.2,"door"),("H",1.5,"ding")]
+EP["intensity"]=[("A",.3),("C",.3),("E",.5),("F",.75),("G",.85),("H",.95)]

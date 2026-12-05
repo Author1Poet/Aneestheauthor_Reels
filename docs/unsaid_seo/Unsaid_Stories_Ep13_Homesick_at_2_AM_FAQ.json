@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does homesickness ever go away?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It gets lighter with time. In this story Ammi says to call every night."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is homesickness?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ammi calls it love with nowhere to go: missing the people and place that feel like home."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you cope with homesickness?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Call someone you love, eat properly, and keep a regular time to talk, as Zoya does with Ammi."
+      }
+    }
+  ]
+}

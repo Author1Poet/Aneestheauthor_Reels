@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What should you say to someone who failed an exam?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tell them one failed exam is not failing at life, thank them for being honest, and offer to try again together."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you tell your parents you failed?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tell them the truth early and plainly. In this story, honesty earned Hamza pride instead of anger."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is failing an exam the end?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It is one chapter, not the whole story. Hamza passed six months later."
+      }
+    }
+  ]
+}

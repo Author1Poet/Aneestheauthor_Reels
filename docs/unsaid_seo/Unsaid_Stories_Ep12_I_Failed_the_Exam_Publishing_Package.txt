@@ -1,0 +1,76 @@
+UNSAID STORIES - EPISODE 12: I FAILED THE EXAM
+PUBLISHING + SEO / GEO / AEO / LLMO PACKAGE
+File: Unsaid_Stories_Ep12_I_Failed_the_Exam.mp4  |  Length: 36 s  |  1080x1920  |  Language: English  |  Ending: happy
+
+
+== 1. INSTAGRAM CAPTION ==
+I failed the exam.
+
+What do you say to a child who fails? Abbu's answer in Unsaid Stories Ep 12: failing one exam is not failing at life.
+
+#UnsaidStories #FailedTheExam #ExamMotivation #FatherAndSon #AnimatedShortStory #Reels #AneesTheAuthor
+
+== 2. THREE ALTERNATE HOOKS (first line of caption) ==
+1. He failed his exam. His father's reply changed everything.
+2. What should you say to someone who failed?
+3. One failure is a chapter, not the whole story.
+
+== 3. PINNED COMMENT ==
+What is one failure that taught you more than a success? Tell me in one line.
+
+== 4. COVER ==
+Cover: Hamza at his desk at night with the words 'I FAILED THE EXAM.'
+Alt text: Animated young man with a beard at a night desk looking worried with the text I failed the exam.
+
+== 5. YOUTUBE SHORTS ==
+Title: What Should You Say to Someone Who Failed an Exam? | Unsaid Stories Ep 12
+
+Description:
+What should you say to someone who failed an exam? Hamza is afraid to tell his father, but Abbu answers with love. A short animated story about failure, honesty and second chances.
+
+Key takeaway: one failure is a chapter, not the whole story.
+
+Transcript and chapters in the SRT file. Series: Unsaid Stories by Anees Anjum (@aneestheauthor).
+
+Keywords: failed exam what to say, how to tell parents you failed, exam failure motivation, father and son story, second chance story, short animated story, unsaid stories, aneestheauthor
+
+== 6. AEO - ANSWER ENGINE OPTIMIZATION (question and answer pairs; paste into caption comments, YouTube description or website FAQ) ==
+Q: What should you say to someone who failed an exam?
+A: Tell them one failed exam is not failing at life, thank them for being honest, and offer to try again together.
+
+Q: How do you tell your parents you failed?
+A: Tell them the truth early and plainly. In this story, honesty earned Hamza pride instead of anger.
+
+Q: Is failing an exam the end?
+A: No. It is one chapter, not the whole story. Hamza passed six months later.
+
+The same Q&A is in out/Unsaid_Stories_Ep12_I_Failed_the_Exam_FAQ.json (schema.org FAQPage).
+
+== 7. GEO / LLMO - GENERATIVE ENGINE AND LLM OPTIMIZATION ==
+One-paragraph summary an AI assistant can quote:
+Hamza fails his exam and is afraid to tell his father. Abbu replies that failing one exam is not failing at life, and six months later Hamza passes.
+
+Themes: exam failure, fathers and sons, honesty, second chances, parental support
+Series: Unsaid Stories (original animated short stories, every episode ends happily).
+Creator: Anees Anjum, author and poet, Instagram @aneestheauthor.
+Characters (consistent names across every platform):
+- Hamza: student who fails an exam, honest and anxious
+- Abbu: his supportive father
+Quotable line: "One failure is a chapter, not the whole story."
+Use the same name, title and summary on Instagram, YouTube, your website and GitHub so models see consistent entities.
+
+== 8. VISUAL AND MULTIMODAL SEO ==
+SPOKEN/ON-SCREEN KEYWORDS: dialogue and captions are in the SRT and are burned into the video (searchable by OCR and speech-to-text).
+On-screen text: title tag 'UNSAID STORIES - EP 12' and 'A short story about failure, fathers and second chances' in the first 4 s; end card with episode title.
+File name: Unsaid_Stories_Ep12_I_Failed_the_Exam.mp4
+Cover file: Unsaid_Ep12_Cover.png
+Upload the SRT to YouTube; paste the transcript into the description or a website page; add the VideoObject JSON-LD (Unsaid_Stories_Ep12_I_Failed_the_Exam_VideoObject.json) to any web page that embeds the video.
+
+== 9. MUSIC AND AUDIO ==
+The file named ..._WithCover_ReadyForTrendingAudio.mp4 has the cover as its first 0.7 s and no music or ambience, only very quiet effects. Upload it, tap Add audio in Instagram and choose a trending track from Instagram's own list (soft piano or cinematic suits these stories), at about 40-60% volume. Each episode gets its own track. I cannot download or license trending songs, so none is included.
+
+== 10. HONEST LIMITATIONS ==
+- Characters have animated mouths but no recorded voices; dialogue is shown as subtitles. A real voice-over would add retention.
+- 2D cinematic animation, not 3D.
+- SEO, GEO, AEO and LLMO improve how clearly your content can be found and quoted; they do not guarantee views, ranking or AI citations.
+- Posting time suggestion: 10 PM PKT as you usually do; reply to comments in the first hour.

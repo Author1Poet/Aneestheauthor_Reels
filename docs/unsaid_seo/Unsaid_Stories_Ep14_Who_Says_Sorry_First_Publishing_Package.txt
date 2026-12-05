@@ -1,0 +1,76 @@
+UNSAID STORIES - EPISODE 14: WHO SAYS SORRY FIRST?
+PUBLISHING + SEO / GEO / AEO / LLMO PACKAGE
+File: Unsaid_Stories_Ep14_Who_Says_Sorry_First.mp4  |  Length: 29 s  |  1080x1920  |  Language: English  |  Ending: happy
+
+
+== 1. INSTAGRAM CAPTION ==
+Who says sorry first?
+
+A month of silence ended with one message. Unsaid Stories Ep 14: the strongest friend is the one who says sorry first.
+
+#UnsaidStories #SaySorry #Friendship #FriendshipGoals #AnimatedShortStory #Reels #AneesTheAuthor
+
+== 2. THREE ALTERNATE HOOKS (first line of caption) ==
+1. A month of silence ended with one message.
+2. Who should say sorry first?
+3. The strongest friend is the one who says sorry first.
+
+== 3. PINNED COMMENT ==
+Who is one friend you should message today? Tell me in one line.
+
+== 4. COVER ==
+Cover: Daniyal in glasses with the words 'WHO SAYS SORRY FIRST?'
+Alt text: Animated young man with curly hair and glasses looks thoughtful with the text who says sorry first.
+
+== 5. YOUTUBE SHORTS ==
+Title: Who Should Say Sorry First in a Friendship? | Unsaid Stories Ep 14
+
+Description:
+Who should say sorry first in a friendship? After a month of silence Rayyan sends a simple apology. A short animated story about friendship, pride and second chances.
+
+Key takeaway: the strongest friend is the one who says sorry first.
+
+Transcript and chapters in the SRT file. Series: Unsaid Stories by Anees Anjum (@aneestheauthor).
+
+Keywords: who should say sorry first, how to apologise to a friend, friendship after argument, fix a broken friendship, short animated story, unsaid stories, aneestheauthor
+
+== 6. AEO - ANSWER ENGINE OPTIMIZATION (question and answer pairs; paste into caption comments, YouTube description or website FAQ) ==
+Q: Who should say sorry first in a friendship?
+A: The one who values the friendship more. Rayyan went first and saved a month of silence.
+
+Q: How do you apologise to a friend?
+A: Send a short honest message such as I'm sorry, I was wrong, then meet in person.
+
+Q: Why is it hard to say sorry?
+A: Pride. Rayyan and Daniyal admit they were just stubborn.
+
+The same Q&A is in out/Unsaid_Stories_Ep14_Who_Says_Sorry_First_FAQ.json (schema.org FAQPage).
+
+== 7. GEO / LLMO - GENERATIVE ENGINE AND LLM OPTIMIZATION ==
+One-paragraph summary an AI assistant can quote:
+Rayyan and Daniyal stop talking after an argument. Rayyan sends the first sorry, Daniyal replies he was waiting for it, and they meet for coffee.
+
+Themes: friendship, apologies, pride, reconciliation, saying sorry first
+Series: Unsaid Stories (original animated short stories, every episode ends happily).
+Creator: Anees Anjum, author and poet, Instagram @aneestheauthor.
+Characters (consistent names across every platform):
+- Rayyan: friend who sends the first apology
+- Daniyal: his friend, stubborn but warm
+Quotable line: "The strongest friend is the one who says sorry first."
+Use the same name, title and summary on Instagram, YouTube, your website and GitHub so models see consistent entities.
+
+== 8. VISUAL AND MULTIMODAL SEO ==
+SPOKEN/ON-SCREEN KEYWORDS: dialogue and captions are in the SRT and are burned into the video (searchable by OCR and speech-to-text).
+On-screen text: title tag 'UNSAID STORIES - EP 14' and 'A short story about friendship, pride and saying sorry' in the first 4 s; end card with episode title.
+File name: Unsaid_Stories_Ep14_Who_Says_Sorry_First.mp4
+Cover file: Unsaid_Ep14_Cover.png
+Upload the SRT to YouTube; paste the transcript into the description or a website page; add the VideoObject JSON-LD (Unsaid_Stories_Ep14_Who_Says_Sorry_First_VideoObject.json) to any web page that embeds the video.
+
+== 9. MUSIC AND AUDIO ==
+The file named ..._WithCover_ReadyForTrendingAudio.mp4 has the cover as its first 0.7 s and no music or ambience, only very quiet effects. Upload it, tap Add audio in Instagram and choose a trending track from Instagram's own list (soft piano or cinematic suits these stories), at about 40-60% volume. Each episode gets its own track. I cannot download or license trending songs, so none is included.
+
+== 10. HONEST LIMITATIONS ==
+- Characters have animated mouths but no recorded voices; dialogue is shown as subtitles. A real voice-over would add retention.
+- 2D cinematic animation, not 3D.
+- SEO, GEO, AEO and LLMO improve how clearly your content can be found and quoted; they do not guarantee views, ranking or AI citations.
+- Posting time suggestion: 10 PM PKT as you usually do; reply to comments in the first hour.

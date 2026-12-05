@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "Who Should Say Sorry First in a Friendship? | Unsaid Stories Ep 14",
+  "description": "Rayyan and Daniyal stop talking after an argument. Rayyan sends the first sorry, Daniyal replies he was waiting for it, and they meet for coffee.",
+  "thumbnailUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/covers/unsaid/Unsaid_Ep14_Cover.png",
+  "uploadDate": "2026-12-02",
+  "duration": "PT0M29S",
+  "contentUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/reels/unsaid/Unsaid_Stories_Ep14_Who_Says_Sorry_First.mp4",
+  "inLanguage": "en",
+  "genre": "Animated short story",
+  "keywords": "who should say sorry first, how to apologise to a friend, friendship after argument, fix a broken friendship, short animated story, unsaid stories, aneestheauthor",
+  "creator": {
+    "@type": "Person",
+    "name": "Anees Anjum",
+    "alternateName": "aneestheauthor",
+    "sameAs": [
+      "https://www.instagram.com/aneestheauthor/"
+    ]
+  },
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "Unsaid Stories"
+  },
+  "transcript": "I missed you, my friend. Why didn't we do this a month ago? Because we're stubborn. Never again. I'll say sorry first.",
+  "about": [
+    "friendship",
+    "apologies",
+    "pride",
+    "reconciliation",
+    "saying sorry first"
+  ]
+}

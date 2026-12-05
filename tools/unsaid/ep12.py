@@ -1,0 +1,40 @@
+BLUE=(160,205,255); GOLD=(255,214,120)
+EP = dict(
+ num=12, slug="Unsaid_Stories_Ep12_I_Failed_the_Exam", short="I Failed the Exam",
+ tagline="A short story about failure, fathers and second chances",
+ cast=dict(hz=("hamza_night","HAMZA",3,("sad","chest","phone"),BLUE), ab=("abbu","ABBU",4,("soft","chest","phone"),GOLD)),
+ hook=[[("I",0),("failed",1),("the",0),("exam.",1)],[("What",0),("did",0),("Abbu",0),("say?",1)]],
+ quote=["One failure is a chapter,","not the whole story."],
+ shots=[
+  dict(n="A", d=4.0, bg=("desk",540,4.5), grade="night", push=.05,
+       actors=[dict(k="hz",cx=540,cy=975,k_=1.06,zoom=.05,emo="sad",look="phone",col=(160,190,255))]),
+  dict(n="B", d=5.4, bg=("desk",540,14,.30), grade="night",
+       screen=("chat",dict(name="Abbu",status="online",av=(150,100,60),
+         msgs=[dict(side="out",text="Abbu, I failed the exam. I'm sorry.",t=.3,tag="Seen"),
+               dict(side="in",text="Failing one exam is not failing at life.",t=2.2),
+               dict(side="in",text="Come home. We'll try again together.",t=3.8)]))),
+  dict(n="C", d=3.8, bg=("living",420,6), grade="night",
+       actors=[dict(k="ab",cx=540,cy=985,k_=1.14,emo="soft",look="phone",chg=[(2.8,"smile","phone",.5)],col=(255,200,140))]),
+  dict(n="D", d=3.2, bg=("desk",540,6), grade="night",
+       actors=[dict(k="hz",cx=540,cy=985,k_=1.14,emo="shock",look="phone",chg=[(1.8,"hurt","phone",.5)])]),
+  dict(n="E", d=4.0, bg=("living",420,6), grade="warm",
+       actors=[dict(k="ab",cx=540,cy=985,k_=1.14,emo="smile",look="phone",chg=[(2.6,"relief","phone",.5)])]),
+  dict(n="F", d=4.2, bg=("desk",540,14,.30), grade="warm", cap=("Six months later",.1,1.8,190),
+       screen=("card",dict(name="Exam Board",sub="result  ·  just now",head="Result:\nPASSED",body="Congratulations,\nHamza!",chip="Passed",av=(37,99,235)))),
+  dict(n="G", d=4.6, bg=("living",320,3), grade="warm", fg=["table"], items=("cup","cup2"), push=.04,
+       actors=[dict(k="hz",cx=300,cy=980,k_=.82,emo="smile",look="right",side=1),
+               dict(k="ab",cx=800,cy=960,k_=.82,emo="smile",look="left",col=(255,196,130))]),
+  dict(n="H", d=4.2, bg=("living",320,3), grade="warm", fg=["table"], items=("cup","cup2"), quote=True, push=.06,
+       actors=[dict(k="hz",cx=300,cy=980,k_=.84,emo="laugh",look="right",side=1),
+               dict(k="ab",cx=800,cy=960,k_=.84,emo="laugh",look="left")]),
+  dict(n="END", d=2.4, bg=("living",320,3), grade="warm", end=True),
+ ],
+ lines=[
+  ("C",.3,3.3,"ab","Failing one exam is not failing at life.","soft"),
+  ("D",.3,2.4,"hz","You're not angry, Abbu?","shock"),
+  ("E",.3,3.6,"ab","Angry? I'm proud you told me the truth.","smile"),
+  ("G",.3,2.4,"hz","Thank you for believing in me.","smile"),
+  ("G",2.6,4.3,"ab","That's what fathers are for.","smile"),
+ ])
+EP["sfx"]=[("A",1.0,"type",1.4),("B",.3,"send"),("B",2.2,"chime"),("B",3.8,"chime"),("F",.3,"chime"),("F",.35,"buzz"),("G",2.6,"ding")]
+EP["intensity"]=[("A",.3),("C",.3),("E",.5),("F",.7),("G",.85),("H",.95)]
