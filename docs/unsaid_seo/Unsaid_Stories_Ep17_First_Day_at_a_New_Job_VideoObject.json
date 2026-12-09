@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "How to Calm First Day at a New Job Nerves | Unsaid Stories Ep 17",
+  "description": "Daniyal is nervous before his first day at a new job. His mother says everyone starts as a beginner, and a welcoming colleague proves it.",
+  "thumbnailUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/covers/unsaid/Unsaid_Ep17_Cover.png",
+  "uploadDate": "2026-12-02",
+  "duration": "PT0M34S",
+  "contentUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/reels/unsaid/Unsaid_Stories_Ep17_First_Day_at_a_New_Job.mp4",
+  "inLanguage": "en",
+  "genre": "Animated short story",
+  "keywords": "first day at new job nerves, how to calm first day nerves, new job anxiety, mother advice story, starting a new job, short animated story, unsaid stories, aneestheauthor",
+  "creator": {
+    "@type": "Person",
+    "name": "Anees Anjum",
+    "alternateName": "aneestheauthor",
+    "sameAs": [
+      "https://www.instagram.com/aneestheauthor/"
+    ]
+  },
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "Unsaid Stories"
+  },
+  "transcript": "Beta, everyone starts as a beginner. What if I make a mistake? Then you learn. Now eat first. Welcome to the team, Daniyal! Lunch is on us. Thank you. I was so nervous. Everyone is, on day one.",
+  "about": [
+    "first day at work",
+    "job nerves",
+    "beginners",
+    "mother's advice",
+    "workplace welcome"
+  ]
+}

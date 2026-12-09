@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do you know a friend is not okay?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sometimes they repeat I'm fine. In this story Sara noticed Noor said it twice."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should you do if a friend says I'm fine but seems sad?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ask again, gently, and be present. Sara came over and listened."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can you support a friend who is struggling?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Show up, listen, do not rush them. If they may be in danger, encourage them to seek professional help."
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+import seo
+seo.D.update({
+15: dict(title="Is It Too Late to Start Over? | Unsaid Stories Ep 15",
+ about="Abbu begins writing a book late in life and his son Hamza wonders if it is too late. Abbu answers that the best time was twenty years ago and the next best is today. A year later his first book is published.",
+ theme="starting over, late-life dreams, writing, fathers and sons, never too late",
+ qa=[("Is it too late to start over?","No. In this story Abbu says the best time to start was twenty years ago and the next best time is today."),
+     ("Can you start writing a book later in life?","Yes. Abbu wrote one page every night and published his first book a year later."),
+     ("How do you start something new when you feel too old?","Start small and be consistent: one page a night. Ask someone you trust to be your first reader.")],
+ ig="Too old to start over?\n\nAbbu wanted to write a book. His son asked if it was too late. Abbu's answer in Unsaid Stories Ep 15: the best time was twenty years ago, the next best is today.",
+ hooks=["Abbu started writing at 62. A year later...","Is it too late to start over? Abbu's answer.","It's never too late to begin again."],
+ pin="What is one thing you keep thinking it is too late to start? Tell me in one line, and be your own first reader today.",
+ yt_desc="Is it too late to start over? Abbu starts writing his first book late in life. A short animated story about second chances, fathers and sons, and never being too late.\n\nKey takeaway: the best time to start was years ago, the next best is today.",
+ kw=["is it too late to start over","start writing later in life","never too late story","father and son story","motivational short story","short animated story","unsaid stories","aneestheauthor"],
+ tags=["#UnsaidStories","#NeverTooLate","#StartOverAgain","#FatherAndSon","#AnimatedShortStory","#Reels","#AneesTheAuthor"],
+ cover="Cover: Abbu at his desk at night with the words 'TOO OLD TO START OVER?'",
+ alt="Animated elderly man with grey hair and moustache at a night desk with the text too old to start over.",
+ chars=[("Abbu","father who starts writing his first book late in life"),("Hamza","his supportive son")]),
+16: dict(title="How Do You Know a Friend Is Not Okay? | Unsaid Stories Ep 16",
+ about="Noor tells her friend Sara she is fine, twice. Sara knows nobody who is fine says it twice and shows up at her door. They share chai at midnight.",
+ theme="mental wellbeing, friendship, checking on friends, being there, I'm fine",
+ qa=[("How do you know a friend is not okay?","Sometimes they repeat I'm fine. In this story Sara noticed Noor said it twice."),
+     ("What should you do if a friend says I'm fine but seems sad?","Ask again, gently, and be present. Sara came over and listened."),
+     ("How can you support a friend who is struggling?","Show up, listen, do not rush them. If they may be in danger, encourage them to seek professional help.")],
+ ig="She said \"I'm fine.\" Twice.\n\nHow do you know a friend is not okay? Sara noticed. Unsaid Stories Ep 16: when someone says I'm fine twice, ask again.",
+ hooks=["She said I'm fine. Twice. Sara noticed.","How do you know a friend is not okay?","When someone says I'm fine twice, ask again."],
+ pin="Who in your life says I'm fine a little too quickly? Check on them today and tell me how it went.",
+ yt_desc="How do you know a friend is not okay? Noor says I'm fine twice and Sara knows better. A short animated story about friendship and checking in.\n\nKey takeaway: when someone says I'm fine twice, ask again. If someone may be in danger, encourage professional help.",
+ kw=["how to know a friend is not okay","checking on a friend","i'm fine twice","friendship story","supporting a friend","short animated story","unsaid stories","aneestheauthor"],
+ tags=["#UnsaidStories","#ImFine","#CheckOnYourFriends","#Friendship","#AnimatedShortStory","#Reels","#AneesTheAuthor"],
+ cover="Cover: Noor looking shocked with the words 'I'M FINE. TWICE.'",
+ alt="Animated young woman with a maroon bob looks shocked at night with the text I'm fine twice.",
+ chars=[("Noor","young woman who hides that she is struggling"),("Sara","her caring friend who notices")]),
+17: dict(title="How to Calm First Day at a New Job Nerves | Unsaid Stories Ep 17",
+ about="Daniyal is nervous before his first day at a new job. His mother says everyone starts as a beginner, and a welcoming colleague proves it.",
+ theme="first day at work, job nerves, beginners, mother's advice, workplace welcome",
+ qa=[("How do you calm first day at a new job nerves?","Remember everyone starts as a beginner, eat well, and expect to learn. Ammi's advice to Daniyal."),
+     ("What if I make a mistake on my first day?","Then you learn. Mistakes on day one are normal and colleagues expect them."),
+     ("What should you say on your first day?","Be honest, say thank you, and ask questions. Daniyal told his teammate he was nervous and they said everyone is on day one.")],
+ ig="First day. New job. So nervous.\n\nHow do you calm first-day nerves? Ammi's answer in Unsaid Stories Ep 17: everyone starts as a beginner.",
+ hooks=["First day at a new job? Ammi's advice.","How do you calm first day nerves?","Everyone starts as a beginner."],
+ pin="What was your first day at work like? Share one tip for someone starting this week.",
+ yt_desc="How do you calm first day at a new job nerves? Daniyal is terrified until Ammi reminds him everyone starts as a beginner. A short animated story about nerves, family and a warm welcome.\n\nKey takeaway: everyone starts as a beginner.",
+ kw=["first day at new job nerves","how to calm first day nerves","new job anxiety","mother advice story","starting a new job","short animated story","unsaid stories","aneestheauthor"],
+ tags=["#UnsaidStories","#FirstDayAtWork","#NewJob","#Beginner","#AnimatedShortStory","#Reels","#AneesTheAuthor"],
+ cover="Cover: Daniyal in glasses and tie looking worried with the words 'FIRST DAY. SO NERVOUS.'",
+ alt="Animated young man with curly hair, glasses and a red tie looks worried with the text first day so nervous.",
+ chars=[("Daniyal","young man starting a new job"),("Ammi","his encouraging mother"),("Rayyan","friendly new colleague")]),
+})
+for m in ("ep15","ep16","ep17"): seo.build(m)
+B="https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/reels/unsaid/"
+cap=[("15","Unsaid_Stories_Ep15_Is_It_Too_Late_to_Start_Over","Is It Too Late to Start Over? 🌱 | Unsaid Stories Ep 15 (Animated Short Story)","Quick answer: no. Abbu began writing his first book late in life. \"The best time was twenty years ago. The next best is today.\" A year later, it was published. It's never too late to begin again. 🤍","A short English animated story about starting over, fathers and sons, by Anees Anjum (@aneestheauthor).","💬 What do you keep thinking is too late to start? Tell me below.","#UnsaidStories #AnimatedShortStory #NeverTooLate #StartOverAgain #FatherAndSon #HeartwarmingStory #AneesTheAuthor"),
+("16","Unsaid_Stories_Ep16_She_Said_Im_Fine_Twice","How Do You Know a Friend Is Not Okay? 💬 | Unsaid Stories Ep 16 (Animated Short Story)","Quick answer: sometimes they say \"I'm fine\" twice. Sara noticed, came to Noor's door and listened. When someone says \"I'm fine\" twice, ask again. 🤍 (If someone may be in danger, encourage them to seek professional help.)","A short English animated story about friendship and checking in, by Anees Anjum (@aneestheauthor).","💬 Who should you check on today? Tell me below.","#UnsaidStories #AnimatedShortStory #ImFine #CheckOnYourFriends #Friendship #HeartwarmingStory #AneesTheAuthor"),
+("17","Unsaid_Stories_Ep17_First_Day_at_a_New_Job","How Do You Calm First Day Nerves at a New Job? 💼 | Unsaid Stories Ep 17 (Animated Short Story)","Quick answer: remember everyone starts as a beginner. Ammi told Daniyal to eat first and learn as he goes, and his new teammate said everyone is nervous on day one. 🤍","A short English animated story about first-day nerves and a mother's advice, by Anees Anjum (@aneestheauthor).","💬 What is your best first-day tip? Share it below.","#UnsaidStories #AnimatedShortStory #FirstDayAtWork #NewJob #Beginner #HeartwarmingStory #AneesTheAuthor")]
+out=["UNSAID STORIES - CAPTIONS WITH GITHUB LINKS (Ep 15-17)\nAll videos folder: https://github.com/Author1Poet/Aneestheauthor_Reels/tree/main/reels/unsaid\n"]
+for n,slug,h,q,a,c,t in cap:
+    out.append(f"EPISODE {n}\n{h}\nVideo on GitHub (no music, add your trending audio): {B}{slug}_WithCover_ReadyForTrendingAudio.mp4\nVideo on GitHub (with original music): {B}{slug}_WithCover_WithOriginalMusic.mp4\n\n{q}\n{a}\n{c}\n\n{t}\n")
+open("out/Unsaid_Ep15-17_Captions_With_GitHub_Links.txt","w").write("\n".join(out).replace("\\\n","\n"))

@@ -1,0 +1,23 @@
+1
+00:00:04,300 --> 00:00:07,300
+Ammi: Beta, everyone starts as a beginner.
+
+2
+00:00:08,100 --> 00:00:10,400
+Daniyal: What if I make a mistake?
+
+3
+00:00:11,500 --> 00:00:14,600
+Ammi: Then you learn. Now eat first.
+
+4
+00:00:19,300 --> 00:00:22,600
+Rayyan: Welcome to the team, Daniyal! Lunch is on us.
+
+5
+00:00:23,100 --> 00:00:25,200
+Daniyal: Thank you. I was so nervous.
+
+6
+00:00:25,400 --> 00:00:27,400
+Rayyan: Everyone is, on day one.

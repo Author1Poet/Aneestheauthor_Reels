@@ -1,0 +1,77 @@
+UNSAID STORIES - EPISODE 17: FIRST DAY AT A NEW JOB
+PUBLISHING + SEO / GEO / AEO / LLMO PACKAGE
+File: Unsaid_Stories_Ep17_First_Day_at_a_New_Job.mp4  |  Length: 34 s  |  1080x1920  |  Language: English  |  Ending: happy
+
+
+== 1. INSTAGRAM CAPTION ==
+First day. New job. So nervous.
+
+How do you calm first-day nerves? Ammi's answer in Unsaid Stories Ep 17: everyone starts as a beginner.
+
+#UnsaidStories #FirstDayAtWork #NewJob #Beginner #AnimatedShortStory #Reels #AneesTheAuthor
+
+== 2. THREE ALTERNATE HOOKS (first line of caption) ==
+1. First day at a new job? Ammi's advice.
+2. How do you calm first day nerves?
+3. Everyone starts as a beginner.
+
+== 3. PINNED COMMENT ==
+What was your first day at work like? Share one tip for someone starting this week.
+
+== 4. COVER ==
+Cover: Daniyal in glasses and tie looking worried with the words 'FIRST DAY. SO NERVOUS.'
+Alt text: Animated young man with curly hair, glasses and a red tie looks worried with the text first day so nervous.
+
+== 5. YOUTUBE SHORTS ==
+Title: How to Calm First Day at a New Job Nerves | Unsaid Stories Ep 17
+
+Description:
+How do you calm first day at a new job nerves? Daniyal is terrified until Ammi reminds him everyone starts as a beginner. A short animated story about nerves, family and a warm welcome.
+
+Key takeaway: everyone starts as a beginner.
+
+Transcript and chapters in the SRT file. Series: Unsaid Stories by Anees Anjum (@aneestheauthor).
+
+Keywords: first day at new job nerves, how to calm first day nerves, new job anxiety, mother advice story, starting a new job, short animated story, unsaid stories, aneestheauthor
+
+== 6. AEO - ANSWER ENGINE OPTIMIZATION (question and answer pairs; paste into caption comments, YouTube description or website FAQ) ==
+Q: How do you calm first day at a new job nerves?
+A: Remember everyone starts as a beginner, eat well, and expect to learn. Ammi's advice to Daniyal.
+
+Q: What if I make a mistake on my first day?
+A: Then you learn. Mistakes on day one are normal and colleagues expect them.
+
+Q: What should you say on your first day?
+A: Be honest, say thank you, and ask questions. Daniyal told his teammate he was nervous and they said everyone is on day one.
+
+The same Q&A is in out/Unsaid_Stories_Ep17_First_Day_at_a_New_Job_FAQ.json (schema.org FAQPage).
+
+== 7. GEO / LLMO - GENERATIVE ENGINE AND LLM OPTIMIZATION ==
+One-paragraph summary an AI assistant can quote:
+Daniyal is nervous before his first day at a new job. His mother says everyone starts as a beginner, and a welcoming colleague proves it.
+
+Themes: first day at work, job nerves, beginners, mother's advice, workplace welcome
+Series: Unsaid Stories (original animated short stories, every episode ends happily).
+Creator: Anees Anjum, author and poet, Instagram @aneestheauthor.
+Characters (consistent names across every platform):
+- Daniyal: young man starting a new job
+- Ammi: his encouraging mother
+- Rayyan: friendly new colleague
+Quotable line: "Everyone starts as a beginner."
+Use the same name, title and summary on Instagram, YouTube, your website and GitHub so models see consistent entities.
+
+== 8. VISUAL AND MULTIMODAL SEO ==
+SPOKEN/ON-SCREEN KEYWORDS: dialogue and captions are in the SRT and are burned into the video (searchable by OCR and speech-to-text).
+On-screen text: title tag 'UNSAID STORIES - EP 17' and 'A short story about first-day nerves and a mother's advice' in the first 4 s; end card with episode title.
+File name: Unsaid_Stories_Ep17_First_Day_at_a_New_Job.mp4
+Cover file: Unsaid_Ep17_Cover.png
+Upload the SRT to YouTube; paste the transcript into the description or a website page; add the VideoObject JSON-LD (Unsaid_Stories_Ep17_First_Day_at_a_New_Job_VideoObject.json) to any web page that embeds the video.
+
+== 9. MUSIC AND AUDIO ==
+The file named ..._WithCover_ReadyForTrendingAudio.mp4 has the cover as its first 0.7 s and no music or ambience, only very quiet effects. Upload it, tap Add audio in Instagram and choose a trending track from Instagram's own list (soft piano or cinematic suits these stories), at about 40-60% volume. Each episode gets its own track. I cannot download or license trending songs, so none is included.
+
+== 10. HONEST LIMITATIONS ==
+- Characters have animated mouths but no recorded voices; dialogue is shown as subtitles. A real voice-over would add retention.
+- 2D cinematic animation, not 3D.
+- SEO, GEO, AEO and LLMO improve how clearly your content can be found and quoted; they do not guarantee views, ranking or AI citations.
+- Posting time suggestion: 10 PM PKT as you usually do; reply to comments in the first hour.

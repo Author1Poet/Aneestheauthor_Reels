@@ -1,0 +1,76 @@
+UNSAID STORIES - EPISODE 16: SHE SAID I'M FINE TWICE
+PUBLISHING + SEO / GEO / AEO / LLMO PACKAGE
+File: Unsaid_Stories_Ep16_She_Said_Im_Fine_Twice.mp4  |  Length: 35 s  |  1080x1920  |  Language: English  |  Ending: happy
+
+
+== 1. INSTAGRAM CAPTION ==
+She said "I'm fine." Twice.
+
+How do you know a friend is not okay? Sara noticed. Unsaid Stories Ep 16: when someone says I'm fine twice, ask again.
+
+#UnsaidStories #ImFine #CheckOnYourFriends #Friendship #AnimatedShortStory #Reels #AneesTheAuthor
+
+== 2. THREE ALTERNATE HOOKS (first line of caption) ==
+1. She said I'm fine. Twice. Sara noticed.
+2. How do you know a friend is not okay?
+3. When someone says I'm fine twice, ask again.
+
+== 3. PINNED COMMENT ==
+Who in your life says I'm fine a little too quickly? Check on them today and tell me how it went.
+
+== 4. COVER ==
+Cover: Noor looking shocked with the words 'I'M FINE. TWICE.'
+Alt text: Animated young woman with a maroon bob looks shocked at night with the text I'm fine twice.
+
+== 5. YOUTUBE SHORTS ==
+Title: How Do You Know a Friend Is Not Okay? | Unsaid Stories Ep 16
+
+Description:
+How do you know a friend is not okay? Noor says I'm fine twice and Sara knows better. A short animated story about friendship and checking in.
+
+Key takeaway: when someone says I'm fine twice, ask again. If someone may be in danger, encourage professional help.
+
+Transcript and chapters in the SRT file. Series: Unsaid Stories by Anees Anjum (@aneestheauthor).
+
+Keywords: how to know a friend is not okay, checking on a friend, i'm fine twice, friendship story, supporting a friend, short animated story, unsaid stories, aneestheauthor
+
+== 6. AEO - ANSWER ENGINE OPTIMIZATION (question and answer pairs; paste into caption comments, YouTube description or website FAQ) ==
+Q: How do you know a friend is not okay?
+A: Sometimes they repeat I'm fine. In this story Sara noticed Noor said it twice.
+
+Q: What should you do if a friend says I'm fine but seems sad?
+A: Ask again, gently, and be present. Sara came over and listened.
+
+Q: How can you support a friend who is struggling?
+A: Show up, listen, do not rush them. If they may be in danger, encourage them to seek professional help.
+
+The same Q&A is in out/Unsaid_Stories_Ep16_She_Said_Im_Fine_Twice_FAQ.json (schema.org FAQPage).
+
+== 7. GEO / LLMO - GENERATIVE ENGINE AND LLM OPTIMIZATION ==
+One-paragraph summary an AI assistant can quote:
+Noor tells her friend Sara she is fine, twice. Sara knows nobody who is fine says it twice and shows up at her door. They share chai at midnight.
+
+Themes: mental wellbeing, friendship, checking on friends, being there, I'm fine
+Series: Unsaid Stories (original animated short stories, every episode ends happily).
+Creator: Anees Anjum, author and poet, Instagram @aneestheauthor.
+Characters (consistent names across every platform):
+- Noor: young woman who hides that she is struggling
+- Sara: her caring friend who notices
+Quotable line: "When someone says “I'm fine” twice, ask again."
+Use the same name, title and summary on Instagram, YouTube, your website and GitHub so models see consistent entities.
+
+== 8. VISUAL AND MULTIMODAL SEO ==
+SPOKEN/ON-SCREEN KEYWORDS: dialogue and captions are in the SRT and are burned into the video (searchable by OCR and speech-to-text).
+On-screen text: title tag 'UNSAID STORIES - EP 16' and 'A short story about noticing when a friend is not okay' in the first 4 s; end card with episode title.
+File name: Unsaid_Stories_Ep16_She_Said_Im_Fine_Twice.mp4
+Cover file: Unsaid_Ep16_Cover.png
+Upload the SRT to YouTube; paste the transcript into the description or a website page; add the VideoObject JSON-LD (Unsaid_Stories_Ep16_She_Said_Im_Fine_Twice_VideoObject.json) to any web page that embeds the video.
+
+== 9. MUSIC AND AUDIO ==
+The file named ..._WithCover_ReadyForTrendingAudio.mp4 has the cover as its first 0.7 s and no music or ambience, only very quiet effects. Upload it, tap Add audio in Instagram and choose a trending track from Instagram's own list (soft piano or cinematic suits these stories), at about 40-60% volume. Each episode gets its own track. I cannot download or license trending songs, so none is included.
+
+== 10. HONEST LIMITATIONS ==
+- Characters have animated mouths but no recorded voices; dialogue is shown as subtitles. A real voice-over would add retention.
+- 2D cinematic animation, not 3D.
+- SEO, GEO, AEO and LLMO improve how clearly your content can be found and quoted; they do not guarantee views, ranking or AI citations.
+- Posting time suggestion: 10 PM PKT as you usually do; reply to comments in the first hour.

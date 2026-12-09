@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is it too late to start over?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. In this story Abbu says the best time to start was twenty years ago and the next best time is today."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you start writing a book later in life?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Abbu wrote one page every night and published his first book a year later."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you start something new when you feel too old?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Start small and be consistent: one page a night. Ask someone you trust to be your first reader."
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do you calm first day at a new job nerves?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Remember everyone starts as a beginner, eat well, and expect to learn. Ammi's advice to Daniyal."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if I make a mistake on my first day?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Then you learn. Mistakes on day one are normal and colleagues expect them."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should you say on your first day?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Be honest, say thank you, and ask questions. Daniyal told his teammate he was nervous and they said everyone is on day one."
+      }
+    }
+  ]
+}

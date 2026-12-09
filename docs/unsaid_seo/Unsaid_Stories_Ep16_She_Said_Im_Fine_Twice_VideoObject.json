@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "How Do You Know a Friend Is Not Okay? | Unsaid Stories Ep 16",
+  "description": "Noor tells her friend Sara she is fine, twice. Sara knows nobody who is fine says it twice and shows up at her door. They share chai at midnight.",
+  "thumbnailUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/covers/unsaid/Unsaid_Ep16_Cover.png",
+  "uploadDate": "2026-12-02",
+  "duration": "PT0M35S",
+  "contentUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/reels/unsaid/Unsaid_Stories_Ep16_She_Said_Im_Fine_Twice.mp4",
+  "inLanguage": "en",
+  "genre": "Animated short story",
+  "keywords": "how to know a friend is not okay, checking on a friend, i'm fine twice, friendship story, supporting a friend, short animated story, unsaid stories, aneestheauthor",
+  "creator": {
+    "@type": "Person",
+    "name": "Anees Anjum",
+    "alternateName": "aneestheauthor",
+    "sameAs": [
+      "https://www.instagram.com/aneestheauthor/"
+    ]
+  },
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "Unsaid Stories"
+  },
+  "transcript": "Wait... you're outside? You said “I'm fine” twice. Nobody who is fine says it twice. Was it that obvious? Only to someone who loves you. Thank you for coming. Always. Now tell me everything.",
+  "about": [
+    "mental wellbeing",
+    "friendship",
+    "checking on friends",
+    "being there",
+    "I'm fine"
+  ]
+}

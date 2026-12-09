@@ -55,6 +55,8 @@ def build(path, score=True, beds_on=True):
         for sh, l in inten:
             if T0[sh][0] <= t: v = l
         return v
+    if EP.get("prog"): AU.PROG = EP["prog"]
+    if EP.get("arp"): AU.ARP = EP["arp"]
     sc = AU.score(dur, lvl, [], bpm=EP.get("bpm", 66))
     sc.L = AU.reverb(sc.L, .34); sc.R = AU.reverb(sc.R, .34)
     duck = np.ones(m.n, np.float32)
