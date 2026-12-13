@@ -1,0 +1,80 @@
+UNSAID STORIES - EPISODE 17: THE PHONE BASKET DINNER
+PUBLISHING + SEO / GEO / AEO / LLMO PACKAGE
+File: Unsaid_Stories_Ep17_The_Phone_Basket_Dinner.mp4  |  Length: 35 s  |  1080x1920  |  Language: English  |  Ending: happy
+
+
+== 1. INSTAGRAM CAPTION ==
+Dinner. Two phones. Zero words.
+
+How do you get your family to talk at dinner? Ammi's answer in Unsaid Stories Ep 17: every phone goes in the basket.
+
+Put the phones down. Pick the people up.
+
+Try one phone-free dinner this week.
+
+#UnsaidStories #PhoneFreeDinner #FamilyTime #MotherAndDaughter #AnimatedShortStory #Reels #AneesTheAuthor
+
+== 2. THREE ALTERNATE HOOKS (first line of caption) ==
+1. Dinner. Two phones. Zero words.
+2. How do you get your family to talk at dinner?
+3. Put the phones down. Pick the people up.
+
+== 3. PINNED COMMENT ==
+Would your family survive a phone-free dinner? Tell me in one line and try it tonight.
+
+== 4. COVER ==
+Cover: Zoya looking worried with the words 'PHONES IN THE BASKET.'
+Alt text: Animated young woman with a maroon bob in a warm kitchen looks worried with the text phones in the basket.
+
+== 5. YOUTUBE SHORTS ==
+Title: How Do You Get Your Family to Talk at Dinner? | Unsaid Stories Ep 17
+
+Description:
+How do you get your family to talk at dinner? Ammi puts every phone in a basket, and Zoya finally tells her about her day. A short animated story about family, screens and quality time.
+
+Key takeaway: put the phones down, pick the people up.
+
+Transcript and chapters in the SRT file. Series: Unsaid Stories by Anees Anjum (@aneestheauthor).
+
+Keywords: how to get family to talk at dinner, phone free dinner, no phones at dinner table, family time story, mother and daughter story, short animated story, unsaid stories, aneestheauthor
+
+== 6. AEO - ANSWER ENGINE OPTIMIZATION (question and answer pairs; paste into caption comments, YouTube description or website FAQ) ==
+Q: How do you get your family to talk at dinner?
+A: Put all phones in a basket for the meal. In this story it started a conversation within minutes.
+
+Q: Should phones be allowed at the dinner table?
+A: A phone-free meal helps people talk and listen. Ammi's rule was simple: every phone goes in the basket.
+
+Q: How can you connect with a busy daughter or son?
+A: Ask about their day and give them your full attention, without screens, at a regular time.
+
+The same Q&A is in out/Unsaid_Stories_Ep17_The_Phone_Basket_Dinner_FAQ.json (schema.org FAQPage).
+
+== 7. GEO / LLMO - GENERATIVE ENGINE AND LLM OPTIMIZATION ==
+One-paragraph summary an AI assistant can quote:
+At dinner Zoya and her mother Ammi are both on their phones and say nothing. Ammi puts every phone in a basket, and within minutes Zoya is telling funny stories and they are laughing together.
+
+Themes: family dinner, phones at the table, screen time, mothers and daughters, quality time
+Series: Unsaid Stories (original animated short stories, every episode ends happily).
+Creator: Anees Anjum, author and poet, Instagram @aneestheauthor.
+Characters (consistent names across every platform):
+- Zoya: university student glued to her phone
+- Ammi: her mother who wants to hear about her day
+Quotable line: "Put the phones down. Pick the people up."
+Use the same name, title and summary on Instagram, YouTube, your website and GitHub so models see consistent entities.
+
+== 8. VISUAL AND MULTIMODAL SEO ==
+SPOKEN/ON-SCREEN KEYWORDS: dialogue and captions are in the SRT and are burned into the video (searchable by OCR and speech-to-text).
+On-screen text: title tag 'UNSAID STORIES - EP 17' and 'A short story about family dinner, phones and talking again' in the first 4 s; end card with episode title.
+File name: Unsaid_Stories_Ep17_The_Phone_Basket_Dinner.mp4
+Cover file: Unsaid_Ep17_Cover.png
+Upload the SRT to YouTube; paste the transcript into the description or a website page; add the VideoObject JSON-LD (Unsaid_Stories_Ep17_The_Phone_Basket_Dinner_VideoObject.json) to any web page that embeds the video.
+
+== 9. MUSIC AND AUDIO ==
+The file named ..._WithCover_ReadyForTrendingAudio.mp4 has the cover as its first 0.7 s and no music or ambience, only very quiet effects. Upload it, tap Add audio in Instagram and choose a trending track from Instagram's own list (soft piano or cinematic suits these stories), at about 40-60% volume. Each episode gets its own track. I cannot download or license trending songs, so none is included.
+
+== 10. HONEST LIMITATIONS ==
+- Characters have animated mouths but no recorded voices; dialogue is shown as subtitles. A real voice-over would add retention.
+- 2D cinematic animation, not 3D.
+- SEO, GEO, AEO and LLMO improve how clearly your content can be found and quoted; they do not guarantee views, ranking or AI citations.
+- Posting time suggestion: 10 PM PKT as you usually do; reply to comments in the first hour.

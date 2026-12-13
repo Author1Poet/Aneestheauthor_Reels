@@ -198,6 +198,12 @@ def fg_flowers(img, t, x=800, y=1380):
         s.append(f'<circle cx="{x + dx}" cy="{yy}" r="11" fill="#f2d98a"/>')
     img.alpha_composite(svgfull("".join(s)))
 
+def fg_basket(img, t=0):
+    s = '<ellipse cx="540" cy="1640" rx="300" ry="44" fill="#000" opacity=".25"/><path d="M270,1540 L810,1540 L770,1680 Q540,1720 310,1680 Z" fill="#b07a3c"/><path d="M270,1540 L810,1540" stroke="#d9a35e" stroke-width="12"/>'
+    for i,(x,y,c) in enumerate(((380,1500,"#2a2f3a"),(520,1488,"#3a2a2a"),(660,1500,"#22303a"),(450,1470,"#2f3a2a"))):
+        s += f'<rect x="{x}" y="{y}" width="100" height="190" rx="14" fill="{c}" transform="rotate({(-14+i*9)} {x+50} {y+95})"/>'
+    img.alpha_composite(svgfull(s))
+
 FG = dict(table=fg_table, sofa=fg_sofa, bed=fg_bed)
 
 # ------------------------------------------------------------------ main frame
@@ -223,6 +229,7 @@ def frame(t):
         o = S["ots"]; B.silhouette(img, o["k"], t, o["cx"], o["cy"], o["k_"], o.get("blur", 12), shade=o.get("shade", (16, 12, 18)))
     for f in S.get("fg", []):
         if f == "flowers": fg_flowers(img, t)
+        elif f == "basket": fg_basket(img, t)
         elif f == "ktable": B.table_fg(img, t)
         elif f == "ground": img.alpha_composite(svgfull('<rect x="0" y="1400" width="1080" height="520" fill="#a9a59c"/><rect x="0" y="1400" width="1080" height="14" fill="#d6d2c8"/>'))
         else: FG[f](img, t) if f != "table" else fg_table(img, t, S.get("items", ("cup",)))

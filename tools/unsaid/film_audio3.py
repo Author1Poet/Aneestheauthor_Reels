@@ -48,6 +48,12 @@ def build(path, score=True, beds_on=True):
         elif kind == "heart":
             tt = t
             while tt < t + arg[0]: m.add(tt, AU.heartbeat(), .5, .55); tt += .9
+        elif kind == "clap":
+            L = int(arg[0] * SR); sig = np.zeros(L, np.float32)
+            for _ in range(int(arg[0] * 55)):
+                p = int(rng.uniform(0, L - 900)); k = int(rng.uniform(300, 800)); env = np.exp(-np.arange(k) / (k / 5.0))
+                sig[p:p + k] += (AU.hp(rng.normal(0, 1, k), 1500, 1) * env * rng.uniform(.15, .5)).astype(np.float32)
+            sig *= np.minimum(1, np.arange(L) / (SR * .3)) * np.minimum(1, (L - np.arange(L)) / (SR * .8)); m.add(t, sig, .5, .8)
         elif kind == "swish": m.add(t, AU.swish(.5, rng) * .5, .5, 1)
     inten = EP["intensity"]  # list of (shot, level)
     def lvl(t):

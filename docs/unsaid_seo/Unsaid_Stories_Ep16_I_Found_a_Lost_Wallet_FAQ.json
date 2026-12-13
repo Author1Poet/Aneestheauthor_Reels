@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What should you do if you find a lost wallet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Look for an ID or phone number inside and contact the owner, or hand it to the police. Zoya called the number on the ID card."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should you accept a reward for returning a lost wallet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You may, but you don't have to. Zoya declined and suggested he buy flowers for his wife."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does returning lost property matter?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It restores trust. Mr. Rafiq said no one had returned anything to him in thirty years."
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "What Should You Do If You Find a Lost Wallet? | Unsaid Stories Ep 16",
+  "description": "Zoya finds a wallet with 8,000 rupees and an ID card on the street. She calls the number on the card and returns it to its owner, Mr. Rafiq, who says no one has returned anything to him in thirty years.",
+  "thumbnailUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/covers/unsaid/Unsaid_Ep16_Cover.png",
+  "uploadDate": "2026-12-02",
+  "duration": "PT0M37S",
+  "contentUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/reels/unsaid/Unsaid_Stories_Ep16_I_Found_a_Lost_Wallet.mp4",
+  "inLanguage": "en",
+  "genre": "Animated short story",
+  "keywords": "what to do if you find a lost wallet, returning a lost wallet, honesty story, kindness of strangers, short animated story, moral story english, unsaid stories, aneestheauthor",
+  "creator": {
+    "@type": "Person",
+    "name": "Anees Anjum",
+    "alternateName": "aneestheauthor",
+    "sameAs": [
+      "https://www.instagram.com/aneestheauthor/"
+    ]
+  },
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "Unsaid Stories"
+  },
+  "transcript": "Eight thousand rupees and an ID card. His name is Rafiq Ahmed. My wallet! My wife's photograph is in it! There's a number on the card. I'll call. Mr. Rafiq? I think this belongs to you. You found it? Is everything inside? Thirty years, and no one has returned anything to me. Please, take something as a reward. Buy your wife some flowers instead. Then at least let me buy you chai. Chai, I'll accept.",
+  "about": [
+    "honesty",
+    "lost wallet",
+    "returning lost property",
+    "kindness of strangers"
+  ]
+}

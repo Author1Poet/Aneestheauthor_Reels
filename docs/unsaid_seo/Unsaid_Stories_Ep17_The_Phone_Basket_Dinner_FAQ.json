@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do you get your family to talk at dinner?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Put all phones in a basket for the meal. In this story it started a conversation within minutes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should phones be allowed at the dinner table?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A phone-free meal helps people talk and listen. Ammi's rule was simple: every phone goes in the basket."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can you connect with a busy daughter or son?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ask about their day and give them your full attention, without screens, at a regular time."
+      }
+    }
+  ]
+}

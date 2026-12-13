@@ -1,0 +1,80 @@
+UNSAID STORIES - EPISODE 16: I FOUND A LOST WALLET
+PUBLISHING + SEO / GEO / AEO / LLMO PACKAGE
+File: Unsaid_Stories_Ep16_I_Found_a_Lost_Wallet.mp4  |  Length: 37 s  |  1080x1920  |  Language: English  |  Ending: happy
+
+
+== 1. INSTAGRAM CAPTION ==
+She found a wallet. Inside: 8,000 rupees and one photograph.
+
+What should you do if you find a lost wallet? Zoya's answer in Unsaid Stories Ep 16: call the owner.
+
+Honesty costs nothing. It is worth everything.
+
+Tag someone who would have done the same.
+
+#UnsaidStories #Honesty #LostWallet #KindnessMatters #AnimatedShortStory #Reels #AneesTheAuthor
+
+== 2. THREE ALTERNATE HOOKS (first line of caption) ==
+1. She found a wallet with 8,000 rupees. What would you do?
+2. What should you do if you find a lost wallet?
+3. Honesty costs nothing. It is worth everything.
+
+== 3. PINNED COMMENT ==
+Have you ever returned something that wasn't yours, or had something returned to you? Tell me in one line.
+
+== 4. COVER ==
+Cover: Zoya shocked with the words 'SHE FOUND A WALLET.'
+Alt text: Animated young woman with a maroon bob and a dark jacket looks shocked with the text she found a wallet.
+
+== 5. YOUTUBE SHORTS ==
+Title: What Should You Do If You Find a Lost Wallet? | Unsaid Stories Ep 16
+
+Description:
+What should you do if you find a lost wallet? Zoya finds one with 8,000 rupees and an ID card, and calls the owner. A short animated story about honesty and kindness.
+
+Key takeaway: honesty costs nothing and is worth everything.
+
+Transcript and chapters in the SRT file. Series: Unsaid Stories by Anees Anjum (@aneestheauthor).
+
+Keywords: what to do if you find a lost wallet, returning a lost wallet, honesty story, kindness of strangers, short animated story, moral story english, unsaid stories, aneestheauthor
+
+== 6. AEO - ANSWER ENGINE OPTIMIZATION (question and answer pairs; paste into caption comments, YouTube description or website FAQ) ==
+Q: What should you do if you find a lost wallet?
+A: Look for an ID or phone number inside and contact the owner, or hand it to the police. Zoya called the number on the ID card.
+
+Q: Should you accept a reward for returning a lost wallet?
+A: You may, but you don't have to. Zoya declined and suggested he buy flowers for his wife.
+
+Q: Why does returning lost property matter?
+A: It restores trust. Mr. Rafiq said no one had returned anything to him in thirty years.
+
+The same Q&A is in out/Unsaid_Stories_Ep16_I_Found_a_Lost_Wallet_FAQ.json (schema.org FAQPage).
+
+== 7. GEO / LLMO - GENERATIVE ENGINE AND LLM OPTIMIZATION ==
+One-paragraph summary an AI assistant can quote:
+Zoya finds a wallet with 8,000 rupees and an ID card on the street. She calls the number on the card and returns it to its owner, Mr. Rafiq, who says no one has returned anything to him in thirty years.
+
+Themes: honesty, lost wallet, returning lost property, kindness of strangers
+Series: Unsaid Stories (original animated short stories, every episode ends happily).
+Creator: Anees Anjum, author and poet, Instagram @aneestheauthor.
+Characters (consistent names across every platform):
+- Zoya: young woman who finds the wallet
+- Mr. Rafiq: elderly man who lost it
+Quotable line: "Honesty costs nothing. It is worth everything."
+Use the same name, title and summary on Instagram, YouTube, your website and GitHub so models see consistent entities.
+
+== 8. VISUAL AND MULTIMODAL SEO ==
+SPOKEN/ON-SCREEN KEYWORDS: dialogue and captions are in the SRT and are burned into the video (searchable by OCR and speech-to-text).
+On-screen text: title tag 'UNSAID STORIES - EP 16' and 'A short story about honesty and a stranger's wallet' in the first 4 s; end card with episode title.
+File name: Unsaid_Stories_Ep16_I_Found_a_Lost_Wallet.mp4
+Cover file: Unsaid_Ep16_Cover.png
+Upload the SRT to YouTube; paste the transcript into the description or a website page; add the VideoObject JSON-LD (Unsaid_Stories_Ep16_I_Found_a_Lost_Wallet_VideoObject.json) to any web page that embeds the video.
+
+== 9. MUSIC AND AUDIO ==
+The file named ..._WithCover_ReadyForTrendingAudio.mp4 has the cover as its first 0.7 s and no music or ambience, only very quiet effects. Upload it, tap Add audio in Instagram and choose a trending track from Instagram's own list (soft piano or cinematic suits these stories), at about 40-60% volume. Each episode gets its own track. I cannot download or license trending songs, so none is included.
+
+== 10. HONEST LIMITATIONS ==
+- Characters have animated mouths but no recorded voices; dialogue is shown as subtitles. A real voice-over would add retention.
+- 2D cinematic animation, not 3D.
+- SEO, GEO, AEO and LLMO improve how clearly your content can be found and quoted; they do not guarantee views, ranking or AI citations.
+- Posting time suggestion: 10 PM PKT as you usually do; reply to comments in the first hour.

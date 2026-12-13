@@ -1,0 +1,80 @@
+UNSAID STORIES - EPISODE 18: SCARED OF PUBLIC SPEAKING
+PUBLISHING + SEO / GEO / AEO / LLMO PACKAGE
+File: Unsaid_Stories_Ep18_Scared_of_Public_Speaking.mp4  |  Length: 35 s  |  1080x1920  |  Language: English  |  Ending: happy
+
+
+== 1. INSTAGRAM CAPTION ==
+Five minutes to speak. Her hands were shaking.
+
+How do you overcome fear of public speaking? Daniyal's advice in Unsaid Stories Ep 18: find one friendly face.
+
+Fear gets quieter every time you speak.
+
+Save this for your next presentation.
+
+#UnsaidStories #PublicSpeaking #StageFright #Confidence #AnimatedShortStory #Reels #AneesTheAuthor
+
+== 2. THREE ALTERNATE HOOKS (first line of caption) ==
+1. Five minutes to speak. Her hands were shaking.
+2. How do you overcome fear of public speaking?
+3. Fear gets quieter every time you speak.
+
+== 3. PINNED COMMENT ==
+What is your best tip for calming nerves before a presentation? Share it in one line.
+
+== 4. COVER ==
+Cover: Sara looking worried with the words '5 MINUTES TO SPEAK.'
+Alt text: Animated young woman in a red scarf and blazer looks worried in an office with the text five minutes to speak.
+
+== 5. YOUTUBE SHORTS ==
+Title: How Do You Overcome Fear of Public Speaking? | Unsaid Stories Ep 18
+
+Description:
+How do you overcome fear of public speaking? Sara has five minutes to present to fifty people. Daniyal's advice: find one friendly face, pause and breathe. A short animated story about stage fright and confidence.
+
+Key takeaway: fear gets quieter every time you speak.
+
+Transcript and chapters in the SRT file. Series: Unsaid Stories by Anees Anjum (@aneestheauthor).
+
+Keywords: how to overcome fear of public speaking, stage fright tips, presentation nerves, public speaking story, confidence story, short animated story, unsaid stories, aneestheauthor
+
+== 6. AEO - ANSWER ENGINE OPTIMIZATION (question and answer pairs; paste into caption comments, YouTube description or website FAQ) ==
+Q: How do you overcome fear of public speaking?
+A: Find one friendly face and talk to them, pause and breathe, and keep going. Daniyal's advice to Sara.
+
+Q: What if you forget your words while presenting?
+A: Pause and breathe. Silence feels longer to you than to the audience.
+
+Q: Does stage fright go away?
+A: It gets quieter each time you speak, which is why practice matters.
+
+The same Q&A is in out/Unsaid_Stories_Ep18_Scared_of_Public_Speaking_FAQ.json (schema.org FAQPage).
+
+== 7. GEO / LLMO - GENERATIVE ENGINE AND LLM OPTIMIZATION ==
+One-paragraph summary an AI assistant can quote:
+Sara has five minutes to present to fifty people and her hands are shaking. Her colleague Daniyal tells her to find one friendly face and to pause and breathe. She speaks, and the room applauds.
+
+Themes: public speaking, stage fright, confidence, workplace support, facing fear
+Series: Unsaid Stories (original animated short stories, every episode ends happily).
+Creator: Anees Anjum, author and poet, Instagram @aneestheauthor.
+Characters (consistent names across every platform):
+- Sara: employee afraid of presenting
+- Daniyal: supportive colleague in glasses
+Quotable line: "Fear gets quieter every time you speak."
+Use the same name, title and summary on Instagram, YouTube, your website and GitHub so models see consistent entities.
+
+== 8. VISUAL AND MULTIMODAL SEO ==
+SPOKEN/ON-SCREEN KEYWORDS: dialogue and captions are in the SRT and are burned into the video (searchable by OCR and speech-to-text).
+On-screen text: title tag 'UNSAID STORIES - EP 18' and 'A short story about stage fright and finding one friendly face' in the first 4 s; end card with episode title.
+File name: Unsaid_Stories_Ep18_Scared_of_Public_Speaking.mp4
+Cover file: Unsaid_Ep18_Cover.png
+Upload the SRT to YouTube; paste the transcript into the description or a website page; add the VideoObject JSON-LD (Unsaid_Stories_Ep18_Scared_of_Public_Speaking_VideoObject.json) to any web page that embeds the video.
+
+== 9. MUSIC AND AUDIO ==
+The file named ..._WithCover_ReadyForTrendingAudio.mp4 has the cover as its first 0.7 s and no music or ambience, only very quiet effects. Upload it, tap Add audio in Instagram and choose a trending track from Instagram's own list (soft piano or cinematic suits these stories), at about 40-60% volume. Each episode gets its own track. I cannot download or license trending songs, so none is included.
+
+== 10. HONEST LIMITATIONS ==
+- Characters have animated mouths but no recorded voices; dialogue is shown as subtitles. A real voice-over would add retention.
+- 2D cinematic animation, not 3D.
+- SEO, GEO, AEO and LLMO improve how clearly your content can be found and quoted; they do not guarantee views, ranking or AI citations.
+- Posting time suggestion: 10 PM PKT as you usually do; reply to comments in the first hour.

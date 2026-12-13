@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "How Do You Get Your Family to Talk at Dinner? | Unsaid Stories Ep 17",
+  "description": "At dinner Zoya and her mother Ammi are both on their phones and say nothing. Ammi puts every phone in a basket, and within minutes Zoya is telling funny stories and they are laughing together.",
+  "thumbnailUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/covers/unsaid/Unsaid_Ep17_Cover.png",
+  "uploadDate": "2026-12-02",
+  "duration": "PT0M35S",
+  "contentUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/reels/unsaid/Unsaid_Stories_Ep17_The_Phone_Basket_Dinner.mp4",
+  "inLanguage": "en",
+  "genre": "Animated short story",
+  "keywords": "how to get family to talk at dinner, phone free dinner, no phones at dinner table, family time story, mother and daughter story, short animated story, unsaid stories, aneestheauthor",
+  "creator": {
+    "@type": "Person",
+    "name": "Anees Anjum",
+    "alternateName": "aneestheauthor",
+    "sameAs": [
+      "https://www.instagram.com/aneestheauthor/"
+    ]
+  },
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "Unsaid Stories"
+  },
+  "transcript": "Tonight, every phone goes into this basket. But what if someone texts me? They can wait. I have waited weeks to hear about your day. And the whole class froze, Ammi! Even the professor! I haven't laughed like this in weeks. I didn't check my phone even once. Same time tomorrow? Same basket.",
+  "about": [
+    "family dinner",
+    "phones at the table",
+    "screen time",
+    "mothers and daughters",
+    "quality time"
+  ]
+}

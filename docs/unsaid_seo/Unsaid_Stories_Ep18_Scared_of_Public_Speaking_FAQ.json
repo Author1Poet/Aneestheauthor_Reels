@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do you overcome fear of public speaking?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Find one friendly face and talk to them, pause and breathe, and keep going. Daniyal's advice to Sara."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if you forget your words while presenting?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pause and breathe. Silence feels longer to you than to the audience."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does stage fright go away?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It gets quieter each time you speak, which is why practice matters."
+      }
+    }
+  ]
+}

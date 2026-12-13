@@ -1,0 +1,57 @@
+import seo
+seo.D.update({
+16: dict(title="What Should You Do If You Find a Lost Wallet? | Unsaid Stories Ep 16",
+ about="Zoya finds a wallet with 8,000 rupees and an ID card on the street. She calls the number on the card and returns it to its owner, Mr. Rafiq, who says no one has returned anything to him in thirty years.",
+ theme="honesty, lost wallet, returning lost property, kindness of strangers",
+ qa=[("What should you do if you find a lost wallet?","Look for an ID or phone number inside and contact the owner, or hand it to the police. Zoya called the number on the ID card."),
+     ("Should you accept a reward for returning a lost wallet?","You may, but you don't have to. Zoya declined and suggested he buy flowers for his wife."),
+     ("Why does returning lost property matter?","It restores trust. Mr. Rafiq said no one had returned anything to him in thirty years.")],
+ ig="She found a wallet. Inside: 8,000 rupees and one photograph.\n\nWhat should you do if you find a lost wallet? Zoya's answer in Unsaid Stories Ep 16: call the owner.\n\nHonesty costs nothing. It is worth everything.\n\nTag someone who would have done the same.",
+ hooks=["She found a wallet with 8,000 rupees. What would you do?","What should you do if you find a lost wallet?","Honesty costs nothing. It is worth everything."],
+ pin="Have you ever returned something that wasn't yours, or had something returned to you? Tell me in one line.",
+ yt_desc="What should you do if you find a lost wallet? Zoya finds one with 8,000 rupees and an ID card, and calls the owner. A short animated story about honesty and kindness.\n\nKey takeaway: honesty costs nothing and is worth everything.",
+ kw=["what to do if you find a lost wallet","returning a lost wallet","honesty story","kindness of strangers","short animated story","moral story english","unsaid stories","aneestheauthor"],
+ tags=["#UnsaidStories","#Honesty","#LostWallet","#KindnessMatters","#AnimatedShortStory","#Reels","#AneesTheAuthor"],
+ cover="Cover: Zoya shocked with the words 'SHE FOUND A WALLET.'",
+ alt="Animated young woman with a maroon bob and a dark jacket looks shocked with the text she found a wallet.",
+ chars=[("Zoya","young woman who finds the wallet"),("Mr. Rafiq","elderly man who lost it")]),
+17: dict(title="How Do You Get Your Family to Talk at Dinner? | Unsaid Stories Ep 17",
+ about="At dinner Zoya and her mother Ammi are both on their phones and say nothing. Ammi puts every phone in a basket, and within minutes Zoya is telling funny stories and they are laughing together.",
+ theme="family dinner, phones at the table, screen time, mothers and daughters, quality time",
+ qa=[("How do you get your family to talk at dinner?","Put all phones in a basket for the meal. In this story it started a conversation within minutes."),
+     ("Should phones be allowed at the dinner table?","A phone-free meal helps people talk and listen. Ammi's rule was simple: every phone goes in the basket."),
+     ("How can you connect with a busy daughter or son?","Ask about their day and give them your full attention, without screens, at a regular time.")],
+ ig="Dinner. Two phones. Zero words.\n\nHow do you get your family to talk at dinner? Ammi's answer in Unsaid Stories Ep 17: every phone goes in the basket.\n\nPut the phones down. Pick the people up.\n\nTry one phone-free dinner this week.",
+ hooks=["Dinner. Two phones. Zero words.","How do you get your family to talk at dinner?","Put the phones down. Pick the people up."],
+ pin="Would your family survive a phone-free dinner? Tell me in one line and try it tonight.",
+ yt_desc="How do you get your family to talk at dinner? Ammi puts every phone in a basket, and Zoya finally tells her about her day. A short animated story about family, screens and quality time.\n\nKey takeaway: put the phones down, pick the people up.",
+ kw=["how to get family to talk at dinner","phone free dinner","no phones at dinner table","family time story","mother and daughter story","short animated story","unsaid stories","aneestheauthor"],
+ tags=["#UnsaidStories","#PhoneFreeDinner","#FamilyTime","#MotherAndDaughter","#AnimatedShortStory","#Reels","#AneesTheAuthor"],
+ cover="Cover: Zoya looking worried with the words 'PHONES IN THE BASKET.'",
+ alt="Animated young woman with a maroon bob in a warm kitchen looks worried with the text phones in the basket.",
+ chars=[("Zoya","university student glued to her phone"),("Ammi","her mother who wants to hear about her day")]),
+18: dict(title="How Do You Overcome Fear of Public Speaking? | Unsaid Stories Ep 18",
+ about="Sara has five minutes to present to fifty people and her hands are shaking. Her colleague Daniyal tells her to find one friendly face and to pause and breathe. She speaks, and the room applauds.",
+ theme="public speaking, stage fright, confidence, workplace support, facing fear",
+ qa=[("How do you overcome fear of public speaking?","Find one friendly face and talk to them, pause and breathe, and keep going. Daniyal's advice to Sara."),
+     ("What if you forget your words while presenting?","Pause and breathe. Silence feels longer to you than to the audience."),
+     ("Does stage fright go away?","It gets quieter each time you speak, which is why practice matters.")],
+ ig="Five minutes to speak. Her hands were shaking.\n\nHow do you overcome fear of public speaking? Daniyal's advice in Unsaid Stories Ep 18: find one friendly face.\n\nFear gets quieter every time you speak.\n\nSave this for your next presentation.",
+ hooks=["Five minutes to speak. Her hands were shaking.","How do you overcome fear of public speaking?","Fear gets quieter every time you speak."],
+ pin="What is your best tip for calming nerves before a presentation? Share it in one line.",
+ yt_desc="How do you overcome fear of public speaking? Sara has five minutes to present to fifty people. Daniyal's advice: find one friendly face, pause and breathe. A short animated story about stage fright and confidence.\n\nKey takeaway: fear gets quieter every time you speak.",
+ kw=["how to overcome fear of public speaking","stage fright tips","presentation nerves","public speaking story","confidence story","short animated story","unsaid stories","aneestheauthor"],
+ tags=["#UnsaidStories","#PublicSpeaking","#StageFright","#Confidence","#AnimatedShortStory","#Reels","#AneesTheAuthor"],
+ cover="Cover: Sara looking worried with the words '5 MINUTES TO SPEAK.'",
+ alt="Animated young woman in a red scarf and blazer looks worried in an office with the text five minutes to speak.",
+ chars=[("Sara","employee afraid of presenting"),("Daniyal","supportive colleague in glasses")]),
+})
+for m in ("ep16","ep17","ep18"): seo.build(m)
+B="https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/reels/unsaid/"
+cap=[("16","Unsaid_Stories_Ep16_I_Found_a_Lost_Wallet","What Should You Do If You Find a Lost Wallet? 👛 | Unsaid Stories Ep 16 (Animated Short Story)","Quick answer: call the owner. Zoya found a wallet with 8,000 rupees, rang the number on the ID card, and returned every rupee. Honesty costs nothing. It is worth everything. 🤍","A short English animated story about honesty and kindness, by Anees Anjum (@aneestheauthor).","💬 Would you have done the same? Tell me below.","#UnsaidStories #AnimatedShortStory #Honesty #LostWallet #KindnessMatters #HeartwarmingStory #AneesTheAuthor"),
+("17","Unsaid_Stories_Ep17_The_Phone_Basket_Dinner","How Do You Get Your Family to Talk at Dinner? 📵 | Unsaid Stories Ep 17 (Animated Short Story)","Quick answer: put every phone in a basket. Ammi tried it and within minutes Zoya was telling stories and laughing. Put the phones down. Pick the people up. 🤍","A short English animated story about family dinner and screen time, by Anees Anjum (@aneestheauthor).","💬 Could your family do one phone-free dinner? Tell me below.","#UnsaidStories #AnimatedShortStory #PhoneFreeDinner #FamilyTime #MotherAndDaughter #HeartwarmingStory #AneesTheAuthor"),
+("18","Unsaid_Stories_Ep18_Scared_of_Public_Speaking","How Do You Overcome Fear of Public Speaking? 🎤 | Unsaid Stories Ep 18 (Animated Short Story)","Quick answer: find one friendly face, then pause and breathe. Daniyal gave Sara this advice five minutes before her talk, and the room applauded. Fear gets quieter every time you speak. 🤍","A short English animated story about stage fright and confidence, by Anees Anjum (@aneestheauthor).","💬 What is your best tip for calming presentation nerves? Share it below.","#UnsaidStories #AnimatedShortStory #PublicSpeaking #StageFright #Confidence #HeartwarmingStory #AneesTheAuthor")]
+out=["UNSAID STORIES - CAPTIONS WITH GITHUB LINKS (Ep 16-18, new scripts)\nAll videos folder: https://github.com/Author1Poet/Aneestheauthor_Reels/tree/main/reels/unsaid\n"]
+for n,slug,h,q,a,c,t in cap:
+    out.append(f"EPISODE {n}\n{h}\nVideo on GitHub (no music, add your trending audio): {B}{slug}_WithCover_ReadyForTrendingAudio.mp4\nVideo on GitHub (with original music): {B}{slug}_WithCover_WithOriginalMusic.mp4\n\n{q}\n{a}\n{c}\n\n{t}\n")
+open("out/Unsaid_Ep16-18_Captions_With_GitHub_Links.txt","w").write("\n".join(out))

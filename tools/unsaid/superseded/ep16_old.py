@@ -1,0 +1,41 @@
+BLUE=(160,205,255); PINK=(255,170,200)
+EP = dict(
+ num=16, slug="Unsaid_Stories_Ep16_She_Said_Im_Fine_Twice", short="She Said I'm Fine Twice",
+ tagline="A short story about noticing when a friend is not okay",
+ cast=dict(nr=("noor","NOOR",3,("sad","chest","phone"),PINK), sa=("sara","SARA",4,("soft","chest","phone"),BLUE)),
+ hook=[[("She",0),("said",0),("“I'm",0),("fine.”",1)],[("Twice.",1)]], hook_size=80,
+ quote=["When someone says","“I'm fine” twice,","ask again."],
+ prog=[("D3",["F3","A3","D4"]),("Bb2",["F3","Bb3","D4"]),("F2",["F3","A3","C4"]),("C3",["G3","C4","E4"])], arp=[0,1,2,2,1,0,1,2], bpm=72,
+ shots=[
+  dict(n="A", d=4.0, bg=("bed_night",420,4.5), grade="night", fg=["bed"], push=.05,
+       actors=[dict(k="nr",cx=540,cy=960,k_=1.04,zoom=.05,emo="sad",look="phone",col=(255,190,150))]),
+  dict(n="B", d=5.4, bg=("bed_night",420,14,.30), grade="night",
+       screen=("chat",dict(name="Sara",status="online",av=(60,100,170),day="11:40 PM",
+         msgs=[dict(side="in",text="Are you okay?",t=.3),dict(side="out",text="I'm fine.",t=1.4),
+               dict(side="out",text="Really, I'm fine.",t=2.6),dict(side="in",text="Open your door.",t=4.0)]))),
+  dict(n="C", d=3.4, bg=("bed_night",300,6), grade="night",
+       actors=[dict(k="nr",cx=540,cy=985,k_=1.14,emo="shock",look="phone",chg=[(1.8,"hurt","phone",.5)])]),
+  dict(n="D", d=4.4, bg=("living",420,6), grade="night",
+       actors=[dict(k="sa",cx=540,cy=985,k_=1.14,emo="soft",look="phone",col=(255,200,140))]),
+  dict(n="E", d=3.2, bg=("bed_night",300,6), grade="night",
+       actors=[dict(k="nr",cx=540,cy=985,k_=1.14,emo="hurt",look="phone",chg=[(1.6,"relief","phone",.5)])]),
+  dict(n="F", d=3.6, bg=("living",420,6), grade="warm",
+       actors=[dict(k="sa",cx=540,cy=985,k_=1.14,emo="soft",look="phone",chg=[(2.2,"smile","phone",.5)])]),
+  dict(n="G", d=4.6, bg=("living",320,3), grade="warm", fg=["table"], items=("cup","cup2"), cap=("Chai at midnight",.1,1.8,190), push=.04,
+       actors=[dict(k="nr",cx=300,cy=980,k_=.82,emo="relief",look="right",side=1,chg=[(2,"smile","right",.5)]),
+               dict(k="sa",cx=800,cy=960,k_=.82,emo="smile",look="left",col=(255,196,130))]),
+  dict(n="H", d=4.4, bg=("living",320,3), grade="warm", fg=["table"], items=("cup","cup2"), quote=True, push=.06,
+       actors=[dict(k="nr",cx=300,cy=980,k_=.84,emo="smile",look="right",side=1),
+               dict(k="sa",cx=800,cy=960,k_=.84,emo="laugh",look="left")]),
+  dict(n="END", d=2.4, bg=("living",320,3), grade="warm", end=True),
+ ],
+ lines=[
+  ("C",.3,2.2,"nr","Wait... you're outside?","shock"),
+  ("D",.3,4.2,"sa","You said “I'm fine” twice. Nobody who is fine says it twice.","soft"),
+  ("E",.3,2.2,"nr","Was it that obvious?","hurt"),
+  ("F",.3,3.2,"sa","Only to someone who loves you.","soft"),
+  ("G",.4,2.4,"nr","Thank you for coming.","relief"),
+  ("G",2.6,4.4,"sa","Always. Now tell me everything.","smile"),
+ ])
+EP["sfx"]=[("A",.4,"type",1.4),("B",.3,"chime"),("B",1.4,"send"),("B",2.6,"send"),("B",4.0,"chime"),("B",4.05,"buzz"),("D",.1,"door"),("G",2.6,"ding")]
+EP["intensity"]=[("A",.3),("D",.4),("F",.6),("G",.8),("H",.95)]

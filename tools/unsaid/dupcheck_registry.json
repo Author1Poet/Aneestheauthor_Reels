@@ -1,0 +1,240 @@
+{
+ "U9": {
+  "title": "22 Days of Silence",
+  "premise": "Noor waits 22 days, Daniyal explains his father had surgery",
+  "tags": [
+   "ghosting-silence"
+  ],
+  "quote": [
+   "Silence isn't always goodbye.",
+   "Sometimes it's someone",
+   "fighting a hard day."
+  ],
+  "lines": [
+   "Daniyal? Why didn't you reply for twenty-two days?",
+   "I owe you the truth.",
+   "My father had heart surgery that week. I froze.",
+   "You could have sent one message.",
+   "I know. I was afraid you'd see me weak.",
+   "Is your father okay now?",
+   "He's home. He read your messages every day.",
+   "Then I'm coming with you tomorrow.",
+   "He'd love that."
+  ]
+ },
+ "U10": {
+  "title": "Wrong Number, Right Person",
+  "premise": "Sara texts the wrong number on her mother's birthday and meets Rayyan",
+  "tags": [
+   "birthday-text",
+   "wrong-number"
+  ],
+  "quote": [
+   "Sometimes the wrong number",
+   "leads you to",
+   "the right person."
+  ],
+  "lines": [
+   "Nobody remembered my birthday. Then a stranger did.",
+   "Oh no, wrong number! I'm so sorry!",
+   "Best wrong number of my life.",
+   "Happy birthday, Rayyan. Right number this time.",
+   "Best birthday ever."
+  ]
+ },
+ "U11": {
+  "title": "Anything From the Market?",
+  "premise": "Abbu asks Ammi at the market and buys mogra flowers",
+  "tags": [
+   "market-gesture",
+   "unsaid-needs"
+  ],
+  "quote": [
+   "Love is hearing",
+   "what they didn't say."
+  ],
+  "lines": [
+   "I'm at the market. Do you need anything?",
+   "No, nothing. Just come home safely.",
+   "Twenty-five years. I know what “nothing” means.",
+   "Mogra! You remembered.",
+   "You said nothing. I heard everything."
+  ]
+ },
+ "U12": {
+  "title": "I Failed the Exam",
+  "premise": "Hamza fails an exam and Abbu supports him",
+  "tags": [
+   "failure-exam"
+  ],
+  "quote": [
+   "One failure is a chapter,",
+   "not the whole story."
+  ],
+  "lines": [
+   "Failing one exam is not failing at life.",
+   "You're not angry, Abbu?",
+   "Angry? I'm proud you told me the truth.",
+   "Thank you for believing in me.",
+   "That's what fathers are for."
+  ]
+ },
+ "U13": {
+  "title": "Homesick at 2 AM",
+  "premise": "Zoya is homesick at night and Ammi comforts her",
+  "tags": [
+   "homesick"
+  ],
+  "quote": [
+   "Homesickness is just love",
+   "with nowhere to go."
+  ],
+  "lines": [
+   "Beta, homesickness is just love with nowhere to go.",
+   "Does it ever go away?",
+   "It gets lighter. Call me every night.",
+   "Ammi, I'm home!",
+   "Now eat first. Then talk."
+  ]
+ },
+ "U14": {
+  "title": "Who Says Sorry First?",
+  "premise": "Rayyan apologises first to Daniyal after a month",
+  "tags": [
+   "apology-friend"
+  ],
+  "quote": [
+   "The strongest friend",
+   "is the one who says",
+   "sorry first."
+  ],
+  "lines": [
+   "I missed you, my friend.",
+   "Why didn't we do this a month ago?",
+   "Because we're stubborn.",
+   "Never again. I'll say sorry first."
+  ]
+ },
+ "U15": {
+  "title": "Is It Too Late to Start Over?",
+  "premise": "Abbu starts writing a book late in life",
+  "tags": [
+   "late-start-writing"
+  ],
+  "quote": [
+   "It's never too late",
+   "to begin again."
+  ],
+  "lines": [
+   "Abbu, isn't it too late to start writing?",
+   "The best time was twenty years ago. The next best is today.",
+   "Then I'll be your first reader.",
+   "My first book!",
+   "Never too late, Abbu."
+  ]
+ },
+ "U16old": {
+  "title": "She Said I'm Fine Twice",
+  "premise": "Sara checks on Noor who said I'm fine twice",
+  "tags": [
+   "check-on-friend",
+   "im-fine"
+  ],
+  "quote": [
+   "When someone says",
+   "“I'm fine” twice,",
+   "ask again."
+  ],
+  "lines": [
+   "Wait... you're outside?",
+   "You said “I'm fine” twice. Nobody who is fine says it twice.",
+   "Was it that obvious?",
+   "Only to someone who loves you.",
+   "Thank you for coming.",
+   "Always. Now tell me everything."
+  ]
+ },
+ "U17old": {
+  "title": "First Day at a New Job",
+  "premise": "Daniyal is nervous on his first day at a new job",
+  "tags": [
+   "first-day-job"
+  ],
+  "quote": [
+   "Everyone starts",
+   "as a beginner."
+  ],
+  "lines": [
+   "Beta, everyone starts as a beginner.",
+   "What if I make a mistake?",
+   "Then you learn. Now eat first.",
+   "Welcome to the team, Daniyal! Lunch is on us.",
+   "Thank you. I was so nervous.",
+   "Everyone is, on day one."
+  ]
+ },
+ "U16": {
+  "title": "I Found a Lost Wallet",
+  "premise": "Zoya finds a lost wallet with money and an ID and returns it to the owner Mr. Rafiq, who offers a reward",
+  "tags": [
+   "lost-wallet-honesty"
+  ],
+  "quote": [
+   "Honesty costs nothing.",
+   "It is worth everything."
+  ],
+  "lines": [
+   "Eight thousand rupees and an ID card. His name is Rafiq Ahmed.",
+   "My wallet! My wife's photograph is in it!",
+   "There's a number on the card. I'll call.",
+   "Mr. Rafiq? I think this belongs to you.",
+   "You found it? Is everything inside?",
+   "Thirty years, and no one has returned anything to me.",
+   "Please, take something as a reward.",
+   "Buy your wife some flowers instead.",
+   "Then at least let me buy you chai.",
+   "Chai, I'll accept."
+  ]
+ },
+ "U17": {
+  "title": "The Phone Basket Dinner",
+  "premise": "Ammi puts every family phone in a basket at dinner so Zoya talks about her day and they laugh together",
+  "tags": [
+   "family-dinner-phones"
+  ],
+  "quote": [
+   "Put the phones down.",
+   "Pick the people up."
+  ],
+  "lines": [
+   "Tonight, every phone goes into this basket.",
+   "But what if someone texts me?",
+   "They can wait. I have waited weeks to hear about your day.",
+   "And the whole class froze, Ammi! Even the professor!",
+   "I haven't laughed like this in weeks.",
+   "I didn't check my phone even once.",
+   "Same time tomorrow?",
+   "Same basket."
+  ]
+ },
+ "U18": {
+  "title": "Scared of Public Speaking",
+  "premise": "Sara is afraid of presenting to fifty people and Daniyal teaches her to find one friendly face then she speaks and gets applause",
+  "tags": [
+   "stage-fright"
+  ],
+  "quote": [
+   "Fear gets quieter",
+   "every time you speak."
+  ],
+  "lines": [
+   "I can't do this. Fifty people will be staring at me.",
+   "Don't look at fifty people. Find one friendly face and talk to them.",
+   "And if I forget my words?",
+   "Pause and breathe. Silence feels longer to you than to them.",
+   "Good morning, everyone. Let me tell you a story.",
+   "That's it, Sara. Keep going!",
+   "They're clapping!"
+  ]
+ }
+}

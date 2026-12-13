@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "How Do You Overcome Fear of Public Speaking? | Unsaid Stories Ep 18",
+  "description": "Sara has five minutes to present to fifty people and her hands are shaking. Her colleague Daniyal tells her to find one friendly face and to pause and breathe. She speaks, and the room applauds.",
+  "thumbnailUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/covers/unsaid/Unsaid_Ep18_Cover.png",
+  "uploadDate": "2026-12-02",
+  "duration": "PT0M35S",
+  "contentUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/reels/unsaid/Unsaid_Stories_Ep18_Scared_of_Public_Speaking.mp4",
+  "inLanguage": "en",
+  "genre": "Animated short story",
+  "keywords": "how to overcome fear of public speaking, stage fright tips, presentation nerves, public speaking story, confidence story, short animated story, unsaid stories, aneestheauthor",
+  "creator": {
+    "@type": "Person",
+    "name": "Anees Anjum",
+    "alternateName": "aneestheauthor",
+    "sameAs": [
+      "https://www.instagram.com/aneestheauthor/"
+    ]
+  },
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "Unsaid Stories"
+  },
+  "transcript": "I can't do this. Fifty people will be staring at me. Don't look at fifty people. Find one friendly face and talk to them. And if I forget my words? Pause and breathe. Silence feels longer to you than to them. Good morning, everyone. Let me tell you a story. That's it, Sara. Keep going! They're clapping!",
+  "about": [
+    "public speaking",
+    "stage fright",
+    "confidence",
+    "workplace support",
+    "facing fear"
+  ]
+}
