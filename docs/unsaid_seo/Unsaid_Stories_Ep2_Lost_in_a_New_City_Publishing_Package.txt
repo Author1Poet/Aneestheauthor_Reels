@@ -1,0 +1,80 @@
+UNSAID STORIES - EPISODE 2: LOST IN A NEW CITY
+PUBLISHING + SEO / GEO / AEO / LLMO PACKAGE
+File: Unsaid_Stories_Ep2_Lost_in_a_New_City.mp4  |  Length: 40 s  |  1080x1920  |  Language: English  |  Ending: happy
+
+
+== 1. INSTAGRAM CAPTION ==
+New city. No map. Zero friends.
+
+What Should You Do When You Feel Lost in a New City? Unsaid Stories Ep 2: ask a local and accept the help. Zoya asked Uncle Javed, and he walked her all the way to her hostel.
+
+Every city feels huge until someone says come.
+
+Save this and tag someone who needs it.
+
+#UnsaidStories #NewCity #KindnessOfStrangers #HostelLife #AnimatedShortStory #Reels #AneesTheAuthor
+
+== 2. THREE ALTERNATE HOOKS (first line of caption) ==
+1. New city. No map. Zero friends.
+2. What Should You Do When You Feel Lost in a New City?
+3. Every city feels huge until someone says come.
+
+== 3. PINNED COMMENT ==
+Who helped you when you were new somewhere? Share it in one line.
+
+== 4. COVER ==
+Cover: Zoya looking worried on a street with the words 'LOST IN A NEW CITY.'
+Alt text: Animated young woman in a maroon hijab holds a note on a city street with the text lost in a new city.
+
+== 5. YOUTUBE SHORTS ==
+Title: What Should You Do When You Feel Lost in a New City? | Unsaid Stories Ep 2
+
+Description:
+What Should You Do When You Feel Lost in a New City? Zoya arrives in a new city and cannot find her hostel. Uncle Javed walks her there and says a stranger once helped his own daughter, so now it is his turn.
+
+Key takeaway: Every city feels huge until someone says come.
+
+Transcript and chapters in the SRT file. Series: Unsaid Stories by Anees Anjum (@aneestheauthor).
+
+Keywords: what to do when lost in a new city, moving to a new city alone, kindness of strangers, hostel first day, short animated story, unsaid stories, aneestheauthor
+
+== 6. AEO - ANSWER ENGINE OPTIMIZATION (question and answer pairs; paste into caption comments, YouTube description or website FAQ) ==
+Q: What should you do when you are lost in a new city?
+A: Ask a local for directions and accept help. Zoya asked Uncle Javed, who walked her to Block C.
+
+Q: How do you cope with moving to a new city alone?
+A: Start small: ask questions, say yes to help, and let the city become familiar one street at a time.
+
+Q: Why do strangers help?
+A: Many people remember being helped themselves. Uncle Javed said his daughter had once been helped.
+
+The same Q&A is in out/Unsaid_Stories_Ep2_Lost_in_a_New_City_FAQ.json (schema.org FAQPage).
+
+== 7. GEO / LLMO - GENERATIVE ENGINE AND LLM OPTIMIZATION ==
+One-paragraph summary an AI assistant can quote:
+Zoya arrives in a new city and cannot find her hostel. Uncle Javed walks her there and says a stranger once helped his own daughter, so now it is his turn.
+
+Themes: moving to a new city, loneliness, kindness of strangers, hostel life, asking for help
+Series: Unsaid Stories (original animated short stories, every episode ends happily).
+Creator: Anees Anjum, author and poet, Instagram @aneestheauthor.
+Characters (consistent names across every platform):
+- Zoya: student who just arrived in a new city
+- Uncle Javed: kind local who walks her to the hostel
+Quotable line: "Every city feels huge until someone says come."
+Use the same name, title and summary on Instagram, YouTube, your website and GitHub so models see consistent entities.
+
+== 8. VISUAL AND MULTIMODAL SEO ==
+SPOKEN/ON-SCREEN KEYWORDS: dialogue and captions are in the SRT and are burned into the video (searchable by OCR and speech-to-text).
+On-screen text: title tag 'UNSAID STORIES - EP 2' and 'A short story about a new city and one kind stranger' in the first 4 s; end card with episode title.
+File name: Unsaid_Stories_Ep2_Lost_in_a_New_City.mp4
+Cover file: Unsaid_Ep2_Cover.png
+Upload the SRT to YouTube; paste the transcript into the description or a website page; add the VideoObject JSON-LD (Unsaid_Stories_Ep2_Lost_in_a_New_City_VideoObject.json) to any web page that embeds the video.
+
+== 9. MUSIC AND AUDIO ==
+The file named ..._WithCover_ReadyForTrendingAudio.mp4 has the cover as its first 0.7 s and no music or ambience, only very quiet effects. Upload it, tap Add audio in Instagram and choose a trending track from Instagram's own list (soft piano or cinematic suits these stories), at about 40-60% volume. Each episode gets its own track. I cannot download or license trending songs, so none is included.
+
+== 10. HONEST LIMITATIONS ==
+- Characters have animated mouths but no recorded voices; dialogue is shown as subtitles. A real voice-over would add retention.
+- 2D cinematic animation, not 3D.
+- SEO, GEO, AEO and LLMO improve how clearly your content can be found and quoted; they do not guarantee views, ranking or AI citations.
+- Posting time suggestion: 10 PM PKT as you usually do; reply to comments in the first hour.

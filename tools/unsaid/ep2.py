@@ -1,0 +1,5 @@
+import tpl
+from tpl import BLUE,GOLD,PINK
+_c=(('zy',('zoya','ZOYA',3,('worry','chest','down'),PINK)),('ab',('abbu','UNCLE JAVED',4,('smile','chest','left'),GOLD)))
+EP=tpl.make(2,"Unsaid_Stories_Ep2_Lost_in_a_New_City","Lost in a New City","A short story about a new city and one kind stranger","street",_c,[[("New",0),("city.",0),("No",0),("map.",1)],[("Zero",0),("friends.",1)]],82,["Every city feels huge","until someone says come."],[("C3",["C3","E3","G3"]),("A2",["A3","C4","E4"]),("F2",["F3","A3","C4"]),("G2",["G3","B3","D4"])],[0,2,1,2,0,1,2,1],92,[("worry","Excuse me, uncle. Where is Block C hostel? I think I am lost."),("smile","Block C? Come, I will walk you. It is two streets away."),("worry","I do not want to trouble you. I only arrived today."),("soft","My daughter moved to a new city once. A stranger helped her."),("smile","You are very kind, uncle. This city feels smaller already."),("laugh","Do not be scared, beta. Now you know one friend here!")],("Two streets later.",.1,1.5))
+EP["title_q"]="What Should You Do When You Feel Lost in a New City?"

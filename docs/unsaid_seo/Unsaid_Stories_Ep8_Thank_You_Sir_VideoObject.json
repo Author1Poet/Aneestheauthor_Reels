@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "How Do You Thank a Teacher Who Changed Your Life? | Unsaid Stories Ep 8",
+  "description": "Fifteen years after class ten, Hamza finds his teacher Sir Ahmed in a cafe and thanks him for believing he could become an engineer. Sir Ahmed says that is all a teacher hopes for.",
+  "thumbnailUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/covers/unsaid/Unsaid_Ep8_Cover.png",
+  "uploadDate": "2026-12-02",
+  "duration": "PT0M37S",
+  "contentUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/reels/unsaid/Unsaid_Stories_Ep8_Thank_You_Sir.mp4",
+  "inLanguage": "en",
+  "genre": "Animated short story",
+  "keywords": "how to thank a teacher, thank you teacher story, gratitude to mentors, is it too late to say thank you, short animated story, unsaid stories, aneestheauthor",
+  "creator": {
+    "@type": "Person",
+    "name": "Anees Anjum",
+    "alternateName": "aneestheauthor",
+    "sameAs": [
+      "https://www.instagram.com/aneestheauthor/"
+    ]
+  },
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "Unsaid Stories"
+  },
+  "transcript": "Sir Ahmed? It is Hamza, class ten. Do you remember me? The boy who asked a hundred questions every day! You told me I could become an engineer. I did. I teach for years and rarely learn how it ended. I came to say thank you. I should have said it sooner. You have said it perfectly. Now, sit, chai is on me!",
+  "about": [
+    "thanking a teacher",
+    "gratitude",
+    "mentors",
+    "education",
+    "returning to say thank you"
+  ]
+}

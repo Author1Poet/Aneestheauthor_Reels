@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is it okay to rest when you have exams?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. A rested mind remembers more. Ammi told Noor to sleep first and finish the chapter later."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you avoid burnout while studying?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Take breaks, sleep enough and stop when you are reading the same line again and again."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does studying late at night work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not when you are exhausted. Sleep helps memory."
+      }
+    }
+  ]
+}

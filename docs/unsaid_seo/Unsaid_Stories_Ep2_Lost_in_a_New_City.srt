@@ -1,0 +1,23 @@
+1
+00:00:04,300 --> 00:00:08,550
+Zoya: Excuse me, uncle. Where is Block C hostel? I think I am lost.
+
+2
+00:00:09,100 --> 00:00:12,950
+Uncle Javed: Block C? Come, I will walk you. It is two streets away.
+
+3
+00:00:13,500 --> 00:00:17,150
+Zoya: I do not want to trouble you. I only arrived today.
+
+4
+00:00:17,700 --> 00:00:21,850
+Uncle Javed: My daughter moved to a new city once. A stranger helped her.
+
+5
+00:00:23,900 --> 00:00:28,150
+Zoya: You are very kind, uncle. This city feels smaller already.
+
+6
+00:00:28,700 --> 00:00:32,450
+Uncle Javed: Do not be scared, beta. Now you know one friend here!

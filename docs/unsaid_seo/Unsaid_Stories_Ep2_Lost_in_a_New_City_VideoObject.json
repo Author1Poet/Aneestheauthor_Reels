@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "What Should You Do When You Feel Lost in a New City? | Unsaid Stories Ep 2",
+  "description": "Zoya arrives in a new city and cannot find her hostel. Uncle Javed walks her there and says a stranger once helped his own daughter, so now it is his turn.",
+  "thumbnailUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/covers/unsaid/Unsaid_Ep2_Cover.png",
+  "uploadDate": "2026-12-02",
+  "duration": "PT0M40S",
+  "contentUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/reels/unsaid/Unsaid_Stories_Ep2_Lost_in_a_New_City.mp4",
+  "inLanguage": "en",
+  "genre": "Animated short story",
+  "keywords": "what to do when lost in a new city, moving to a new city alone, kindness of strangers, hostel first day, short animated story, unsaid stories, aneestheauthor",
+  "creator": {
+    "@type": "Person",
+    "name": "Anees Anjum",
+    "alternateName": "aneestheauthor",
+    "sameAs": [
+      "https://www.instagram.com/aneestheauthor/"
+    ]
+  },
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "Unsaid Stories"
+  },
+  "transcript": "Excuse me, uncle. Where is Block C hostel? I think I am lost. Block C? Come, I will walk you. It is two streets away. I do not want to trouble you. I only arrived today. My daughter moved to a new city once. A stranger helped her. You are very kind, uncle. This city feels smaller already. Do not be scared, beta. Now you know one friend here!",
+  "about": [
+    "moving to a new city",
+    "loneliness",
+    "kindness of strangers",
+    "hostel life",
+    "asking for help"
+  ]
+}

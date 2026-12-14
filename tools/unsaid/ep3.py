@@ -1,0 +1,5 @@
+import tpl
+from tpl import BLUE,GOLD,PINK
+_c=(('sa',('sara','SARA',3,('worry','chest','down'),PINK)),('am',('ammi','NANI',4,('smile','chest','left'),GOLD)))
+EP=tpl.make(3,"Unsaid_Stories_Ep3_Nanis_Biryani_Secret","Nani's Biryani Secret","A short story about a grandmother's recipe and patience","kitchen",_c,[[("Same",0),("recipe.",0),("Different",0),("taste.",1)],[("Why?",1)]],78,["Some recipes are love","written down in patience."],[("A2",["A3","C4","E4"]),("F2",["F3","A3","C4"]),("C3",["G3","C4","E4"]),("E3",["E3","G#3","B3"])],[0,1,0,2,1,2,0,1],80,[("worry","Nani, I follow your recipe exactly. Why does mine taste different?"),("smile","Because I do not measure, Sara. I listen to the pot."),("worry","Listen? How can a pot tell you anything?"),("soft","When the steam smells sweet, the rice is ready. Not before."),("smile","So the secret is waiting, not measuring?"),("laugh","Exactly! Patience is the best spice, my dear.")],("Twenty minutes later.",.1,1.6))
+EP["title_q"]="Why Does Grandma's Cooking Taste Better?"

@@ -1,0 +1,5 @@
+import tpl
+from tpl import BLUE,GOLD,PINK
+_c=(('ry',('rayyan','RAYYAN',3,('sad','chest','down'),BLUE)),('am',('ammi','AUNTY NASREEN',4,('smile','chest','left'),GOLD)))
+EP=tpl.make(6,"Unsaid_Stories_Ep6_The_New_Neighbour","The New Neighbour","A short story about a lonely move and a plate of halwa","living",_c,[[("New",0),("flat.",0),("No",0),("one",0),("knows",0),("him.",1)]],78,["A plate of halwa","can build a neighbourhood."],[("D3",["F3","A3","D4"]),("Bb2",["F3","Bb3","D4"]),("F3",["F3","A3","C4"]),("C3",["E3","G3","C4"])],[0,2,1,2,0,1,2,0],88,[("sad","Hello? Oh, you must be from the next flat. Sorry, I just moved in."),("smile","Welcome, beta. I am Aunty Nasreen. I brought you some halwa."),("worry","You did not have to. I do not even have chairs yet."),("soft","Then you will eat at my table tonight. Everyone is invited."),("smile","Thank you. Honestly, I was feeling very alone today."),("laugh","Not anymore, beta. In this building, nobody eats alone!")],("Seven o'clock.",.1,1.4))
+EP["title_q"]="How Do You Make Friends in a New Neighbourhood?"

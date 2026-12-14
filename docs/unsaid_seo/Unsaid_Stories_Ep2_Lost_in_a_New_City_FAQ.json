@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What should you do when you are lost in a new city?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ask a local for directions and accept help. Zoya asked Uncle Javed, who walked her to Block C."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you cope with moving to a new city alone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Start small: ask questions, say yes to help, and let the city become familiar one street at a time."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do strangers help?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Many people remember being helped themselves. Uncle Javed said his daughter had once been helped."
+      }
+    }
+  ]
+}

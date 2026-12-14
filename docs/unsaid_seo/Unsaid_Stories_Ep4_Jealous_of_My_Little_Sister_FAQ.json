@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do you stop feeling jealous of your sibling?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Say the feeling out loud. Daniyal told Noor he felt small, and she reminded him of his part in her win."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is sibling jealousy normal?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. It often hides a wish to be noticed, and honest talking usually helps."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can siblings support each other?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Credit each other out loud and celebrate each other's wins."
+      }
+    }
+  ]
+}

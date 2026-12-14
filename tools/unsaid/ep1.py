@@ -1,0 +1,5 @@
+import tpl
+from tpl import BLUE,GOLD,PINK
+_c=(('hz',('hamza_smart','HAMZA',3,('smile','chest','right'),BLUE)),('am',('ammi','AMMI',4,('soft','chest','right'),GOLD)))
+EP=tpl.make(1,"Unsaid_Stories_Ep1_My_First_Salary","My First Salary","A short story about a first salary and a mother's sacrifice","living",_c,[[("His",0),("first",0),("salary.",1)],[("One",0),("envelope.",1)]],82,["The first thank-you","always belongs to Ammi."],[("D3",["D3","F#3","A3"]),("G2",["G3","B3","D4"]),("A2",["A3","C#4","E4"]),("B2",["F#3","B3","D4"])],[0,1,2,1,0,2,1,2],84,[("smile","Ammi, this is my first salary. Please take it."),("soft","Keep it, beta. You worked so hard for it."),("soft","And you worked harder. For twenty-two years."),("smile","Then I will buy something small. For the house."),("smile","No, Ammi. Choose something for yourself. Anything."),("laugh","New glasses. I have read with these cracked ones for years!")],("His first salary.",.1,1.5))
+EP["title_q"]="What Should You Do With Your First Salary?"

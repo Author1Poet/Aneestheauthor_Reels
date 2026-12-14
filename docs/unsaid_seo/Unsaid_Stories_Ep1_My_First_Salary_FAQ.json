@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What should you do with your first salary?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Thank the people who supported you. Hamza gave his to Ammi and asked her to choose something for herself."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can you thank your mother for her sacrifices?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Say it out loud and do something small and personal for her. Ammi chose new glasses."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does a first salary matter?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It marks the moment you can give back to the people who raised you."
+      }
+    }
+  ]
+}

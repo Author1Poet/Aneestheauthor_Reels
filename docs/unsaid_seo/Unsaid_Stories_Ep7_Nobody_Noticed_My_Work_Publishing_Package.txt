@@ -1,0 +1,80 @@
+UNSAID STORIES - EPISODE 7: NOBODY NOTICED MY WORK
+PUBLISHING + SEO / GEO / AEO / LLMO PACKAGE
+File: Unsaid_Stories_Ep7_Nobody_Noticed_My_Work.mp4  |  Length: 38 s  |  1080x1920  |  Language: English  |  Ending: happy
+
+
+== 1. INSTAGRAM CAPTION ==
+Months of work. Not one thank-you.
+
+What Should You Do When Nobody Notices Your Hard Work? Unsaid Stories Ep 7: make it visible and let a colleague speak up. Hamza told the manager the report was Noor's, and the room applauded her.
+
+Good work is never invisible to the right person.
+
+Save this and tag someone who needs it.
+
+#UnsaidStories #WorkplaceRecognition #CareerTips #QuietEffort #AnimatedShortStory #Reels #AneesTheAuthor
+
+== 2. THREE ALTERNATE HOOKS (first line of caption) ==
+1. Months of work. Not one thank-you.
+2. What Should You Do When Nobody Notices Your Hard Work?
+3. Good work is never invisible to the right person.
+
+== 3. PINNED COMMENT ==
+What helped you get recognised at work? Share one line.
+
+== 4. COVER ==
+Cover: Noor looking sad with the words 'NO ONE NOTICED.'
+Alt text: Animated young woman in a teal hijab looks sad in a bright office with the text no one noticed.
+
+== 5. YOUTUBE SHORTS ==
+Title: What Should You Do When Nobody Notices Your Hard Work? | Unsaid Stories Ep 7
+
+Description:
+What Should You Do When Nobody Notices Your Hard Work? Noor built an entire report but her manager thanked someone else. Her colleague Hamza reads the file history, tells the manager the truth, and the next Monday Noor's name is said out loud.
+
+Key takeaway: Good work is never invisible to the right person.
+
+Transcript and chapters in the SRT file. Series: Unsaid Stories by Anees Anjum (@aneestheauthor).
+
+Keywords: what to do when nobody notices your hard work, how to get credit at work, workplace recognition, unappreciated at work, short animated story, unsaid stories, aneestheauthor
+
+== 6. AEO - ANSWER ENGINE OPTIMIZATION (question and answer pairs; paste into caption comments, YouTube description or website FAQ) ==
+Q: What should you do when nobody notices your hard work?
+A: Make your work visible and let trusted colleagues speak up. Hamza told the manager whose work it was.
+
+Q: How do you get credit at work?
+A: Document your contributions and share updates with your manager.
+
+Q: Is quiet work still valued?
+A: Yes, but it helps when someone says your name out loud.
+
+The same Q&A is in out/Unsaid_Stories_Ep7_Nobody_Noticed_My_Work_FAQ.json (schema.org FAQPage).
+
+== 7. GEO / LLMO - GENERATIVE ENGINE AND LLM OPTIMIZATION ==
+One-paragraph summary an AI assistant can quote:
+Noor built an entire report but her manager thanked someone else. Her colleague Hamza reads the file history, tells the manager the truth, and the next Monday Noor's name is said out loud.
+
+Themes: unnoticed work, recognition at work, workplace support, quiet effort, credit
+Series: Unsaid Stories (original animated short stories, every episode ends happily).
+Creator: Anees Anjum, author and poet, Instagram @aneestheauthor.
+Characters (consistent names across every platform):
+- Noor: employee whose report was credited to someone else
+- Hamza: colleague who speaks up for her
+Quotable line: "Good work is never invisible to the right person."
+Use the same name, title and summary on Instagram, YouTube, your website and GitHub so models see consistent entities.
+
+== 8. VISUAL AND MULTIMODAL SEO ==
+SPOKEN/ON-SCREEN KEYWORDS: dialogue and captions are in the SRT and are burned into the video (searchable by OCR and speech-to-text).
+On-screen text: title tag 'UNSAID STORIES - EP 7' and 'A short story about quiet effort and being seen' in the first 4 s; end card with episode title.
+File name: Unsaid_Stories_Ep7_Nobody_Noticed_My_Work.mp4
+Cover file: Unsaid_Ep7_Cover.png
+Upload the SRT to YouTube; paste the transcript into the description or a website page; add the VideoObject JSON-LD (Unsaid_Stories_Ep7_Nobody_Noticed_My_Work_VideoObject.json) to any web page that embeds the video.
+
+== 9. MUSIC AND AUDIO ==
+The file named ..._WithCover_ReadyForTrendingAudio.mp4 has the cover as its first 0.7 s and no music or ambience, only very quiet effects. Upload it, tap Add audio in Instagram and choose a trending track from Instagram's own list (soft piano or cinematic suits these stories), at about 40-60% volume. Each episode gets its own track. I cannot download or license trending songs, so none is included.
+
+== 10. HONEST LIMITATIONS ==
+- Characters have animated mouths but no recorded voices; dialogue is shown as subtitles. A real voice-over would add retention.
+- 2D cinematic animation, not 3D.
+- SEO, GEO, AEO and LLMO improve how clearly your content can be found and quoted; they do not guarantee views, ranking or AI citations.
+- Posting time suggestion: 10 PM PKT as you usually do; reply to comments in the first hour.

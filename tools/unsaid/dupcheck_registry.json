@@ -236,5 +236,157 @@
    "That's it, Sara. Keep going!",
    "They're clapping!"
   ]
+ },
+ "U1": {
+  "title": "My First Salary",
+  "premise": "Hamza gives Ammi his first salary and she chooses new glasses",
+  "tags": [
+   "first-salary"
+  ],
+  "quote": [
+   "The first thank-you",
+   "always belongs to Ammi."
+  ],
+  "lines": [
+   "Ammi, this is my first salary. Please take it.",
+   "Keep it, beta. You worked so hard for it.",
+   "And you worked harder. For twenty-two years.",
+   "Then I will buy something small. For the house.",
+   "No, Ammi. Choose something for yourself. Anything.",
+   "New glasses. I have read with these cracked ones for years!"
+  ]
+ },
+ "U2": {
+  "title": "Lost in a New City",
+  "premise": "Zoya is lost in a new city and Uncle Javed walks her to the hostel",
+  "tags": [
+   "lost-new-city"
+  ],
+  "quote": [
+   "Every city feels huge",
+   "until someone says come."
+  ],
+  "lines": [
+   "Excuse me, uncle. Where is Block C hostel? I think I am lost.",
+   "Block C? Come, I will walk you. It is two streets away.",
+   "I do not want to trouble you. I only arrived today.",
+   "My daughter moved to a new city once. A stranger helped her.",
+   "You are very kind, uncle. This city feels smaller already.",
+   "Do not be scared, beta. Now you know one friend here!"
+  ]
+ },
+ "U3": {
+  "title": "Nani's Biryani Secret",
+  "premise": "Sara asks Nani why her biryani tastes different and Nani teaches patience",
+  "tags": [
+   "grandma-recipe"
+  ],
+  "quote": [
+   "Some recipes are love",
+   "written down in patience."
+  ],
+  "lines": [
+   "Nani, I follow your recipe exactly. Why does mine taste different?",
+   "Because I do not measure, Sara. I listen to the pot.",
+   "Listen? How can a pot tell you anything?",
+   "When the steam smells sweet, the rice is ready. Not before.",
+   "So the secret is waiting, not measuring?",
+   "Exactly! Patience is the best spice, my dear."
+  ]
+ },
+ "U4": {
+  "title": "Jealous of My Little Sister",
+  "premise": "Daniyal feels jealous when his little sister Noor wins a trophy but she credits him",
+  "tags": [
+   "sibling-jealousy"
+  ],
+  "quote": [
+   "Your sibling's win",
+   "is not your loss."
+  ],
+  "lines": [
+   "Everyone clapped for you today. Nobody even asked about my marks.",
+   "Bhai, you are upset with me?",
+   "Not with you. With me. I felt small.",
+   "I won because you taught me every night. That trophy is half yours.",
+   "You really said that to Ammi?",
+   "I said it to the whole school! Now smile, Bhai!"
+  ]
+ },
+ "U5": {
+  "title": "Too Tired to Study",
+  "premise": "Noor studies at 2 AM and Ammi brings chai and tells her to sleep",
+  "tags": [
+   "burnout-rest"
+  ],
+  "quote": [
+   "Rest is not quitting.",
+   "It is refuelling."
+  ],
+  "lines": [
+   "I cannot stop, Ammi. The exam is in three days.",
+   "Noor, it is two in the morning. Here, drink this chai.",
+   "But I have not finished the last chapter.",
+   "A tired mind reads the same line ten times. Sleep first.",
+   "So you think I will remember more after rest?",
+   "I know you will. Now go, the book will wait for you!"
+  ]
+ },
+ "U6": {
+  "title": "The New Neighbour",
+  "premise": "Aunty Nasreen brings halwa to lonely new neighbour Rayyan and invites him to dinner",
+  "tags": [
+   "new-neighbour"
+  ],
+  "quote": [
+   "A plate of halwa",
+   "can build a neighbourhood."
+  ],
+  "lines": [
+   "Hello? Oh, you must be from the next flat. Sorry, I just moved in.",
+   "Welcome, beta. I am Aunty Nasreen. I brought you some halwa.",
+   "You did not have to. I do not even have chairs yet.",
+   "Then you will eat at my table tonight. Everyone is invited.",
+   "Thank you. Honestly, I was feeling very alone today.",
+   "Not anymore, beta. In this building, nobody eats alone!"
+  ]
+ },
+ "U7": {
+  "title": "Nobody Noticed My Work",
+  "premise": "Noor's report is credited to someone else and Hamza tells the manager",
+  "tags": [
+   "unnoticed-work"
+  ],
+  "quote": [
+   "Good work is never invisible",
+   "to the right person."
+  ],
+  "lines": [
+   "I built the whole report, but the manager thanked someone else.",
+   "Noor, I read the file history. Every page is yours.",
+   "It does not matter. I just do my job quietly.",
+   "Quiet work still deserves a name. I will tell the manager.",
+   "Today, in the meeting, he said my name. Out loud.",
+   "And the room clapped. You earned every second of it!"
+  ]
+ },
+ "U8": {
+  "title": "Thank You, Sir",
+  "premise": "Hamza thanks his old teacher Sir Ahmed in a cafe fifteen years later",
+  "tags": [
+   "thank-teacher"
+  ],
+  "quote": [
+   "Gratitude is best",
+   "said in person."
+  ],
+  "lines": [
+   "Sir Ahmed? It is Hamza, class ten. Do you remember me?",
+   "The boy who asked a hundred questions every day!",
+   "You told me I could become an engineer. I did.",
+   "I teach for years and rarely learn how it ended.",
+   "I came to say thank you. I should have said it sooner.",
+   "You have said it perfectly. Now, sit, chai is on me!"
+  ]
  }
 }

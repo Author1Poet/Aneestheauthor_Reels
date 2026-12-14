@@ -1,0 +1,5 @@
+import tpl
+from tpl import BLUE,GOLD,PINK
+_c=(('nr',('noor','NOOR',3,('sad','chest','down'),PINK)),('hz',('hamza_smart','HAMZA',4,('smile','chest','left'),BLUE)))
+EP=tpl.make(7,"Unsaid_Stories_Ep7_Nobody_Noticed_My_Work","Nobody Noticed My Work","A short story about quiet effort and being seen","office",_c,[[("Months",0),("of",0),("work.",1)],[("Not",0),("one",0),("thank-you.",1)]],78,["Good work is never invisible","to the right person."],[("E3",["E3","G3","B3"]),("C3",["G3","C4","E4"]),("G3",["G3","B3","D4"]),("D3",["F#3","A3","D4"])],[0,1,2,0,2,1,2,1],94,[("sad","I built the whole report, but the manager thanked someone else."),("smile","Noor, I read the file history. Every page is yours."),("worry","It does not matter. I just do my job quietly."),("soft","Quiet work still deserves a name. I will tell the manager."),("smile","Today, in the meeting, he said my name. Out loud."),("laugh","And the room clapped. You earned every second of it!")],("Monday meeting.",.1,1.4))
+EP["title_q"]="What Should You Do When Nobody Notices Your Hard Work?"

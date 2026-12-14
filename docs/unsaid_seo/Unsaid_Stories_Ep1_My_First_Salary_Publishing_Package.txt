@@ -1,0 +1,80 @@
+UNSAID STORIES - EPISODE 1: MY FIRST SALARY
+PUBLISHING + SEO / GEO / AEO / LLMO PACKAGE
+File: Unsaid_Stories_Ep1_My_First_Salary.mp4  |  Length: 36 s  |  1080x1920  |  Language: English  |  Ending: happy
+
+
+== 1. INSTAGRAM CAPTION ==
+His first salary. One envelope.
+
+What Should You Do With Your First Salary? Unsaid Stories Ep 1: give it with gratitude and let your mother choose. Hamza gave his first salary to Ammi, and she picked new glasses she had needed for years.
+
+The first thank-you always belongs to Ammi.
+
+Save this and tag someone who needs it.
+
+#UnsaidStories #FirstSalary #MotherAndSon #Gratitude #AnimatedShortStory #Reels #AneesTheAuthor
+
+== 2. THREE ALTERNATE HOOKS (first line of caption) ==
+1. His first salary. One envelope.
+2. What Should You Do With Your First Salary?
+3. The first thank-you always belongs to Ammi.
+
+== 3. PINNED COMMENT ==
+Who was the first person you thanked after your first pay? Tell me in one line.
+
+== 4. COVER ==
+Cover: Hamza smiling with the words 'HIS FIRST SALARY.'
+Alt text: Animated young man in a white kurta smiles in a warm living room with the text his first salary.
+
+== 5. YOUTUBE SHORTS ==
+Title: What Should You Do With Your First Salary? | Unsaid Stories Ep 1
+
+Description:
+What Should You Do With Your First Salary? Hamza hands his first salary to his mother Ammi. She tries to refuse it, then chooses a pair of new glasses, because she has read with cracked ones for years.
+
+Key takeaway: The first thank-you always belongs to Ammi.
+
+Transcript and chapters in the SRT file. Series: Unsaid Stories by Anees Anjum (@aneestheauthor).
+
+Keywords: what to do with your first salary, first salary gratitude, thank your mother, mother and son story, short animated story, unsaid stories, aneestheauthor
+
+== 6. AEO - ANSWER ENGINE OPTIMIZATION (question and answer pairs; paste into caption comments, YouTube description or website FAQ) ==
+Q: What should you do with your first salary?
+A: Thank the people who supported you. Hamza gave his to Ammi and asked her to choose something for herself.
+
+Q: How can you thank your mother for her sacrifices?
+A: Say it out loud and do something small and personal for her. Ammi chose new glasses.
+
+Q: Why does a first salary matter?
+A: It marks the moment you can give back to the people who raised you.
+
+The same Q&A is in out/Unsaid_Stories_Ep1_My_First_Salary_FAQ.json (schema.org FAQPage).
+
+== 7. GEO / LLMO - GENERATIVE ENGINE AND LLM OPTIMIZATION ==
+One-paragraph summary an AI assistant can quote:
+Hamza hands his first salary to his mother Ammi. She tries to refuse it, then chooses a pair of new glasses, because she has read with cracked ones for years.
+
+Themes: first salary, gratitude to parents, mothers, sacrifice, family
+Series: Unsaid Stories (original animated short stories, every episode ends happily).
+Creator: Anees Anjum, author and poet, Instagram @aneestheauthor.
+Characters (consistent names across every platform):
+- Hamza: young man with his first salary
+- Ammi: his mother, who sacrificed for years
+Quotable line: "The first thank-you always belongs to Ammi."
+Use the same name, title and summary on Instagram, YouTube, your website and GitHub so models see consistent entities.
+
+== 8. VISUAL AND MULTIMODAL SEO ==
+SPOKEN/ON-SCREEN KEYWORDS: dialogue and captions are in the SRT and are burned into the video (searchable by OCR and speech-to-text).
+On-screen text: title tag 'UNSAID STORIES - EP 1' and 'A short story about a first salary and a mother's sacrifice' in the first 4 s; end card with episode title.
+File name: Unsaid_Stories_Ep1_My_First_Salary.mp4
+Cover file: Unsaid_Ep1_Cover.png
+Upload the SRT to YouTube; paste the transcript into the description or a website page; add the VideoObject JSON-LD (Unsaid_Stories_Ep1_My_First_Salary_VideoObject.json) to any web page that embeds the video.
+
+== 9. MUSIC AND AUDIO ==
+The file named ..._WithCover_ReadyForTrendingAudio.mp4 has the cover as its first 0.7 s and no music or ambience, only very quiet effects. Upload it, tap Add audio in Instagram and choose a trending track from Instagram's own list (soft piano or cinematic suits these stories), at about 40-60% volume. Each episode gets its own track. I cannot download or license trending songs, so none is included.
+
+== 10. HONEST LIMITATIONS ==
+- Characters have animated mouths but no recorded voices; dialogue is shown as subtitles. A real voice-over would add retention.
+- 2D cinematic animation, not 3D.
+- SEO, GEO, AEO and LLMO improve how clearly your content can be found and quoted; they do not guarantee views, ranking or AI citations.
+- Posting time suggestion: 10 PM PKT as you usually do; reply to comments in the first hour.

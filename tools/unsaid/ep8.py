@@ -1,0 +1,5 @@
+import tpl
+from tpl import BLUE,GOLD,PINK
+_c=(('hz',('hamza_smart','HAMZA',3,('smile','chest','right'),BLUE)),('ab',('abbu','SIR AHMED',4,('soft','chest','left'),GOLD)))
+EP=tpl.make(8,"Unsaid_Stories_Ep8_Thank_You_Sir","Thank You, Sir","A short story about a teacher who was never thanked","cafe",_c,[[("Fifteen",0),("years",0),("late.",1)],[("One",0),("thank-you.",1)]],78,["Gratitude is best","said in person."],[("C3",["E3","G3","C4"]),("F3",["F3","A3","C4"]),("G3",["G3","B3","D4"]),("A2",["E3","A3","C4"])],[0,2,1,2,1,0,2,1],82,[("smile","Sir Ahmed? It is Hamza, class ten. Do you remember me?"),("soft","The boy who asked a hundred questions every day!"),("smile","You told me I could become an engineer. I did."),("soft","I teach for years and rarely learn how it ended."),("smile","I came to say thank you. I should have said it sooner."),("laugh","You have said it perfectly. Now, sit, chai is on me!")],("Fifteen years later.",.1,1.6))
+EP["title_q"]="How Do You Thank a Teacher Who Changed Your Life?"

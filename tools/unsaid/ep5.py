@@ -1,0 +1,5 @@
+import tpl
+from tpl import BLUE,GOLD,PINK
+_c=(('nr',('noor','NOOR',3,('sad','chest','down'),PINK)),('am',('ammi','AMMI',4,('soft','chest','left'),GOLD)))
+EP=tpl.make(5,"Unsaid_Stories_Ep5_Too_Tired_to_Study","Too Tired to Study","A short story about burnout, chai and permission to rest","desk",_c,[[("2",0),("AM.",0),("Still",0),("studying.",1)],[("Eyes",0),("closing.",1)]],78,["Rest is not quitting.","It is refuelling."],[("Bb2",["F3","Bb3","D4"]),("G3",["G3","Bb3","D4"]),("Eb3",["G3","Bb3","Eb4"]),("F3",["F3","A3","C4"])],[0,1,2,1,2,0,1,2],72,[("sad","I cannot stop, Ammi. The exam is in three days."),("soft","Noor, it is two in the morning. Here, drink this chai."),("worry","But I have not finished the last chapter."),("soft","A tired mind reads the same line ten times. Sleep first."),("smile","So you think I will remember more after rest?"),("laugh","I know you will. Now go, the book will wait for you!")],("The next morning.",.1,1.6))
+EP["title_q"]="Is It Okay to Rest When You Have Exams?"

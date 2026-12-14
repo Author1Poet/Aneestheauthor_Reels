@@ -1,0 +1,5 @@
+import tpl
+from tpl import BLUE,GOLD,PINK
+_c=(('dn',('daniyal','DANIYAL',3,('sad','chest','down'),BLUE)),('nr',('noor','NOOR',4,('soft','chest','left'),PINK)))
+EP=tpl.make(4,"Unsaid_Stories_Ep4_Jealous_of_My_Little_Sister","Jealous of My Little Sister","A short story about sibling jealousy and what it hides","living",_c,[[("Everyone",0),("clapped",0),("for",0),("her.",1)],[("Not",0),("him.",1)]],78,["Your sibling's win","is not your loss."],[("G2",["G3","B3","D4"]),("E3",["G3","B3","E4"]),("C3",["G3","C4","E4"]),("D3",["F#3","A3","D4"])],[0,2,1,0,2,1,2,1],76,[("sad","Everyone clapped for you today. Nobody even asked about my marks."),("soft","Bhai, you are upset with me?"),("hurt","Not with you. With me. I felt small."),("soft","I won because you taught me every night. That trophy is half yours."),("smile","You really said that to Ammi?"),("laugh","I said it to the whole school! Now smile, Bhai!")],("She said it out loud.",.1,1.6))
+EP["title_q"]="How Do You Stop Feeling Jealous of Your Sibling?"

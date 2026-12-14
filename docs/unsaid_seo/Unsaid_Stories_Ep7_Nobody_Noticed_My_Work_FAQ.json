@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What should you do when nobody notices your hard work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Make your work visible and let trusted colleagues speak up. Hamza told the manager whose work it was."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you get credit at work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Document your contributions and share updates with your manager."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is quiet work still valued?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, but it helps when someone says your name out loud."
+      }
+    }
+  ]
+}

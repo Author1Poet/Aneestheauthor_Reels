@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "Is It Okay to Rest When You Have Exams? | Unsaid Stories Ep 5",
+  "description": "At 2 AM Noor keeps studying for an exam three days away. Ammi brings chai and tells her a tired mind reads the same line ten times. Noor sleeps, and the next morning she remembers more.",
+  "thumbnailUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/covers/unsaid/Unsaid_Ep5_Cover.png",
+  "uploadDate": "2026-12-02",
+  "duration": "PT0M37S",
+  "contentUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/reels/unsaid/Unsaid_Stories_Ep5_Too_Tired_to_Study.mp4",
+  "inLanguage": "en",
+  "genre": "Animated short story",
+  "keywords": "is it okay to rest during exams, how to avoid burnout studying, studying late night tips, exam stress, short animated story, unsaid stories, aneestheauthor",
+  "creator": {
+    "@type": "Person",
+    "name": "Anees Anjum",
+    "alternateName": "aneestheauthor",
+    "sameAs": [
+      "https://www.instagram.com/aneestheauthor/"
+    ]
+  },
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "Unsaid Stories"
+  },
+  "transcript": "I cannot stop, Ammi. The exam is in three days. Noor, it is two in the morning. Here, drink this chai. But I have not finished the last chapter. A tired mind reads the same line ten times. Sleep first. So you think I will remember more after rest? I know you will. Now go, the book will wait for you!",
+  "about": [
+    "exam stress",
+    "burnout",
+    "sleep",
+    "studying late",
+    "a mother's care"
+  ]
+}

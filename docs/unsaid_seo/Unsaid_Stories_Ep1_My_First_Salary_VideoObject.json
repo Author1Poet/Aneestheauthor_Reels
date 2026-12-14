@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "What Should You Do With Your First Salary? | Unsaid Stories Ep 1",
+  "description": "Hamza hands his first salary to his mother Ammi. She tries to refuse it, then chooses a pair of new glasses, because she has read with cracked ones for years.",
+  "thumbnailUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/covers/unsaid/Unsaid_Ep1_Cover.png",
+  "uploadDate": "2026-12-02",
+  "duration": "PT0M36S",
+  "contentUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/reels/unsaid/Unsaid_Stories_Ep1_My_First_Salary.mp4",
+  "inLanguage": "en",
+  "genre": "Animated short story",
+  "keywords": "what to do with your first salary, first salary gratitude, thank your mother, mother and son story, short animated story, unsaid stories, aneestheauthor",
+  "creator": {
+    "@type": "Person",
+    "name": "Anees Anjum",
+    "alternateName": "aneestheauthor",
+    "sameAs": [
+      "https://www.instagram.com/aneestheauthor/"
+    ]
+  },
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "Unsaid Stories"
+  },
+  "transcript": "Ammi, this is my first salary. Please take it. Keep it, beta. You worked so hard for it. And you worked harder. For twenty-two years. Then I will buy something small. For the house. No, Ammi. Choose something for yourself. Anything. New glasses. I have read with these cracked ones for years!",
+  "about": [
+    "first salary",
+    "gratitude to parents",
+    "mothers",
+    "sacrifice",
+    "family"
+  ]
+}

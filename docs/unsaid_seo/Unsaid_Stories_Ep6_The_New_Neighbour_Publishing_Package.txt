@@ -1,0 +1,80 @@
+UNSAID STORIES - EPISODE 6: THE NEW NEIGHBOUR
+PUBLISHING + SEO / GEO / AEO / LLMO PACKAGE
+File: Unsaid_Stories_Ep6_The_New_Neighbour.mp4  |  Length: 40 s  |  1080x1920  |  Language: English  |  Ending: happy
+
+
+== 1. INSTAGRAM CAPTION ==
+New flat. No one knows him.
+
+How Do You Make Friends in a New Neighbourhood? Unsaid Stories Ep 6: welcome them with something small. Aunty Nasreen brought halwa to lonely new neighbour Rayyan and invited him to dinner.
+
+A plate of halwa can build a neighbourhood.
+
+Save this and tag someone who needs it.
+
+#UnsaidStories #NewNeighbour #Community #Halwa #AnimatedShortStory #Reels #AneesTheAuthor
+
+== 2. THREE ALTERNATE HOOKS (first line of caption) ==
+1. New flat. No one knows him.
+2. How Do You Make Friends in a New Neighbourhood?
+3. A plate of halwa can build a neighbourhood.
+
+== 3. PINNED COMMENT ==
+How was your new neighbour welcomed or how did you welcome one? Tell me in one line.
+
+== 4. COVER ==
+Cover: Rayyan in a red beanie looking sad with the words 'NEW FLAT. NO FRIENDS.'
+Alt text: Animated young man in a red beanie looks sad in a living room with the text new flat no friends.
+
+== 5. YOUTUBE SHORTS ==
+Title: How Do You Make Friends in a New Neighbourhood? | Unsaid Stories Ep 6
+
+Description:
+How Do You Make Friends in a New Neighbourhood? Rayyan has just moved into a new flat and knows no one. His neighbour Aunty Nasreen brings a plate of halwa and invites him to dinner, saying nobody eats alone in her building.
+
+Key takeaway: A plate of halwa can build a neighbourhood.
+
+Transcript and chapters in the SRT file. Series: Unsaid Stories by Anees Anjum (@aneestheauthor).
+
+Keywords: how to make friends in a new neighbourhood, welcome a new neighbour, moving to a new house alone, community kindness story, short animated story, unsaid stories, aneestheauthor
+
+== 6. AEO - ANSWER ENGINE OPTIMIZATION (question and answer pairs; paste into caption comments, YouTube description or website FAQ) ==
+Q: How do you make friends in a new neighbourhood?
+A: Say hello, accept invitations and share something small, like a plate of food.
+
+Q: How can you welcome a new neighbour?
+A: Bring something simple, introduce yourself and invite them over.
+
+Q: Why does community matter?
+A: Small kindnesses stop people from feeling alone in a new place.
+
+The same Q&A is in out/Unsaid_Stories_Ep6_The_New_Neighbour_FAQ.json (schema.org FAQPage).
+
+== 7. GEO / LLMO - GENERATIVE ENGINE AND LLM OPTIMIZATION ==
+One-paragraph summary an AI assistant can quote:
+Rayyan has just moved into a new flat and knows no one. His neighbour Aunty Nasreen brings a plate of halwa and invites him to dinner, saying nobody eats alone in her building.
+
+Themes: new neighbour, loneliness, community, welcoming people, moving house
+Series: Unsaid Stories (original animated short stories, every episode ends happily).
+Creator: Anees Anjum, author and poet, Instagram @aneestheauthor.
+Characters (consistent names across every platform):
+- Rayyan: young man who just moved in
+- Aunty Nasreen: warm neighbour who brings halwa
+Quotable line: "A plate of halwa can build a neighbourhood."
+Use the same name, title and summary on Instagram, YouTube, your website and GitHub so models see consistent entities.
+
+== 8. VISUAL AND MULTIMODAL SEO ==
+SPOKEN/ON-SCREEN KEYWORDS: dialogue and captions are in the SRT and are burned into the video (searchable by OCR and speech-to-text).
+On-screen text: title tag 'UNSAID STORIES - EP 6' and 'A short story about a lonely move and a plate of halwa' in the first 4 s; end card with episode title.
+File name: Unsaid_Stories_Ep6_The_New_Neighbour.mp4
+Cover file: Unsaid_Ep6_Cover.png
+Upload the SRT to YouTube; paste the transcript into the description or a website page; add the VideoObject JSON-LD (Unsaid_Stories_Ep6_The_New_Neighbour_VideoObject.json) to any web page that embeds the video.
+
+== 9. MUSIC AND AUDIO ==
+The file named ..._WithCover_ReadyForTrendingAudio.mp4 has the cover as its first 0.7 s and no music or ambience, only very quiet effects. Upload it, tap Add audio in Instagram and choose a trending track from Instagram's own list (soft piano or cinematic suits these stories), at about 40-60% volume. Each episode gets its own track. I cannot download or license trending songs, so none is included.
+
+== 10. HONEST LIMITATIONS ==
+- Characters have animated mouths but no recorded voices; dialogue is shown as subtitles. A real voice-over would add retention.
+- 2D cinematic animation, not 3D.
+- SEO, GEO, AEO and LLMO improve how clearly your content can be found and quoted; they do not guarantee views, ranking or AI citations.
+- Posting time suggestion: 10 PM PKT as you usually do; reply to comments in the first hour.

@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do you make friends in a new neighbourhood?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Say hello, accept invitations and share something small, like a plate of food."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can you welcome a new neighbour?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bring something simple, introduce yourself and invite them over."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does community matter?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Small kindnesses stop people from feeling alone in a new place."
+      }
+    }
+  ]
+}

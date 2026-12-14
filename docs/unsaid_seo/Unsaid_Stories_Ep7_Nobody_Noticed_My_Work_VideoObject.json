@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "What Should You Do When Nobody Notices Your Hard Work? | Unsaid Stories Ep 7",
+  "description": "Noor built an entire report but her manager thanked someone else. Her colleague Hamza reads the file history, tells the manager the truth, and the next Monday Noor's name is said out loud.",
+  "thumbnailUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/covers/unsaid/Unsaid_Ep7_Cover.png",
+  "uploadDate": "2026-12-02",
+  "duration": "PT0M38S",
+  "contentUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/reels/unsaid/Unsaid_Stories_Ep7_Nobody_Noticed_My_Work.mp4",
+  "inLanguage": "en",
+  "genre": "Animated short story",
+  "keywords": "what to do when nobody notices your hard work, how to get credit at work, workplace recognition, unappreciated at work, short animated story, unsaid stories, aneestheauthor",
+  "creator": {
+    "@type": "Person",
+    "name": "Anees Anjum",
+    "alternateName": "aneestheauthor",
+    "sameAs": [
+      "https://www.instagram.com/aneestheauthor/"
+    ]
+  },
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "Unsaid Stories"
+  },
+  "transcript": "I built the whole report, but the manager thanked someone else. Noor, I read the file history. Every page is yours. It does not matter. I just do my job quietly. Quiet work still deserves a name. I will tell the manager. Today, in the meeting, he said my name. Out loud. And the room clapped. You earned every second of it!",
+  "about": [
+    "unnoticed work",
+    "recognition at work",
+    "workplace support",
+    "quiet effort",
+    "credit"
+  ]
+}
