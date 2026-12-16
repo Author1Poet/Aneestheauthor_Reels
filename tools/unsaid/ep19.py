@@ -1,0 +1,5 @@
+import tpl
+from tpl import BLUE,GOLD,PINK
+_c=(('dn',('daniyal','DANIYAL',3,('worry','chest','down'),BLUE)),('hz',('hamza_smart','HAMZA',4,('smile','chest','left'),GOLD)))
+EP=tpl.make(19,"Unsaid_Stories_Ep19_Afraid_to_Ask_for_Help","Afraid to Ask for Help","A short story about pride, struggle and asking for help","desk",_c,[[("Three",0),("days",0),("stuck.",1)],[("Too",0),("proud",0),("to",0),("ask.",1)]],78,["Asking for help","is how strong people finish."],[("D3",["D3","F3","A3"]),("Bb2",["F3","Bb3","D4"]),("F3",["F3","A3","C4"]),("A2",["E3","A3","C4"])],[0,1,2,1,0,2,1,0],90,[("worry","I have been stuck on this code for three days. I cannot tell anyone."),("soft","Daniyal, why not? I got stuck on the same thing last month."),("sad","Everyone will think I do not know my job."),("smile","Everyone thinks that, then asks anyway. Show me the screen."),("smile","Wait, it was one missing bracket? Three days for a bracket?"),("laugh","Now you know. Next time, ask on day one!")],("Five minutes later.",.1,1.5))
+EP["title_q"]="Why Is It Hard to Ask for Help?"

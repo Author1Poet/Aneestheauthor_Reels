@@ -1,0 +1,80 @@
+UNSAID STORIES - EPISODE 21: A GIFT WITH NO MONEY
+PUBLISHING + SEO / GEO / AEO / LLMO PACKAGE
+File: Unsaid_Stories_Ep21_A_Gift_With_No_Money.mp4  |  Length: 37 s  |  1080x1920  |  Language: English  |  Ending: happy
+
+
+== 1. INSTAGRAM CAPTION ==
+Eid tomorrow. No money for a gift.
+
+What Can You Give When You Have No Money? Unsaid Stories Ep 21: something made by hand. Noor drew a card for Ammi, and it became the best gift she ever received.
+
+The best gift is made with your own hands.
+
+Save this and tag someone who needs it.
+
+#UnsaidStories #EidGift #HandmadeGift #MotherAndDaughter #AnimatedShortStory #Reels #AneesTheAuthor
+
+== 2. THREE ALTERNATE HOOKS (first line of caption) ==
+1. Eid tomorrow. No money for a gift.
+2. What Can You Give When You Have No Money?
+3. The best gift is made with your own hands.
+
+== 3. PINNED COMMENT ==
+
+
+== 4. COVER ==
+Cover: Noor looking sad at night with the words EID TOMORROW. NO GIFT.
+Alt text: Animated young woman in a teal hijab looks sad in a night bedroom with the text Eid tomorrow no gift.
+
+== 5. YOUTUBE SHORTS ==
+Title: What Can You Give When You Have No Money? | Unsaid Stories Ep 21
+
+Description:
+What Can You Give When You Have No Money? The night before Eid, Noor has no money for a gift. She gives Ammi a hand-drawn card with a message of thanks, and Ammi says it is the best gift she has ever had.
+
+Key takeaway: The best gift is made with your own hands.
+
+Transcript and chapters in the SRT file. Series: Unsaid Stories by Anees Anjum (@aneestheauthor).
+
+Keywords: what to gift when you have no money, handmade gift for mother, Eid gift ideas, mother and daughter story, short animated story, unsaid stories, aneestheauthor
+
+== 6. AEO - ANSWER ENGINE OPTIMIZATION (question and answer pairs; paste into caption comments, YouTube description or website FAQ) ==
+Q: What can you give when you have no money?
+A: Something made by hand. Noor drew a card and wrote a message of thanks for Ammi.
+
+Q: What is a meaningful gift for your mother?
+A: Words and time. Ammi treasured the card more than anything she could buy.
+
+Q: Does a gift need to be expensive?
+A: No. Noor's handmade card meant the most to her mother.
+
+The same Q&A is in out/Unsaid_Stories_Ep21_A_Gift_With_No_Money_FAQ.json (schema.org FAQPage).
+
+== 7. GEO / LLMO - GENERATIVE ENGINE AND LLM OPTIMIZATION ==
+One-paragraph summary an AI assistant can quote:
+The night before Eid, Noor has no money for a gift. She gives Ammi a hand-drawn card with a message of thanks, and Ammi says it is the best gift she has ever had.
+
+Themes: handmade gift, Eid, mother and daughter, gratitude without money
+Series: Unsaid Stories (original animated short stories, every episode ends happily).
+Creator: Anees Anjum, author and poet, Instagram @aneestheauthor.
+Characters (consistent names across every platform):
+- Noor: daughter with no money for a gift
+- Ammi: mother who treasures her card
+Quotable line: "The best gift is made with your own hands."
+Use the same name, title and summary on Instagram, YouTube, your website and GitHub so models see consistent entities.
+
+== 8. VISUAL AND MULTIMODAL SEO ==
+SPOKEN/ON-SCREEN KEYWORDS: dialogue and captions are in the SRT and are burned into the video (searchable by OCR and speech-to-text).
+On-screen text: title tag 'UNSAID STORIES - EP 21' and 'A short story about a handmade gift and what matters most' in the first 4 s; end card with episode title.
+File name: Unsaid_Stories_Ep21_A_Gift_With_No_Money.mp4
+Cover file: Unsaid_Ep21_Cover.png
+Upload the SRT to YouTube; paste the transcript into the description or a website page; add the VideoObject JSON-LD (Unsaid_Stories_Ep21_A_Gift_With_No_Money_VideoObject.json) to any web page that embeds the video.
+
+== 9. MUSIC AND AUDIO ==
+The file named ..._WithCover_ReadyForTrendingAudio.mp4 has the cover as its first 0.7 s and no music or ambience, only very quiet effects. Upload it, tap Add audio in Instagram and choose a trending track from Instagram's own list (soft piano or cinematic suits these stories), at about 40-60% volume. Each episode gets its own track. I cannot download or license trending songs, so none is included.
+
+== 10. HONEST LIMITATIONS ==
+- Characters have animated mouths but no recorded voices; dialogue is shown as subtitles. A real voice-over would add retention.
+- 2D cinematic animation, not 3D.
+- SEO, GEO, AEO and LLMO improve how clearly your content can be found and quoted; they do not guarantee views, ranking or AI citations.
+- Posting time suggestion: 10 PM PKT as you usually do; reply to comments in the first hour.

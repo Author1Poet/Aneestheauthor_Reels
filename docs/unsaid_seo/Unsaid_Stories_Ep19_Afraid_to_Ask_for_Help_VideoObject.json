@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "Why Is It Hard to Ask for Help? | Unsaid Stories Ep 19",
+  "description": "Daniyal is stuck on a problem for three days and is too proud to ask. His colleague Hamza helps, and they find the answer was one missing bracket.",
+  "thumbnailUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/covers/unsaid/Unsaid_Ep19_Cover.png",
+  "uploadDate": "2026-12-02",
+  "duration": "PT0M39S",
+  "contentUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/reels/unsaid/Unsaid_Stories_Ep19_Afraid_to_Ask_for_Help.mp4",
+  "inLanguage": "en",
+  "genre": "Animated short story",
+  "keywords": "why is it hard to ask for help, asking for help at work, pride vs asking for help, coding problem story, short animated story, unsaid stories, aneestheauthor",
+  "creator": {
+    "@type": "Person",
+    "name": "Anees Anjum",
+    "alternateName": "aneestheauthor",
+    "sameAs": [
+      "https://www.instagram.com/aneestheauthor/"
+    ]
+  },
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "Unsaid Stories"
+  },
+  "transcript": "I have been stuck on this code for three days. I cannot tell anyone. Daniyal, why not? I got stuck on the same thing last month. Everyone will think I do not know my job. Everyone thinks that, then asks anyway. Show me the screen. Wait, it was one missing bracket? Three days for a bracket? Now you know. Next time, ask on day one!",
+  "about": [
+    "asking for help",
+    "pride",
+    "workplace support",
+    "coding problem"
+  ]
+}

@@ -1,0 +1,5 @@
+import tpl
+from tpl import BLUE,GOLD,PINK
+_c=(('sa',('sara','SARA',3,('worry','chest','down'),PINK)),('zy',('zoya','ZOYA',4,('smile','chest','left'),GOLD)))
+EP=tpl.make(20,"Unsaid_Stories_Ep20_Learning_to_Say_No","Learning to Say No","A short story about saying no without guilt","cafe",_c,[[("Yes,",0),("again.",1)],[("She",0),("could",0),("not",0),("say",0),("no.",1)]],78,["A kind no","is better than a tired yes."],[("G3",["G3","B3","D4"]),("E3",["G3","B3","E4"]),("C3",["G3","C4","E4"]),("D3",["F#3","A3","D4"])],[0,2,1,2,1,0,2,1],86,[("worry","They asked me to cover another shift. I said yes again."),("soft","Sara, that is the fourth time this month. Are you okay?"),("sad","I am exhausted, but I hate letting people down."),("soft","You will let yourself down first. Try it with me. I cannot this time."),("smile","I cannot this time. Sorry, but I have plans with my family."),("laugh","See? The sky did not fall. Now drink your coffee!")],("The next morning.",.1,1.5))
+EP["title_q"]="How Do You Say No Without Feeling Guilty?"

@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What can you give when you have no money?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Something made by hand. Noor drew a card and wrote a message of thanks for Ammi."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a meaningful gift for your mother?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Words and time. Ammi treasured the card more than anything she could buy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does a gift need to be expensive?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Noor's handmade card meant the most to her mother."
+      }
+    }
+  ]
+}

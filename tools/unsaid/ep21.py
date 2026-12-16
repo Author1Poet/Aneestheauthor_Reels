@@ -1,0 +1,5 @@
+import tpl
+from tpl import BLUE,GOLD,PINK
+_c=(('nr',('noor','NOOR',3,('sad','chest','down'),PINK)),('am',('ammi','AMMI',4,('soft','chest','left'),GOLD)))
+EP=tpl.make(21,"Unsaid_Stories_Ep21_A_Gift_With_No_Money","A Gift With No Money","A short story about a handmade gift and what matters most","bed_night",_c,[[("Eid",0),("tomorrow.",1)],[("No",0),("money",0),("for",0),("a",0),("gift.",1)]],78,["The best gift","is made with your own hands."],[("E3",["E3","G#3","B3"]),("A2",["E3","A3","C#4"]),("B2",["F#3","B3","D#4"]),("C#3",["E3","G#3","C#4"])],[0,1,2,1,2,0,1,2],78,[("sad","I wanted to buy you a gift, Ammi, but I have no money left."),("soft","Noor, what is that card behind your back?"),("worry","I drew it myself. It is not good enough."),("soft","Read it to me. I want to hear every word."),("smile","Thank you for every dua. You are my home. Eid Mubarak, Ammi."),("laugh","This is the best gift I have ever had. I will keep it forever!")],("The night before Eid.",.1,1.6))
+EP["title_q"]="What Can You Give When You Have No Money?"

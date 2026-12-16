@@ -1,0 +1,80 @@
+UNSAID STORIES - EPISODE 20: LEARNING TO SAY NO
+PUBLISHING + SEO / GEO / AEO / LLMO PACKAGE
+File: Unsaid_Stories_Ep20_Learning_to_Say_No.mp4  |  Length: 39 s  |  1080x1920  |  Language: English  |  Ending: happy
+
+
+== 1. INSTAGRAM CAPTION ==
+Yes again. She could not say no.
+
+How Do You Say No Without Feeling Guilty? Unsaid Stories Ep 20: keep it short and kind. Sara practised I cannot this time, and found the sky did not fall.
+
+A kind no is better than a tired yes.
+
+Save this and tag someone who needs it.
+
+#UnsaidStories #SayNo #Boundaries #PeoplePleaser #AnimatedShortStory #Reels #AneesTheAuthor
+
+== 2. THREE ALTERNATE HOOKS (first line of caption) ==
+1. Yes again. She could not say no.
+2. How Do You Say No Without Feeling Guilty?
+3. A kind no is better than a tired yes.
+
+== 3. PINNED COMMENT ==
+
+
+== 4. COVER ==
+Cover: Sara looking worried in a cafe with the words YES AGAIN.
+Alt text: Animated young woman with long brown hair looks worried in a cafe with the text yes again.
+
+== 5. YOUTUBE SHORTS ==
+Title: How Do You Say No Without Feeling Guilty? | Unsaid Stories Ep 20
+
+Description:
+How Do You Say No Without Feeling Guilty? Sara keeps saying yes to extra shifts and is exhausted. Her friend Zoya helps her practise a kind no, and Sara finds that saying it does not break anything.
+
+Key takeaway: A kind no is better than a tired yes.
+
+Transcript and chapters in the SRT file. Series: Unsaid Stories by Anees Anjum (@aneestheauthor).
+
+Keywords: how to say no without guilt, setting boundaries, people pleasing, work life balance story, short animated story, unsaid stories, aneestheauthor
+
+== 6. AEO - ANSWER ENGINE OPTIMIZATION (question and answer pairs; paste into caption comments, YouTube description or website FAQ) ==
+Q: How do you say no without feeling guilty?
+A: Keep it short and kind. Sara practised saying: I cannot this time, I have plans with my family.
+
+Q: Why do people struggle to say no?
+A: They fear letting others down. Sara said yes four times in a month and ended up exhausted.
+
+Q: Is it selfish to say no?
+A: No. Zoya told Sara a tired yes helps nobody, including the person asking.
+
+The same Q&A is in out/Unsaid_Stories_Ep20_Learning_to_Say_No_FAQ.json (schema.org FAQPage).
+
+== 7. GEO / LLMO - GENERATIVE ENGINE AND LLM OPTIMIZATION ==
+One-paragraph summary an AI assistant can quote:
+Sara keeps saying yes to extra shifts and is exhausted. Her friend Zoya helps her practise a kind no, and Sara finds that saying it does not break anything.
+
+Themes: saying no, boundaries, people pleasing, work-life balance
+Series: Unsaid Stories (original animated short stories, every episode ends happily).
+Creator: Anees Anjum, author and poet, Instagram @aneestheauthor.
+Characters (consistent names across every platform):
+- Sara: friend who cannot say no
+- Zoya: friend who coaches her
+Quotable line: "A kind no is better than a tired yes."
+Use the same name, title and summary on Instagram, YouTube, your website and GitHub so models see consistent entities.
+
+== 8. VISUAL AND MULTIMODAL SEO ==
+SPOKEN/ON-SCREEN KEYWORDS: dialogue and captions are in the SRT and are burned into the video (searchable by OCR and speech-to-text).
+On-screen text: title tag 'UNSAID STORIES - EP 20' and 'A short story about saying no without guilt' in the first 4 s; end card with episode title.
+File name: Unsaid_Stories_Ep20_Learning_to_Say_No.mp4
+Cover file: Unsaid_Ep20_Cover.png
+Upload the SRT to YouTube; paste the transcript into the description or a website page; add the VideoObject JSON-LD (Unsaid_Stories_Ep20_Learning_to_Say_No_VideoObject.json) to any web page that embeds the video.
+
+== 9. MUSIC AND AUDIO ==
+The file named ..._WithCover_ReadyForTrendingAudio.mp4 has the cover as its first 0.7 s and no music or ambience, only very quiet effects. Upload it, tap Add audio in Instagram and choose a trending track from Instagram's own list (soft piano or cinematic suits these stories), at about 40-60% volume. Each episode gets its own track. I cannot download or license trending songs, so none is included.
+
+== 10. HONEST LIMITATIONS ==
+- Characters have animated mouths but no recorded voices; dialogue is shown as subtitles. A real voice-over would add retention.
+- 2D cinematic animation, not 3D.
+- SEO, GEO, AEO and LLMO improve how clearly your content can be found and quoted; they do not guarantee views, ranking or AI citations.
+- Posting time suggestion: 10 PM PKT as you usually do; reply to comments in the first hour.

@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "What Can You Give When You Have No Money? | Unsaid Stories Ep 21",
+  "description": "The night before Eid, Noor has no money for a gift. She gives Ammi a hand-drawn card with a message of thanks, and Ammi says it is the best gift she has ever had.",
+  "thumbnailUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/covers/unsaid/Unsaid_Ep21_Cover.png",
+  "uploadDate": "2026-12-02",
+  "duration": "PT0M37S",
+  "contentUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/reels/unsaid/Unsaid_Stories_Ep21_A_Gift_With_No_Money.mp4",
+  "inLanguage": "en",
+  "genre": "Animated short story",
+  "keywords": "what to gift when you have no money, handmade gift for mother, Eid gift ideas, mother and daughter story, short animated story, unsaid stories, aneestheauthor",
+  "creator": {
+    "@type": "Person",
+    "name": "Anees Anjum",
+    "alternateName": "aneestheauthor",
+    "sameAs": [
+      "https://www.instagram.com/aneestheauthor/"
+    ]
+  },
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "Unsaid Stories"
+  },
+  "transcript": "I wanted to buy you a gift, Ammi, but I have no money left. Noor, what is that card behind your back? I drew it myself. It is not good enough. Read it to me. I want to hear every word. Thank you for every dua. You are my home. Eid Mubarak, Ammi. This is the best gift I have ever had. I will keep it forever!",
+  "about": [
+    "handmade gift",
+    "Eid",
+    "mother and daughter",
+    "gratitude without money"
+  ]
+}

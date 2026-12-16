@@ -1,0 +1,23 @@
+1
+00:00:04,300 --> 00:00:08,950
+Daniyal: I have been stuck on this code for three days. I cannot tell anyone.
+
+2
+00:00:09,500 --> 00:00:13,650
+Hamza: Daniyal, why not? I got stuck on the same thing last month.
+
+3
+00:00:14,200 --> 00:00:17,150
+Daniyal: Everyone will think I do not know my job.
+
+4
+00:00:17,700 --> 00:00:21,850
+Hamza: Everyone thinks that, then asks anyway. Show me the screen.
+
+5
+00:00:23,900 --> 00:00:28,250
+Daniyal: Wait, it was one missing bracket? Three days for a bracket?
+
+6
+00:00:28,800 --> 00:00:31,750
+Hamza: Now you know. Next time, ask on day one!

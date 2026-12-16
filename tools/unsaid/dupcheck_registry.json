@@ -388,5 +388,62 @@
    "I came to say thank you. I should have said it sooner.",
    "You have said it perfectly. Now, sit, chai is on me!"
   ]
+ },
+ "U19": {
+  "title": "Afraid to Ask for Help",
+  "premise": "Daniyal is stuck on code for three days too proud to ask and Hamza helps find a missing bracket",
+  "tags": [
+   "ask-for-help"
+  ],
+  "quote": [
+   "Asking for help",
+   "is how strong people finish."
+  ],
+  "lines": [
+   "I have been stuck on this code for three days. I cannot tell anyone.",
+   "Daniyal, why not? I got stuck on the same thing last month.",
+   "Everyone will think I do not know my job.",
+   "Everyone thinks that, then asks anyway. Show me the screen.",
+   "Wait, it was one missing bracket? Three days for a bracket?",
+   "Now you know. Next time, ask on day one!"
+  ]
+ },
+ "U20": {
+  "title": "Learning to Say No",
+  "premise": "Sara keeps covering shifts and Zoya teaches her to say a kind no",
+  "tags": [
+   "saying-no"
+  ],
+  "quote": [
+   "A kind no",
+   "is better than a tired yes."
+  ],
+  "lines": [
+   "They asked me to cover another shift. I said yes again.",
+   "Sara, that is the fourth time this month. Are you okay?",
+   "I am exhausted, but I hate letting people down.",
+   "You will let yourself down first. Try it with me. I cannot this time.",
+   "I cannot this time. Sorry, but I have plans with my family.",
+   "See? The sky did not fall. Now drink your coffee!"
+  ]
+ },
+ "U21": {
+  "title": "A Gift With No Money",
+  "premise": "Noor has no money for an Eid gift so she gives Ammi a hand drawn card",
+  "tags": [
+   "handmade-gift"
+  ],
+  "quote": [
+   "The best gift",
+   "is made with your own hands."
+  ],
+  "lines": [
+   "I wanted to buy you a gift, Ammi, but I have no money left.",
+   "Noor, what is that card behind your back?",
+   "I drew it myself. It is not good enough.",
+   "Read it to me. I want to hear every word.",
+   "Thank you for every dua. You are my home. Eid Mubarak, Ammi.",
+   "This is the best gift I have ever had. I will keep it forever!"
+  ]
  }
 }

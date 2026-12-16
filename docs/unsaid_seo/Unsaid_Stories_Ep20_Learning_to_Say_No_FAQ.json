@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do you say no without feeling guilty?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Keep it short and kind. Sara practised saying: I cannot this time, I have plans with my family."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do people struggle to say no?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "They fear letting others down. Sara said yes four times in a month and ended up exhausted."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is it selfish to say no?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Zoya told Sara a tired yes helps nobody, including the person asking."
+      }
+    }
+  ]
+}

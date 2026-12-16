@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why is it hard to ask for help?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Many people fear looking incompetent. Daniyal worried that asking would show he did not know his job."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is asking for help a weakness?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Hamza told Daniyal that everyone gets stuck, and asking early saves days of effort."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When should you ask for help?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "As soon as you are stuck. Daniyal lost three days over one missing bracket."
+      }
+    }
+  ]
+}
