@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "How Do You Stop Comparing Yourself to Others Online? | Unsaid Stories Ep 23",
+  "description": "Zoya scrolls through other people's perfect lives and feels behind. Her friend Sara reminds her that she only sees highlights, and how far Zoya herself has come.",
+  "thumbnailUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/covers/unsaid/Unsaid_Ep23_Cover.png",
+  "uploadDate": "2026-12-02",
+  "duration": "PT0M39S",
+  "contentUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/reels/unsaid/Unsaid_Stories_Ep23_Stop_Comparing_Yourself.mp4",
+  "inLanguage": "en",
+  "genre": "Animated short story",
+  "keywords": "how to stop comparing yourself to others, feeling behind in life, social media comparison, self worth story, short animated story, unsaid stories, aneestheauthor",
+  "creator": {
+    "@type": "Person",
+    "name": "Anees Anjum",
+    "alternateName": "aneestheauthor",
+    "sameAs": [
+      "https://www.instagram.com/aneestheauthor/"
+    ]
+  },
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "Unsaid Stories"
+  },
+  "transcript": "Everyone online has a great job, a house and a perfect life. Zoya, you see their highlights. Not their hard days. But I still feel behind. Like I am late for everything. Last year you could not speak in class. Look at you now. I forgot how far I have come. I only looked at them. Put the phone down. Your road looks fine from here!",
+  "about": [
+    "comparison",
+    "social media",
+    "self worth",
+    "feeling behind in life"
+  ]
+}

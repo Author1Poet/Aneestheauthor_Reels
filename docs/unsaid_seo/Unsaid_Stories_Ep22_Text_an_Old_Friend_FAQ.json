@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is it okay to text an old friend after years?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Rayyan sent one simple hello and his friend replied in a minute, saying he was about to text too."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you reconnect with an old friend?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Keep it short and warm. A simple hello is enough to start."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can a friendship survive years of silence?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Often yes. Many friendships only pause."
+      }
+    }
+  ]
+}

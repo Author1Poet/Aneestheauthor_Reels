@@ -445,5 +445,62 @@
    "Thank you for every dua. You are my home. Eid Mubarak, Ammi.",
    "This is the best gift I have ever had. I will keep it forever!"
   ]
+ },
+ "U22": {
+  "title": "Text an Old Friend",
+  "premise": "Rayyan finds an old best friend's number after six years and texts hello",
+  "tags": [
+   "old-friend"
+  ],
+  "quote": [
+   "Old friends are waiting",
+   "for one brave hello."
+  ],
+  "lines": [
+   "I found Daniyal's number today. We have not spoken in six years.",
+   "Rayyan, you were best friends. Just say hello.",
+   "What if he has changed? What if he does not remember me?",
+   "Then you will meet someone new. But I think he remembers.",
+   "He replied in one minute. He says, I was about to text you!",
+   "See? Some friendships only pause. They never end!"
+  ]
+ },
+ "U23": {
+  "title": "Stop Comparing Yourself",
+  "premise": "Zoya scrolls social media and feels behind and Sara reminds her of her progress",
+  "tags": [
+   "social-comparison"
+  ],
+  "quote": [
+   "You are not behind.",
+   "You are on your own road."
+  ],
+  "lines": [
+   "Everyone online has a great job, a house and a perfect life.",
+   "Zoya, you see their highlights. Not their hard days.",
+   "But I still feel behind. Like I am late for everything.",
+   "Last year you could not speak in class. Look at you now.",
+   "I forgot how far I have come. I only looked at them.",
+   "Put the phone down. Your road looks fine from here!"
+  ]
+ },
+ "U24": {
+  "title": "Passion or Safe Job",
+  "premise": "Hamza chooses between a safe bank job and building games and Abbu supports him",
+  "tags": [
+   "career-choice"
+  ],
+  "quote": [
+   "Choose the road",
+   "you can walk with a full heart."
+  ],
+  "lines": [
+   "Abbu, I got an offer from a bank. But I want to build games.",
+   "Hamza, what makes your eyes light up at night?",
+   "Games. But the bank pays well, and you paid for my degree.",
+   "I worked so you could choose. Not so you could be afraid.",
+   "Then I will take the bank job and build games on weekends.",
+   "A wise plan, my son. Start small and keep dreaming!"
+  ]
  }
 }

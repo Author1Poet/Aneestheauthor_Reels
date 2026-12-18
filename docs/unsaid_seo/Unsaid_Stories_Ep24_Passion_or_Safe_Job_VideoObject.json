@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "Should You Choose Your Passion or a Safe Job? | Unsaid Stories Ep 24",
+  "description": "Hamza has a bank offer but dreams of building games. His father Abbu says he worked so Hamza could choose, and they agree on a plan to do both.",
+  "thumbnailUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/covers/unsaid/Unsaid_Ep24_Cover.png",
+  "uploadDate": "2026-12-02",
+  "duration": "PT0M39S",
+  "contentUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/reels/unsaid/Unsaid_Stories_Ep24_Passion_or_Safe_Job.mp4",
+  "inLanguage": "en",
+  "genre": "Animated short story",
+  "keywords": "passion or safe job, how to choose a career, stable job vs dream job, parents and career choice, short animated story, unsaid stories, aneestheauthor",
+  "creator": {
+    "@type": "Person",
+    "name": "Anees Anjum",
+    "alternateName": "aneestheauthor",
+    "sameAs": [
+      "https://www.instagram.com/aneestheauthor/"
+    ]
+  },
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "Unsaid Stories"
+  },
+  "transcript": "Abbu, I got an offer from a bank. But I want to build games. Hamza, what makes your eyes light up at night? Games. But the bank pays well, and you paid for my degree. I worked so you could choose. Not so you could be afraid. Then I will take the bank job and build games on weekends. A wise plan, my son. Start small and keep dreaming!",
+  "about": [
+    "career choice",
+    "passion vs stable job",
+    "parents support",
+    "game development"
+  ]
+}

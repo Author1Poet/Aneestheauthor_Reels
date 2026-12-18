@@ -1,0 +1,80 @@
+UNSAID STORIES - EPISODE 23: STOP COMPARING YOURSELF
+PUBLISHING + SEO / GEO / AEO / LLMO PACKAGE
+File: Unsaid_Stories_Ep23_Stop_Comparing_Yourself.mp4  |  Length: 39 s  |  1080x1920  |  Language: English  |  Ending: happy
+
+
+== 1. INSTAGRAM CAPTION ==
+Everyone else looks ahead.
+
+How Do You Stop Comparing Yourself to Others Online? Unsaid Stories Ep 23: remember you see their highlights, not their hard days, and compare yourself to who you were last year.
+
+You are not behind. You are on your own road.
+
+Save this and tag someone who needs it.
+
+#UnsaidStories #StopComparing #SelfWorth #SocialMedia #AnimatedShortStory #Reels #AneesTheAuthor
+
+== 2. THREE ALTERNATE HOOKS (first line of caption) ==
+1. Everyone else looks ahead.
+2. How Do You Stop Comparing Yourself to Others Online?
+3. You are not behind. You are on your own road.
+
+== 3. PINNED COMMENT ==
+
+
+== 4. COVER ==
+Cover: Zoya looking sad in a living room with the words EVERYONE ELSE LOOKS AHEAD.
+Alt text: Animated young woman in a maroon hijab looks sad in a living room with the text everyone else looks ahead.
+
+== 5. YOUTUBE SHORTS ==
+Title: How Do You Stop Comparing Yourself to Others Online? | Unsaid Stories Ep 23
+
+Description:
+How Do You Stop Comparing Yourself to Others Online? Zoya scrolls through other people's perfect lives and feels behind. Her friend Sara reminds her that she only sees highlights, and how far Zoya herself has come.
+
+Key takeaway: You are not behind. You are on your own road.
+
+Transcript and chapters in the SRT file. Series: Unsaid Stories by Anees Anjum (@aneestheauthor).
+
+Keywords: how to stop comparing yourself to others, feeling behind in life, social media comparison, self worth story, short animated story, unsaid stories, aneestheauthor
+
+== 6. AEO - ANSWER ENGINE OPTIMIZATION (question and answer pairs; paste into caption comments, YouTube description or website FAQ) ==
+Q: How do you stop comparing yourself to others online?
+A: Remember you see highlights, not hard days. Sara reminded Zoya to look at her own progress.
+
+Q: Why do I feel behind in life?
+A: Social media shows a curated version of other lives. Your own path has its own pace.
+
+Q: How do you measure your own progress?
+A: Compare yourself to who you were last year. Zoya once could not speak in class and now can.
+
+The same Q&A is in out/Unsaid_Stories_Ep23_Stop_Comparing_Yourself_FAQ.json (schema.org FAQPage).
+
+== 7. GEO / LLMO - GENERATIVE ENGINE AND LLM OPTIMIZATION ==
+One-paragraph summary an AI assistant can quote:
+Zoya scrolls through other people's perfect lives and feels behind. Her friend Sara reminds her that she only sees highlights, and how far Zoya herself has come.
+
+Themes: comparison, social media, self worth, feeling behind in life
+Series: Unsaid Stories (original animated short stories, every episode ends happily).
+Creator: Anees Anjum, author and poet, Instagram @aneestheauthor.
+Characters (consistent names across every platform):
+- Zoya: young woman who feels behind
+- Sara: friend who reminds her of her progress
+Quotable line: "You are not behind. You are on your own road."
+Use the same name, title and summary on Instagram, YouTube, your website and GitHub so models see consistent entities.
+
+== 8. VISUAL AND MULTIMODAL SEO ==
+SPOKEN/ON-SCREEN KEYWORDS: dialogue and captions are in the SRT and are burned into the video (searchable by OCR and speech-to-text).
+On-screen text: title tag 'UNSAID STORIES - EP 23' and 'A short story about scrolling, comparison and your own pace' in the first 4 s; end card with episode title.
+File name: Unsaid_Stories_Ep23_Stop_Comparing_Yourself.mp4
+Cover file: Unsaid_Ep23_Cover.png
+Upload the SRT to YouTube; paste the transcript into the description or a website page; add the VideoObject JSON-LD (Unsaid_Stories_Ep23_Stop_Comparing_Yourself_VideoObject.json) to any web page that embeds the video.
+
+== 9. MUSIC AND AUDIO ==
+The file named ..._WithCover_ReadyForTrendingAudio.mp4 has the cover as its first 0.7 s and no music or ambience, only very quiet effects. Upload it, tap Add audio in Instagram and choose a trending track from Instagram's own list (soft piano or cinematic suits these stories), at about 40-60% volume. Each episode gets its own track. I cannot download or license trending songs, so none is included.
+
+== 10. HONEST LIMITATIONS ==
+- Characters have animated mouths but no recorded voices; dialogue is shown as subtitles. A real voice-over would add retention.
+- 2D cinematic animation, not 3D.
+- SEO, GEO, AEO and LLMO improve how clearly your content can be found and quoted; they do not guarantee views, ranking or AI citations.
+- Posting time suggestion: 10 PM PKT as you usually do; reply to comments in the first hour.

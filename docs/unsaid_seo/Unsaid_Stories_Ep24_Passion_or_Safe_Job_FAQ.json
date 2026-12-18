@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Should you choose passion or a safe job?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can often do both. Hamza took the stable job and built games on weekends."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you choose between passion and security?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ask what lights you up, then find a plan that protects your needs while you build it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What do parents really want for their children?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Freedom to choose. Abbu worked so Hamza would not have to be afraid."
+      }
+    }
+  ]
+}

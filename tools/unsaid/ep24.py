@@ -1,0 +1,5 @@
+import tpl
+from tpl import BLUE,GOLD,PINK
+_c=(('hz',('hamza_smart','HAMZA',3,('worry','chest','down'),BLUE)),('ab',('abbu','ABBU',4,('soft','chest','left'),GOLD)))
+EP=tpl.make(24,"Unsaid_Stories_Ep24_Passion_or_Safe_Job","Passion or Safe Job","A short story about choosing between passion and a safe career","desk",_c,[[("Safe",0),("job.",1)],[("Or",0),("his",0),("dream?",1)]],78,["Choose the road","you can walk with a full heart."],[("G2",["G3","B3","D4"]),("C3",["G3","C4","E4"]),("D3",["F#3","A3","D4"]),("E3",["G3","B3","E4"])],[0,2,1,2,0,1,2,1],96,[("worry","Abbu, I got an offer from a bank. But I want to build games."),("soft","Hamza, what makes your eyes light up at night?"),("sad","Games. But the bank pays well, and you paid for my degree."),("soft","I worked so you could choose. Not so you could be afraid."),("smile","Then I will take the bank job and build games on weekends."),("laugh","A wise plan, my son. Start small and keep dreaming!")],("Next morning.",.1,1.4))
+EP["title_q"]="Should You Choose Your Passion or a Safe Job?"

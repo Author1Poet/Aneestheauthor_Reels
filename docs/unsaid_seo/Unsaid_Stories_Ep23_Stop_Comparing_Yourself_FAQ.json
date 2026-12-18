@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do you stop comparing yourself to others online?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Remember you see highlights, not hard days. Sara reminded Zoya to look at her own progress."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do I feel behind in life?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Social media shows a curated version of other lives. Your own path has its own pace."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you measure your own progress?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Compare yourself to who you were last year. Zoya once could not speak in class and now can."
+      }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+UNSAID STORIES - EPISODE 24: PASSION OR SAFE JOB
+PUBLISHING + SEO / GEO / AEO / LLMO PACKAGE
+File: Unsaid_Stories_Ep24_Passion_or_Safe_Job.mp4  |  Length: 39 s  |  1080x1920  |  Language: English  |  Ending: happy
+
+
+== 1. INSTAGRAM CAPTION ==
+Safe job. Or his dream?
+
+Should You Choose Your Passion or a Safe Job? Unsaid Stories Ep 24: you can often do both. Hamza took the stable job and built games on weekends, with his father's blessing.
+
+Choose the road you can walk with a full heart.
+
+Save this and tag someone who needs it.
+
+#UnsaidStories #CareerChoice #FollowYourPassion #FatherAndSon #AnimatedShortStory #Reels #AneesTheAuthor
+
+== 2. THREE ALTERNATE HOOKS (first line of caption) ==
+1. Safe job. Or his dream?
+2. Should You Choose Your Passion or a Safe Job?
+3. Choose the road you can walk with a full heart.
+
+== 3. PINNED COMMENT ==
+
+
+== 4. COVER ==
+Cover: Hamza looking worried at a desk with the words SAFE JOB OR DREAM.
+Alt text: Animated young man in a white kurta looks worried at a desk with the text safe job or dream.
+
+== 5. YOUTUBE SHORTS ==
+Title: Should You Choose Your Passion or a Safe Job? | Unsaid Stories Ep 24
+
+Description:
+Should You Choose Your Passion or a Safe Job? Hamza has a bank offer but dreams of building games. His father Abbu says he worked so Hamza could choose, and they agree on a plan to do both.
+
+Key takeaway: Choose the road you can walk with a full heart.
+
+Transcript and chapters in the SRT file. Series: Unsaid Stories by Anees Anjum (@aneestheauthor).
+
+Keywords: passion or safe job, how to choose a career, stable job vs dream job, parents and career choice, short animated story, unsaid stories, aneestheauthor
+
+== 6. AEO - ANSWER ENGINE OPTIMIZATION (question and answer pairs; paste into caption comments, YouTube description or website FAQ) ==
+Q: Should you choose passion or a safe job?
+A: You can often do both. Hamza took the stable job and built games on weekends.
+
+Q: How do you choose between passion and security?
+A: Ask what lights you up, then find a plan that protects your needs while you build it.
+
+Q: What do parents really want for their children?
+A: Freedom to choose. Abbu worked so Hamza would not have to be afraid.
+
+The same Q&A is in out/Unsaid_Stories_Ep24_Passion_or_Safe_Job_FAQ.json (schema.org FAQPage).
+
+== 7. GEO / LLMO - GENERATIVE ENGINE AND LLM OPTIMIZATION ==
+One-paragraph summary an AI assistant can quote:
+Hamza has a bank offer but dreams of building games. His father Abbu says he worked so Hamza could choose, and they agree on a plan to do both.
+
+Themes: career choice, passion vs stable job, parents support, game development
+Series: Unsaid Stories (original animated short stories, every episode ends happily).
+Creator: Anees Anjum, author and poet, Instagram @aneestheauthor.
+Characters (consistent names across every platform):
+- Hamza: young man choosing a career
+- Abbu: father who supports him
+Quotable line: "Choose the road you can walk with a full heart."
+Use the same name, title and summary on Instagram, YouTube, your website and GitHub so models see consistent entities.
+
+== 8. VISUAL AND MULTIMODAL SEO ==
+SPOKEN/ON-SCREEN KEYWORDS: dialogue and captions are in the SRT and are burned into the video (searchable by OCR and speech-to-text).
+On-screen text: title tag 'UNSAID STORIES - EP 24' and 'A short story about choosing between passion and a safe career' in the first 4 s; end card with episode title.
+File name: Unsaid_Stories_Ep24_Passion_or_Safe_Job.mp4
+Cover file: Unsaid_Ep24_Cover.png
+Upload the SRT to YouTube; paste the transcript into the description or a website page; add the VideoObject JSON-LD (Unsaid_Stories_Ep24_Passion_or_Safe_Job_VideoObject.json) to any web page that embeds the video.
+
+== 9. MUSIC AND AUDIO ==
+The file named ..._WithCover_ReadyForTrendingAudio.mp4 has the cover as its first 0.7 s and no music or ambience, only very quiet effects. Upload it, tap Add audio in Instagram and choose a trending track from Instagram's own list (soft piano or cinematic suits these stories), at about 40-60% volume. Each episode gets its own track. I cannot download or license trending songs, so none is included.
+
+== 10. HONEST LIMITATIONS ==
+- Characters have animated mouths but no recorded voices; dialogue is shown as subtitles. A real voice-over would add retention.
+- 2D cinematic animation, not 3D.
+- SEO, GEO, AEO and LLMO improve how clearly your content can be found and quoted; they do not guarantee views, ranking or AI citations.
+- Posting time suggestion: 10 PM PKT as you usually do; reply to comments in the first hour.

@@ -1,0 +1,5 @@
+import tpl
+from tpl import BLUE,GOLD,PINK
+_c=(('rn',('rayyan','RAYYAN',3,('worry','chest','down'),BLUE)),('nr',('noor','NOOR',4,('smile','chest','left'),GOLD)))
+EP=tpl.make(22,"Unsaid_Stories_Ep22_Text_an_Old_Friend","Text an Old Friend","A short story about an old friendship and one brave message","cafe",_c,[[("Six",0),("years",0),("of",0),("silence.",1)],[("One",0),("old",0),("friend.",1)]],78,["Old friends are waiting","for one brave hello."],[("F3",["F3","A3","C4"]),("D3",["F3","A3","D4"]),("Bb2",["F3","Bb3","D4"]),("C3",["E3","G3","C4"])],[0,2,1,0,1,2,1,2],84,[("worry","I found my old best friend's number today. We have not spoken in six years."),("soft","Rayyan, you were best friends. Just say hello."),("sad","What if he has changed? What if he does not remember me?"),("smile","Then you will meet someone new. But I think he remembers."),("smile","He replied in one minute. He says, I was about to text you!"),("laugh","See? Some friendships only pause. They never end!")],("One minute later.",.1,1.5))
+EP["title_q"]="Is It Okay to Text an Old Friend After Years?"

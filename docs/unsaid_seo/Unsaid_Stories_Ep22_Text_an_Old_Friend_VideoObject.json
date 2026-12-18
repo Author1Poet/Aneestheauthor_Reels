@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "Is It Okay to Text an Old Friend After Years? | Unsaid Stories Ep 22",
+  "description": "Rayyan finds the number of his old best friend after six years and is afraid to text. His friend urges him to say hello, and the reply comes in one minute.",
+  "thumbnailUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/covers/unsaid/Unsaid_Ep22_Cover.png",
+  "uploadDate": "2026-12-02",
+  "duration": "PT0M39S",
+  "contentUrl": "https://github.com/Author1Poet/Aneestheauthor_Reels/blob/main/reels/unsaid/Unsaid_Stories_Ep22_Text_an_Old_Friend.mp4",
+  "inLanguage": "en",
+  "genre": "Animated short story",
+  "keywords": "is it okay to text an old friend, reconnect with an old friend, friendship after years, old friends story, short animated story, unsaid stories, aneestheauthor",
+  "creator": {
+    "@type": "Person",
+    "name": "Anees Anjum",
+    "alternateName": "aneestheauthor",
+    "sameAs": [
+      "https://www.instagram.com/aneestheauthor/"
+    ]
+  },
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "Unsaid Stories"
+  },
+  "transcript": "I found Daniyal's number today. We have not spoken in six years. Rayyan, you were best friends. Just say hello. What if he has changed? What if he does not remember me? Then you will meet someone new. But I think he remembers. He replied in one minute. He says, I was about to text you! See? Some friendships only pause. They never end!",
+  "about": [
+    "old friend",
+    "reconnecting",
+    "friendship",
+    "texting after years"
+  ]
+}

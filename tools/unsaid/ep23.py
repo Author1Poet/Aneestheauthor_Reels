@@ -1,0 +1,5 @@
+import tpl
+from tpl import BLUE,GOLD,PINK
+_c=(('zy',('zoya','ZOYA',3,('sad','chest','down'),PINK)),('sa',('sara','SARA',4,('smile','chest','left'),GOLD)))
+EP=tpl.make(23,"Unsaid_Stories_Ep23_Stop_Comparing_Yourself","Stop Comparing Yourself","A short story about scrolling, comparison and your own pace","living",_c,[[("Everyone",0),("else",0),("looks",0),("ahead.",1)],[("Scroll.",0),("Sigh.",1)]],78,["You are not behind.","You are on your own road."],[("A2",["E3","A3","C4"]),("D3",["F3","A3","D4"]),("E3",["E3","G#3","B3"]),("F3",["F3","A3","C4"])],[0,1,2,1,0,2,1,0],82,[("sad","Everyone online has a great job, a house and a perfect life."),("soft","Zoya, you see their highlights. Not their hard days."),("hurt","But I still feel behind. Like I am late for everything."),("soft","Last year you could not speak in class. Look at you now."),("smile","I forgot how far I have come. I only looked at them."),("laugh","Put the phone down. Your road looks fine from here!")],("Phone face down.",.1,1.4))
+EP["title_q"]="How Do You Stop Comparing Yourself to Others Online?"

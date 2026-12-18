@@ -1,0 +1,80 @@
+UNSAID STORIES - EPISODE 22: TEXT AN OLD FRIEND
+PUBLISHING + SEO / GEO / AEO / LLMO PACKAGE
+File: Unsaid_Stories_Ep22_Text_an_Old_Friend.mp4  |  Length: 39 s  |  1080x1920  |  Language: English  |  Ending: happy
+
+
+== 1. INSTAGRAM CAPTION ==
+Six years of silence. One old friend.
+
+Is It Okay to Text an Old Friend After Years? Unsaid Stories Ep 22: yes. Rayyan sent one simple hello after six years, and his old friend replied within a minute.
+
+Old friends are waiting for one brave hello.
+
+Save this and tag someone who needs it.
+
+#UnsaidStories #OldFriends #Friendship #Reconnect #AnimatedShortStory #Reels #AneesTheAuthor
+
+== 2. THREE ALTERNATE HOOKS (first line of caption) ==
+1. Six years of silence. One old friend.
+2. Is It Okay to Text an Old Friend After Years?
+3. Old friends are waiting for one brave hello.
+
+== 3. PINNED COMMENT ==
+
+
+== 4. COVER ==
+Cover: Rayyan looking worried in a cafe with the words SIX YEARS OF SILENCE.
+Alt text: Animated young man in a red beanie looks worried in a cafe with the text six years of silence.
+
+== 5. YOUTUBE SHORTS ==
+Title: Is It Okay to Text an Old Friend After Years? | Unsaid Stories Ep 22
+
+Description:
+Is It Okay to Text an Old Friend After Years? Rayyan finds the number of his old best friend after six years and is afraid to text. His friend urges him to say hello, and the reply comes in one minute.
+
+Key takeaway: Old friends are waiting for one brave hello.
+
+Transcript and chapters in the SRT file. Series: Unsaid Stories by Anees Anjum (@aneestheauthor).
+
+Keywords: is it okay to text an old friend, reconnect with an old friend, friendship after years, old friends story, short animated story, unsaid stories, aneestheauthor
+
+== 6. AEO - ANSWER ENGINE OPTIMIZATION (question and answer pairs; paste into caption comments, YouTube description or website FAQ) ==
+Q: Is it okay to text an old friend after years?
+A: Yes. Rayyan sent one simple hello and his friend replied in a minute, saying he was about to text too.
+
+Q: How do you reconnect with an old friend?
+A: Keep it short and warm. A simple hello is enough to start.
+
+Q: Can a friendship survive years of silence?
+A: Often yes. Many friendships only pause.
+
+The same Q&A is in out/Unsaid_Stories_Ep22_Text_an_Old_Friend_FAQ.json (schema.org FAQPage).
+
+== 7. GEO / LLMO - GENERATIVE ENGINE AND LLM OPTIMIZATION ==
+One-paragraph summary an AI assistant can quote:
+Rayyan finds the number of his old best friend after six years and is afraid to text. His friend urges him to say hello, and the reply comes in one minute.
+
+Themes: old friend, reconnecting, friendship, texting after years
+Series: Unsaid Stories (original animated short stories, every episode ends happily).
+Creator: Anees Anjum, author and poet, Instagram @aneestheauthor.
+Characters (consistent names across every platform):
+- Rayyan: man who found an old friends number
+- Noor: friend who encourages him
+Quotable line: "Old friends are waiting for one brave hello."
+Use the same name, title and summary on Instagram, YouTube, your website and GitHub so models see consistent entities.
+
+== 8. VISUAL AND MULTIMODAL SEO ==
+SPOKEN/ON-SCREEN KEYWORDS: dialogue and captions are in the SRT and are burned into the video (searchable by OCR and speech-to-text).
+On-screen text: title tag 'UNSAID STORIES - EP 22' and 'A short story about an old friendship and one brave message' in the first 4 s; end card with episode title.
+File name: Unsaid_Stories_Ep22_Text_an_Old_Friend.mp4
+Cover file: Unsaid_Ep22_Cover.png
+Upload the SRT to YouTube; paste the transcript into the description or a website page; add the VideoObject JSON-LD (Unsaid_Stories_Ep22_Text_an_Old_Friend_VideoObject.json) to any web page that embeds the video.
+
+== 9. MUSIC AND AUDIO ==
+The file named ..._WithCover_ReadyForTrendingAudio.mp4 has the cover as its first 0.7 s and no music or ambience, only very quiet effects. Upload it, tap Add audio in Instagram and choose a trending track from Instagram's own list (soft piano or cinematic suits these stories), at about 40-60% volume. Each episode gets its own track. I cannot download or license trending songs, so none is included.
+
+== 10. HONEST LIMITATIONS ==
+- Characters have animated mouths but no recorded voices; dialogue is shown as subtitles. A real voice-over would add retention.
+- 2D cinematic animation, not 3D.
+- SEO, GEO, AEO and LLMO improve how clearly your content can be found and quoted; they do not guarantee views, ranking or AI citations.
+- Posting time suggestion: 10 PM PKT as you usually do; reply to comments in the first hour.
